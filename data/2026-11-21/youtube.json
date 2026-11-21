@@ -4,16 +4,19 @@
     "coconut water": {
       "ticker": "COCO",
       "videos": 5,
-      "views_30d_top5": 6139859,
-      "comments_read": 8,
-      "intent_per_100": 0.0,
+      "views_30d_top5": 142842,
+      "comments_read": 83,
+      "intent_per_100": 2.4,
       "scare_per_100": 0.0,
-      "examples": []
+      "examples": [
+        "the cruise lines and resorts should be calling him to come perform that song 2-3 nights out of the week \ud83d\ude02",
+        "bought a young coconut from walmart. came with a green thing to push in to pierce and a straw. this exists. spout makes no sense"
+      ]
     },
     "sweetgreen": {
       "ticker": "SG",
       "videos": 5,
-      "views_30d_top5": 5973,
+      "views_30d_top5": 4854,
       "comments_read": 0,
       "intent_per_100": null,
       "scare_per_100": null,
@@ -22,7 +25,7 @@
     "cava": {
       "ticker": "CAVA",
       "videos": 5,
-      "views_30d_top5": 286310,
+      "views_30d_top5": 346111,
       "comments_read": 100,
       "intent_per_100": 0.0,
       "scare_per_100": 0.0,
@@ -31,101 +34,96 @@
     "dutch bros": {
       "ticker": "BROS",
       "videos": 5,
-      "views_30d_top5": 404524,
+      "views_30d_top5": 412723,
       "comments_read": 312,
-      "intent_per_100": 2.2,
+      "intent_per_100": 1.9,
       "scare_per_100": 0.0,
       "examples": [
         "alternate title: 2 high grown chads hanging out at a kids trampoline park",
         "fully thought you guys would be better on trampolines lmao, i thought every kid in the netherlands did gtramp growing up",
-        "no, grown americans love their coffee black maybe a sugar or a little tiny splash of creamer. what you\u2019re experiencing is the youth in america (teens to ungrown"
+        "if you've ever gone to dutch bros, esp where i live (eugene or) there's often a huge line at every shop. opening more shops close to each other makes sense, the"
       ]
     },
     "starbucks": {
       "ticker": "SBUX",
       "videos": 5,
-      "views_30d_top5": 823852,
-      "comments_read": 393,
-      "intent_per_100": 4.1,
-      "scare_per_100": 0.8,
+      "views_30d_top5": 4539137,
+      "comments_read": 464,
+      "intent_per_100": 5.0,
+      "scare_per_100": 3.9,
       "examples": [
-        "they need to keep cookies on the menu like the chocolate one they had for halloween. it was sold out at all locations near me",
-        "congratulations to the beautiful wifey and her handsome husband\u2764 daisy you both looked so wonderful on your wedding day. your new pj's are adorable and i want a",
-        "i\u2019ve bought one cup of starbucks several years ago and i\u2019ve never bought another."
+        "it's the great scam, charlie brown",
+        "i would like a snoopy cup because i'm a peanuts fan and snoopy & woodstock are my favorites. \n\nwith that said... i like peanuts so if i saw a snoopy cup on a sh",
+        "beyond the consumerism, the fact that they still \"stack the shelves\" for something a huge line is waiting outside is pure madness."
       ]
     },
     "birkenstock": {
       "ticker": "BIRK",
       "videos": 5,
-      "views_30d_top5": 551411,
-      "comments_read": 151,
-      "intent_per_100": 2.0,
-      "scare_per_100": 0.7,
+      "views_30d_top5": 39988,
+      "comments_read": 26,
+      "intent_per_100": 3.8,
+      "scare_per_100": 3.8,
       "examples": [
         "in february 2025, germany's federal court of justice ruled that birkenstock sandals are not copyright-protected works of applied art, and dismissed the company'",
-        "in 2017, political commentator benny johnson drew online attention after posting a screenshot of an advertisement for a gay cruise appearing on the military tim",
-        "good one guys.  this and  the last tnl \nsarah, tim, jvl, exquisite and long time awaited rants, fact analysis _ release!!!! grateful \ud83e\udd73\ud83d\ude4f\ud83c\udffc\ud83c\udf89 \ud83d\uddfd"
+        "online order unda bro i like and buy"
       ]
     },
     "hoka": {
       "ticker": "DECK",
       "videos": 5,
-      "views_30d_top5": 28410,
-      "comments_read": 34,
-      "intent_per_100": 8.8,
+      "views_30d_top5": 883566,
+      "comments_read": 128,
+      "intent_per_100": 2.3,
       "scare_per_100": 0.0,
       "examples": [
         "\u2705 lowest verified prices:\n\u2022 hoka transport 2(best overall): https://geni.us/yxdlaa\n\u2022 hoka bondi 9 (most comfortable): https://geni.us/syo8zq\n\u2022 hoka gaviota 6 (b",
-        "i think a very interesting option for seniors is the kybun. they have a unique sole technology which is not soft, but elastic and is especially made for seniors",
-        "i wear the hoka transport like the person below mentioned ~~when i'm not wearing my brooks adrenaline. the hoka is very sturdy, not bouncy and gave good support"
+        "i  bought pair 3 months ago  it's a very comfortable shoe.",
+        "my mom bought like 11 pairs of those for some reason"
       ]
     },
     "on running shoes": {
       "ticker": "ONON",
       "videos": 5,
-      "views_30d_top5": 748954,
-      "comments_read": 204,
-      "intent_per_100": 5.9,
+      "views_30d_top5": 712843,
+      "comments_read": 209,
+      "intent_per_100": 6.2,
       "scare_per_100": 0.0,
       "examples": [
+        "just watched fordy runs on his review of the evosl2. \n\nmy feeling too, designed by accountants. \n\nthe product developers were like sidelined. \n\nits a skip for m",
         "i bought the ellipse but purely as a casual all day shoe, not for running & i love it. super comfy & looks great",
-        "ive bought 2 pairs of new balance fuel cell\u2019s. they are reasonably priced, soft without being unstable. i love them",
-        "i bought lidl's crivit carbon-plated shoes after watching ben's review and was pleasantly surprised. bargain of the year for me!"
+        "ive bought 2 pairs of new balance fuel cell\u2019s. they are reasonably priced, soft without being unstable. i love them"
       ]
     },
     "crocs": {
       "ticker": "CROX",
       "videos": 5,
-      "views_30d_top5": 291415,
-      "comments_read": 281,
-      "intent_per_100": 2.1,
-      "scare_per_100": 5.0,
-      "examples": [
-        "everything is poison no matter the form, control by comfort, while the healthy stuff is expensive and we can barely get by to get the things we need to move on ",
-        "how can you even tell the difference between authentic material and toxic knockoffs?",
-        "ok now everything is toxic. i\u2019ll die in the next minute."
-      ]
+      "views_30d_top5": 48564,
+      "comments_read": 5,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
     },
     "elf cosmetics": {
       "ticker": "ELF",
       "videos": 5,
-      "views_30d_top5": 3203339,
-      "comments_read": 223,
-      "intent_per_100": 9.4,
+      "views_30d_top5": 3398001,
+      "comments_read": 224,
+      "intent_per_100": 9.8,
       "scare_per_100": 0.0,
       "examples": [
         "is anyone gonna talk about how straight she was able to get that white line on her face in the beginning?\ud83d\ude2d\ud83d\ude2d",
-        "why is nobody talking about that straight line",
-        "the line is so perfect!"
+        "that white line is so on point",
+        "why is nobody talking about that straight line"
       ]
     },
     "celsius energy drink": {
       "ticker": "CELH",
       "videos": 5,
-      "views_30d_top5": 29592,
-      "comments_read": 23,
-      "intent_per_100": 4.3,
-      "scare_per_100": 4.3,
+      "views_30d_top5": 29756,
+      "comments_read": 24,
+      "intent_per_100": 4.2,
+      "scare_per_100": 4.2,
       "examples": [
         "take my money you bloody \ud83d\udc10",
         "sucralose isn't just an \"artificial sweetener.\" it has an  extremely long chemical forumla that is just one atom away from rat poison, and it's neurotoxic."
@@ -134,43 +132,46 @@
     "swatch": {
       "ticker": "UHR.SW",
       "videos": 5,
-      "views_30d_top5": 426504,
-      "comments_read": 269,
-      "intent_per_100": 0.7,
-      "scare_per_100": 1.1,
+      "views_30d_top5": 1068712,
+      "comments_read": 291,
+      "intent_per_100": 1.7,
+      "scare_per_100": 0.7,
       "examples": [
-        "ur giving fake reviews",
-        "i'm 70, i recall a rocky point session in 1977, i almost ran micheal over racing a right down the line, he was hooting me in a negative way, like heyyy!!!  [sor",
-        "sick"
+        "movie naku nachindi kani inka interesting ga tisunte bavundedi. honest intention, effort and ee madya vache cinemalato poliste chala better but straight line la",
+        "i need this miss...buy me one\ud83d\ude2d\ud83c\udf3a",
+        "dont disrespect the audience bro. review is also a profession. \u0d24\u0d3e\u0d19\u0d4d\u0d15\u0d7e\u0d15\u0d4d\u0d15\u0d4d \u0d15\u0d3e\u0d23\u0d23\u0d4d\u0d1f\u0d35\u0d30\u0d4d \u0d15\u0d23\u0d4d\u0d1f\u0d3e \u0d2e\u0d24\u0d3f \u0d0e\u0d28\u0d4d\u0d28 line \u0d06\u0d2f\u0d3f\u0d30\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d02. so \u0d05\u0d27\u0d3f\u0d15\u0d02 \u0d05\u0d39\u0d19\u0d4d\u0d15\u0d30\u0d3f\u0d1a\u0d4d\u0d1a\u0d3e\u0d7d \u0d35\u0d40\u0d34\u0d3e\u0d7b \u0d05\u0d27\u0d3f\u0d15\u0d02 \u0d38\u0d2e\u0d2f\u0d02 \u0d12\u0d28\u0d4d\u0d28\u0d41"
       ]
     },
     "ozempic": {
       "ticker": "NVO",
       "videos": 5,
-      "views_30d_top5": 63211,
-      "comments_read": 47,
-      "intent_per_100": 0.0,
-      "scare_per_100": 2.1,
+      "views_30d_top5": 107283,
+      "comments_read": 87,
+      "intent_per_100": 1.1,
+      "scare_per_100": 1.1,
       "examples": [
-        "who the hell believe what fda say. they are a scam"
+        "who the hell believe what fda say. they are a scam",
+        "hola doctora\u2026 usted atiende on line?\u2026.. estoy en cape coral y quisiera usar el glo 1 bajo su control. cu\u00e1nto vale su consulta? o puede ser con seguro?"
       ]
     },
     "hims": {
       "ticker": "HIMS",
       "videos": 5,
-      "views_30d_top5": 9645,
-      "comments_read": 17,
-      "intent_per_100": 5.9,
-      "scare_per_100": 0.0,
+      "views_30d_top5": 43078,
+      "comments_read": 105,
+      "intent_per_100": 9.5,
+      "scare_per_100": 1.0,
       "examples": [
-        "check out the financials of amat, i\u2019m liking their valuation under 300 billion. good growth, margins, net income, earnings yields, and stock buybacks with disci"
+        "check out the financials of amat, i\u2019m liking their valuation under 300 billion. good growth, margins, net income, earnings yields, and stock buybacks with disci",
+        "i sold it when it was around $60, bought again at $30, waiting for the next surge.",
+        "i have held the stock since ipo and buying dips. very frustrating to say the least. looking like dead money so far. i will continue holding though but i agree. "
       ]
     },
     "robinhood": {
       "ticker": "HOOD",
       "videos": 5,
-      "views_30d_top5": 62705,
-      "comments_read": 67,
+      "views_30d_top5": 59372,
+      "comments_read": 72,
       "intent_per_100": 0.0,
       "scare_per_100": 0.0,
       "examples": []
@@ -178,36 +179,36 @@
     "pokemon cards": {
       "ticker": "NTDOY",
       "videos": 5,
-      "views_30d_top5": 543085,
-      "comments_read": 311,
-      "intent_per_100": 1.0,
-      "scare_per_100": 1.9,
+      "views_30d_top5": 205094,
+      "comments_read": 222,
+      "intent_per_100": 2.3,
+      "scare_per_100": 1.8,
       "examples": [
-        "with the massive print facility coming online soon, won't prices keep coming down if the demand is no longer there?",
-        "i\u0307t's all fake\ud83d\ude0a",
-        "what the fake"
+        "those are fake",
+        "fake cards",
+        "every time your doorbell went you got an hit\ud83e\udd23 the second time had my crying\ud83d\ude02 sick vid zy"
       ]
     },
     "gta 6": {
       "ticker": "TTWO",
       "videos": 5,
-      "views_30d_top5": 767146,
-      "comments_read": 318,
-      "intent_per_100": 1.9,
-      "scare_per_100": 0.0,
+      "views_30d_top5": 2294559,
+      "comments_read": 406,
+      "intent_per_100": 2.5,
+      "scare_per_100": 1.0,
       "examples": [
-        "as a huge fan of fast and furious my favourite is the eclipse, should\u2019ve been the skyline or the evo but i won\u2019t complain",
-        "where\u2019s the skyline bro",
-        "cant wait for gta6 pc and online, its gonna peak chadoys comeback"
+        "\"i'm buying her a necklace??\" that's barely the damn beginning lmao",
+        "to understand just how fake the internet is, look no further than what people say regarding mainstream things. something may genuinely be one of the greatest th",
+        "i remember a buying flowers mission in the top down view of gta 2."
       ]
     },
     "labubu": {
       "ticker": "9992.HK",
       "videos": 5,
-      "views_30d_top5": 5145693,
-      "comments_read": 268,
-      "intent_per_100": 9.0,
-      "scare_per_100": 1.5,
+      "views_30d_top5": 4821342,
+      "comments_read": 190,
+      "intent_per_100": 4.2,
+      "scare_per_100": 0.5,
       "examples": [
         "it was realy funny to see a toymaker go:\n\"hm.. scalpers are buying off all our products, lets produce a bunch more!\"\nmadlads decided to turn scalpers into whale",
         "my 6 year old niece recently told me nobody buys labubus anymore because the fake ones (lafufus) are full of asbestos",
@@ -217,38 +218,39 @@
     "uggs": {
       "ticker": "DECK",
       "videos": 5,
-      "views_30d_top5": 489979,
-      "comments_read": 236,
-      "intent_per_100": 2.1,
-      "scare_per_100": 0.0,
+      "views_30d_top5": 521394,
+      "comments_read": 218,
+      "intent_per_100": 3.2,
+      "scare_per_100": 0.5,
       "examples": [
-        "the first time i bought uggs, the girl told me they are not meant to be worn in rain or snow. so i never did and i still have them and they\u2019re pretty much in th",
-        "meanwhile, the british-made doc martens 1490s my dad bought me for christmas in 1996 still fit and i still wear them every day.",
-        "i had real ones...my mom was so dumb and washed them in the washing maschine...real ones!! oh, well, she bought them \ud83e\udd37\ud83c\udffd\u200d\u2640\ufe0f"
+        "jt & megan skiendiel in the same room? just ordered new tasmans",
+        "omfggg i am buying things:)",
+        "the first time i bought uggs, the girl told me they are not meant to be worn in rain or snow. so i never did and i still have them and they\u2019re pretty much in th"
       ]
     },
     "barbie": {
       "ticker": "MAT",
       "videos": 5,
-      "views_30d_top5": 2636315,
-      "comments_read": 109,
-      "intent_per_100": 0.9,
-      "scare_per_100": 0.9,
+      "views_30d_top5": 2280843,
+      "comments_read": 200,
+      "intent_per_100": 0.5,
+      "scare_per_100": 0.5,
       "examples": [
-        "as someone who was bullied by both classmates and teachers at various points throughout grade school, i can say it gets pretty bad. here's some key memories :)\n",
-        "layze is here when we exactly need it like thanks papi"
+        "layze is here when we exactly need it like thanks papi",
+        "as someone who was bullied by both classmates and teachers at various points throughout grade school, i can say it gets pretty bad. here's some key memories :)\n"
       ]
     },
     "build a bear": {
       "ticker": "BBW",
       "videos": 5,
-      "views_30d_top5": 266146,
-      "comments_read": 62,
-      "intent_per_100": 1.6,
-      "scare_per_100": 1.6,
+      "views_30d_top5": 385242,
+      "comments_read": 142,
+      "intent_per_100": 2.1,
+      "scare_per_100": 0.7,
       "examples": [
-        "why do you have a listing linked that's a fake build a bear?",
-        "\ud83e\uddf8\ud83c\udf89 the world's largest build-a-bear is officially open!!\ud83d\udc3b\n\nhippies!! can you believe how huge those opening-day lines were?! \ud83d\ude31 we had so much fun celebrating th"
+        "we have 2 of those fans which we take  on cruises and also sit them on  the end stands in hotel rooms because i need it  blowing directly on me. jackson and olu",
+        "chipotle, the very first time my mom tried chipotle, even before me, she had the barbacoa and got really sick. she said it was the only thing she ate that day. ",
+        "the build-a-bear location looks so cool! and you not liking any of the starbucks winter drinks is so real. i loved the chestnut praline latte but i heard they'r"
       ]
     }
   },

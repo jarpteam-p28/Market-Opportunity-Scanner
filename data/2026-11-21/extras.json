@@ -708,15 +708,15 @@
     "charts": {
       "DoorDash": {
         "ticker": "DASH",
-        "top-free": 36
+        "top-free": 29
       },
       "Uber": {
         "ticker": "UBER",
-        "top-free": 45
+        "top-free": 40
       },
       "Temu": {
         "ticker": "PDD",
-        "top-free": 29
+        "top-free": 28
       },
       "Duolingo": {
         "ticker": "DUOL",
@@ -724,59 +724,55 @@
       },
       "Spotify": {
         "ticker": "SPOT",
-        "top-free": 42
+        "top-free": 34
       },
       "Netflix": {
         "ticker": "NFLX",
-        "top-free": 98
+        "top-free": 22
       },
       "Lyft": {
         "ticker": "LYFT",
-        "top-free": 80
+        "top-free": 68
       },
       "Reddit": {
         "ticker": "RDDT",
-        "top-free": 83
+        "top-free": 67
       },
       "Pinterest": {
         "ticker": "PINS",
-        "top-free": 74
+        "top-free": 61
       },
       "Snapchat": {
         "ticker": "SNAP",
-        "top-free": 73
+        "top-free": 54
       },
       "PayPal": {
         "ticker": "PYPL",
-        "top-free": 48
+        "top-free": 50
       },
       "Cash App": {
         "ticker": "XYZ",
-        "top-free": 46
-      },
-      "Chime": {
-        "ticker": "CHYM",
-        "top-free": 96
+        "top-free": 48
       },
       "Starbucks": {
         "ticker": "SBUX",
-        "top-free": 100
+        "top-free": 92
       },
       "McDonald": {
         "ticker": "MCD",
-        "top-free": 58
+        "top-free": 51
       },
       "Walmart": {
         "ticker": "WMT",
-        "top-free": 23
+        "top-free": 24
       },
       "Target": {
         "ticker": "TGT",
-        "top-free": 62
+        "top-free": 63
       },
       "Amazon Shopping": {
         "ticker": "AMZN",
-        "top-free": 38
+        "top-free": 35
       },
       "Threads": {
         "ticker": "META",
@@ -784,7 +780,7 @@
       },
       "Disney+": {
         "ticker": "DIS",
-        "top-free": 94
+        "top-free": 72
       }
     },
     "errors": []
