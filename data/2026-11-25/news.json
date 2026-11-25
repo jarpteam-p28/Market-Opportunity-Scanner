@@ -1,0 +1,399 @@
+{
+  "date": "2026-11-25",
+  "n": 50,
+  "errors": [],
+  "by_theme": {
+    "AI chips": [
+      {
+        "title": "Jensen Huang tells staff that Nvidia doesn't need a succession plan",
+        "link": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-employee-meeting.html",
+        "published": "Tue, 24 Nov 2026 23:13:49 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
+        "link": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+        "published": "Wed, 25 Nov 2026 01:13:56 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Jensen Huang to face DC grilling the same day Nvidia releases new products at GTC",
+        "link": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-congress-gtc.html",
+        "published": "Tue, 24 Nov 2026 17:51:45 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Six key questions raised by Jensen Huang's return to Nvidia",
+        "link": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-politics-market.html",
+        "published": "Tue, 24 Nov 2026 13:31:29 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Congress shreds Nvidia's 'outrageous' decision to bring back Huang: 'Failure of character'",
+        "link": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-congress-trump.html",
+        "published": "Mon, 23 Nov 2026 20:22:49 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Op-ed: Trump\u2019s Nvidia board intervention put a price on national security. Our adversaries will take note",
+        "link": "https://www.cnbc.com/2026/11/24/trump-nvidia-jensen-huang-national-security-china-chips.html",
+        "published": "Wed, 25 Nov 2026 02:50:08 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Le Monde details suspected Nvidia chip diversion network through Southeast Asia",
+        "link": "https://www.investing.com/news/stock-market-news/le-monde-details-suspected-nvidia-chip-diversion-network-through-southeast-asia-5049654",
+        "published": "2026-11-25 03:52:39",
+        "source": "www.investing.com"
+      },
+      {
+        "title": "Trump says he could pardon Jensen Huang, floats U.S. govt stake in Nvidia - NYP",
+        "link": "https://www.investing.com/news/stock-market-news/trump-says-he-could-pardon-jensen-huang-floats-us-govt-stake-in-nvidia--nyt-5049530",
+        "published": "2026-11-25 01:59:47",
+        "source": "www.investing.com"
+      }
+    ],
+    "AI data centers": [],
+    "Power for AI": [],
+    "Nuclear": [],
+    "Water": [],
+    "Cooling": [],
+    "Copper & grid materials": [],
+    "AI software": [],
+    "Memory chips": [
+      {
+        "title": "Micron boosted CEO Sanjay Mehrotra\u2019s security budget by 2,000%, new filing shows",
+        "link": "https://www.marketwatch.com/story/micron-boosted-ceo-sanjay-mehrotras-security-budget-by-2-000-new-filing-shows-d6202acc?mod=mw_rss_topstories",
+        "published": "Tue, 24 Nov 2026 23:11:00 GMT",
+        "source": "feeds.content.dowjones.io"
+      },
+      {
+        "title": "Micron\u2019s stock falls as an analyst warns about a future supply glut",
+        "link": "https://www.marketwatch.com/story/microns-stock-falls-as-an-analyst-warns-about-a-future-supply-glut-f7fbeefb?mod=mw_rss_topstories",
+        "published": "Tue, 24 Nov 2026 21:22:00 GMT",
+        "source": "feeds.content.dowjones.io"
+      }
+    ],
+    "AI efficiency wave": [],
+    "Distribution moats": [],
+    "Crypto": [],
+    "Precious metals": [],
+    "Robotics": []
+  },
+  "latest": [
+    {
+      "title": "I\u2019m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+      "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+      "published": "Wed, 25 Nov 2026 02:00:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Dell\u2019s stock rises as the AI boom helps sales more than double",
+      "link": "https://www.marketwatch.com/story/dells-stock-rises-as-the-ai-boom-helps-sales-more-than-double-cfb8cf65?mod=mw_rss_topstories",
+      "published": "Wed, 25 Nov 2026 01:11:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+      "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+      "published": "Wed, 25 Nov 2026 00:05:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Micron boosted CEO Sanjay Mehrotra\u2019s security budget by 2,000%, new filing shows",
+      "link": "https://www.marketwatch.com/story/micron-boosted-ceo-sanjay-mehrotras-security-budget-by-2-000-new-filing-shows-d6202acc?mod=mw_rss_topstories",
+      "published": "Tue, 24 Nov 2026 23:11:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "12 days of sardines and Croc charms: Are Advent calendars getting out of control?",
+      "link": "https://www.marketwatch.com/story/12-days-of-sardines-and-croc-charms-are-advent-calendars-getting-out-of-control-81f24548?mod=mw_rss_topstories",
+      "published": "Tue, 24 Nov 2026 21:53:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Anthropic\u2019s stock just broke below its IPO price for the first time",
+      "link": "https://www.marketwatch.com/story/anthropics-stock-just-broke-below-its-ipo-price-for-the-first-time-5dc82668?mod=mw_rss_topstories",
+      "published": "Tue, 24 Nov 2026 21:46:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "HPE just posted its strongest growth ever \u2014 but its stock is sinking",
+      "link": "https://www.marketwatch.com/story/hpe-just-posted-its-strongest-growth-ever-and-its-stock-is-tacking-on-more-big-gains-4421cebb?mod=mw_rss_topstories",
+      "published": "Tue, 24 Nov 2026 21:45:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "How much more are richest Americans spending on the holidays compared to everyone else?",
+      "link": "https://www.marketwatch.com/story/see-how-much-more-money-the-richest-americans-are-spending-on-the-holidays-compared-to-everyone-else-f0ff3f4b?mod=mw_rss_topstories",
+      "published": "Tue, 24 Nov 2026 21:31:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who\u2019s to blame?",
+      "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+      "published": "Tue, 24 Nov 2026 21:30:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Micron\u2019s stock falls as an analyst warns about a future supply glut",
+      "link": "https://www.marketwatch.com/story/microns-stock-falls-as-an-analyst-warns-about-a-future-supply-glut-f7fbeefb?mod=mw_rss_topstories",
+      "published": "Tue, 24 Nov 2026 21:22:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Jensen Huang tells staff that Nvidia doesn't need a succession plan",
+      "link": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-employee-meeting.html",
+      "published": "Tue, 24 Nov 2026 23:13:49 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Houthi attack on Saudi Arabian sovereign wealth fund PIF's tower injures 11",
+      "link": "https://www.cnbc.com/2026/11/25/us-iran-war-trump-hormuz-houthi-saudi-pif-tower.html",
+      "published": "Wed, 25 Nov 2026 02:36:43 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "\u2018Ready for any storm\u2019: UAE minister optimistic on economy as IMF lifts forecast",
+      "link": "https://www.cnbc.com/2026/11/25/uae-iran-war-economy-oil.html",
+      "published": "Wed, 25 Nov 2026 04:06:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "SoftBank drops 15% as Wall Street AI sell-off ripples across Asian tech names",
+      "link": "https://www.cnbc.com/2026/11/25/tech-stocks-softbank-group-advantest-sk-hynix-samsung.html",
+      "published": "Wed, 25 Nov 2026 03:52:03 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "U.S. jury convicts Huawei in a criminal trial over fraud and trade secrets",
+      "link": "https://www.cnbc.com/2026/11/25/huawei-fraud-trade-trial.html",
+      "published": "Wed, 25 Nov 2026 02:43:33 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump open to pardoning Jensen Huang if needed: NY Post",
+      "link": "https://www.cnbc.com/2026/11/25/trump-huang-pardon-politics.html",
+      "published": "Wed, 25 Nov 2026 02:09:45 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump wanted Jensen Huang back. Now, the president is all alone in Washington",
+      "link": "https://www.cnbc.com/2026/11/24/trump-jensen-huang-nvidia.html",
+      "published": "Tue, 24 Nov 2026 21:13:39 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
+      "link": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+      "published": "Wed, 25 Nov 2026 01:13:56 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Jensen Huang to face DC grilling the same day Nvidia releases new products at GTC",
+      "link": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-congress-gtc.html",
+      "published": "Tue, 24 Nov 2026 17:51:45 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump Account contributions from friends and family pass $1 billion mark, Treasury says",
+      "link": "https://www.cnbc.com/2026/11/24/trump-accounts-family-contributions-billion.html",
+      "published": "Tue, 24 Nov 2026 22:18:47 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "China\u2019s Xiamen Airlines to buy 50 Boeing jets in $7.4 billion deal",
+      "link": "https://www.cnbc.com/2026/11/25/china-xiamen-boeing-deal.html",
+      "published": "Wed, 25 Nov 2026 03:58:32 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "China has changed tactics but is still thwarting India's rise, a U.S. panel says",
+      "link": "https://www.cnbc.com/2026/11/24/us-china-thwarting-india-growth.html",
+      "published": "Tue, 24 Nov 2026 04:27:38 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Six key questions raised by Jensen Huang's return to Nvidia",
+      "link": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-politics-market.html",
+      "published": "Tue, 24 Nov 2026 13:31:29 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Dell earnings beat on AI strength, company authorizes $25 billion buyback",
+      "link": "https://www.cnbc.com/2026/11/24/dell-earnings-report-q3-2027.html",
+      "published": "Tue, 24 Nov 2026 22:07:45 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Drugmaker Insmed shares rally 14% after Sanofi agrees to buy it in pharma\u2019s biggest deal in three years",
+      "link": "https://www.cnbc.com/2026/11/24/insmed-sanofi-deal-stock-pharma.html",
+      "published": "Tue, 24 Nov 2026 21:07:19 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Who qualifies for Costco\u2019s $30-per-share dividend \u2014 plus, Meta puts share plan on hold",
+      "link": "https://www.cnbc.com/investingclub/2026/11/24/who-qualifies-for-costcos-dividend-plus-meta-pauses-share-plan.html",
+      "published": "Tue, 24 Nov 2026 19:23:59 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "CNBC's The China Connection newsletter: AI race spreads from robots to smartphones",
+      "link": "https://www.cnbc.com/2026/11/23/cnbcs-the-china-connection-newsletter-ai-race-spreads-to-smartphones.html",
+      "published": "Mon, 23 Nov 2026 23:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Saudi national charged in OpenAI bugging to be released on $1 million bond",
+      "link": "https://www.cnbc.com/2026/11/24/openai-bugging-aflozan-release-saudi.html",
+      "published": "Tue, 24 Nov 2026 22:03:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Gold is doing something strange. Here's one way to play it",
+      "link": "https://www.cnbc.com/2026/11/24/gold-is-doing-something-strange-heres-one-way-to-play-it-.html",
+      "published": "Tue, 24 Nov 2026 19:25:13 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Consumer confidence shoots up after Democrats' midterm victories \u2014 though inflation worries persist",
+      "link": "https://www.cnbc.com/2026/11/24/consumer-confidence-november-election-midterm.html",
+      "published": "Tue, 24 Nov 2026 18:34:43 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Anthropic closes below $83 IPO price, but analysts are still largely positive",
+      "link": "https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html",
+      "published": "Tue, 24 Nov 2026 21:04:03 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Retail turnarounds are taking hold just in time for the holiday season",
+      "link": "https://www.cnbc.com/2026/11/24/retail-turnarounds-holiday-season.html",
+      "published": "Tue, 24 Nov 2026 19:26:39 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "How Meta is using Instagram to get an ad boost from its Muse personal AI agent",
+      "link": "https://www.cnbc.com/2026/11/24/meta-instagram-muse-ad-revenue.html",
+      "published": "Tue, 24 Nov 2026 20:37:40 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Anthropic shares fall below IPO price. Traders see even more pain",
+      "link": "https://www.cnbc.com/2026/11/24/anthropic-options-trading-ipo-price.html",
+      "published": "Tue, 24 Nov 2026 19:47:42 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Peterson: Here\u2019s what Bessent\u2019s about-face on Jensen Huang reveals about Trump and China",
+      "link": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-trump-bessent-china.html",
+      "published": "Mon, 23 Nov 2026 21:00:59 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Kalshi daily volume of \u2018perps\u2019 trading begins to top its prediction markets",
+      "link": "https://www.cnbc.com/2026/11/24/kalshi-perps-volume-prediction-markets.html",
+      "published": "Tue, 24 Nov 2026 23:03:24 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Congress shreds Nvidia's 'outrageous' decision to bring back Huang: 'Failure of character'",
+      "link": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-congress-trump.html",
+      "published": "Mon, 23 Nov 2026 20:22:49 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Utah drops criminal charges against Kalshi founders after company suspended operations in state",
+      "link": "https://www.cnbc.com/2026/11/24/utah-drops-charges-against-kalshi-after-it-halted-operations-in-state.html",
+      "published": "Tue, 24 Nov 2026 20:45:57 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "AG Blanche, FBI\u2019s Patel dodge questions about Jensen Huang investigation",
+      "link": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-fbi-doj-patel-blanche.html",
+      "published": "Tue, 24 Nov 2026 19:19:12 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Op-ed: Trump\u2019s Nvidia board intervention put a price on national security. Our adversaries will take note",
+      "link": "https://www.cnbc.com/2026/11/24/trump-nvidia-jensen-huang-national-security-china-chips.html",
+      "published": "Wed, 25 Nov 2026 02:50:08 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "BlackRock-led consortium mulls lowering Stack Infrastructure Asia offer- Bloomberg",
+      "link": "https://www.investing.com/news/stock-market-news/blackrockled-consortium-mulls-lowering-stack-infrastructure-asia-offer-bloomberg-5049671",
+      "published": "2026-11-25 04:13:11",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Malaysia Airlines\u2019 parent to buy 10 Boeing 787\u00a0Dreamliners, CEO says",
+      "link": "https://www.investing.com/news/stock-market-news/malaysia-airlines-parent-to-buy-10-boeing-787dreamliners-ceo-says-5049604",
+      "published": "2026-11-25 04:12:40",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Le Monde details suspected Nvidia chip diversion network through Southeast Asia",
+      "link": "https://www.investing.com/news/stock-market-news/le-monde-details-suspected-nvidia-chip-diversion-network-through-southeast-asia-5049654",
+      "published": "2026-11-25 03:52:39",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Alibaba weighs offshore bond sale next year to fund AI expansion - Bloomberg",
+      "link": "https://www.investing.com/news/stock-market-news/alibaba-weighs-offshore-bond-sale-next-year-to-fund-ai-expansion--bloomberg-5049653",
+      "published": "2026-11-25 03:51:59",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Starbucks weighs sale of Japan business worth several billion dollars - Bloomberg",
+      "link": "https://www.investing.com/news/stock-market-news/starbucks-weighs-sale-of-japan-business-worth-several-billion-dollars--bloomberg-5049634",
+      "published": "2026-11-25 03:37:18",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Starbucks to engage banks for sale of Japan business, Bloomberg News reports",
+      "link": "https://www.investing.com/news/stock-market-news/starbucks-to-engage-banks-for-sale-of-japan-business-bloomberg-news-reports-5049633",
+      "published": "2026-11-25 03:36:19",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Asian stocks slide as AI selloff deepens, U.S. tariff threats weigh on sentiment",
+      "link": "https://www.investing.com/news/stock-market-news/asian-stocks-slide-as-ai-selloff-deepens-us-tariff-threats-weigh-on-sentiment-5049630",
+      "published": "2026-11-25 03:35:25",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "As chips slide, AI-picked IT stocks remain up 27%-88% \u2013 meet the leader",
+      "link": "https://www.investing.com/news/stock-market-news/as-chips-slide-aipicked-it-stocks-remain-up-2788--meet-the-leader-5049536",
+      "published": "2026-11-25 02:00:38",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Trump says he could pardon Jensen Huang, floats U.S. govt stake in Nvidia - NYP",
+      "link": "https://www.investing.com/news/stock-market-news/trump-says-he-could-pardon-jensen-huang-floats-us-govt-stake-in-nvidia--nyt-5049530",
+      "published": "2026-11-25 01:59:47",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Australian court approves a2 Milk\u2019s class action settlement",
+      "link": "https://www.investing.com/news/stock-market-news/australian-court-approves-a2-milks-class-action-settlement-5049503",
+      "published": "2026-11-25 01:36:23",
+      "source": "www.investing.com"
+    }
+  ],
+  "narratives": {
+    "ai_fear": {
+      "count": 0,
+      "examples": []
+    },
+    "ai_efficiency": {
+      "count": 0,
+      "examples": []
+    },
+    "leverage": {
+      "count": 0,
+      "examples": []
+    }
+  }
+}
