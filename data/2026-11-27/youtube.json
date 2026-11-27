@@ -1,0 +1,254 @@
+{
+  "date": "2026-11-27",
+  "terms": {
+    "coconut water": {
+      "ticker": "COCO",
+      "videos": 5,
+      "views_30d_top5": 864673,
+      "comments_read": 66,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "sweetgreen": {
+      "ticker": "SG",
+      "videos": 5,
+      "views_30d_top5": 4253,
+      "comments_read": 0,
+      "intent_per_100": null,
+      "scare_per_100": null,
+      "examples": []
+    },
+    "cava": {
+      "ticker": "CAVA",
+      "videos": 5,
+      "views_30d_top5": 693911,
+      "comments_read": 300,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "dutch bros": {
+      "ticker": "BROS",
+      "videos": 5,
+      "views_30d_top5": 543654,
+      "comments_read": 300,
+      "intent_per_100": 1.0,
+      "scare_per_100": 0.3,
+      "examples": [
+        "sick video bro but my jaw dropped after i saw those eyebrows \ud83e\udd23\ud83e\udd23\ud83e\udd23",
+        "alternate title: 2 high grown chads hanging out at a kids trampoline park",
+        "fully thought you guys would be better on trampolines lmao, i thought every kid in the netherlands did gtramp growing up"
+      ]
+    },
+    "starbucks": {
+      "ticker": "SBUX",
+      "videos": 5,
+      "views_30d_top5": 2651550,
+      "comments_read": 397,
+      "intent_per_100": 6.5,
+      "scare_per_100": 1.0,
+      "examples": [
+        "i want one \ud83d\ude22, if only i knew they were going to be released a couple of days after my birthday (11/05) i would have waited and saved money \ud83d\ude22\ud83d\ude22\ud83d\ude22\ud83d\ude22\ud83d\ude22",
+        "omg i screamed when i saw ittt\ud83d\ude02\ud83d\ude02 i was about to go to starbucks and i didnt know about it so i declined to going to starbucks\ud83d\ude2d\ud83d\ude2d",
+        "where did you get it? i need it like where"
+      ]
+    },
+    "birkenstock": {
+      "ticker": "BIRK",
+      "videos": 5,
+      "views_30d_top5": 327243,
+      "comments_read": 45,
+      "intent_per_100": 0.0,
+      "scare_per_100": 2.2,
+      "examples": [
+        "in february 2025, germany's federal court of justice ruled that birkenstock sandals are not copyright-protected works of applied art, and dismissed the company'"
+      ]
+    },
+    "hoka": {
+      "ticker": "DECK",
+      "videos": 5,
+      "views_30d_top5": 843147,
+      "comments_read": 95,
+      "intent_per_100": 6.3,
+      "scare_per_100": 0.0,
+      "examples": [
+        "\u2705 lowest verified prices:\n\u2022 hoka transport 2(best overall): https://geni.us/yxdlaa\n\u2022 hoka bondi 9 (most comfortable): https://geni.us/syo8zq\n\u2022 hoka gaviota 6 (b",
+        "please share any deals that you find below for our community!\ncheck out the running shoes on amazon below:\n1: asics gel-cumulus 28: https://link.amazon/b07gytxp",
+        "i think a very interesting option for seniors is the kybun. they have a unique sole technology which is not soft, but elastic and is especially made for seniors"
+      ]
+    },
+    "on running shoes": {
+      "ticker": "ONON",
+      "videos": 5,
+      "views_30d_top5": 914639,
+      "comments_read": 144,
+      "intent_per_100": 10.4,
+      "scare_per_100": 0.0,
+      "examples": [
+        "please share any deals that you find below for our community!\ncheck out the running shoes on amazon below:\n1: asics gel-cumulus 28: https://link.amazon/b07gytxp",
+        "i tried the mount to coast c1 in the shop and took it for a spin on the treadmill. it is a great design and well-made. i didn't buy it, but only because i don't",
+        "i'm looking for a superblast 2 replacement for my next marathon. i love that shoe. i've read the superblast 3 was less stable so initially tried the megablast b"
+      ]
+    },
+    "crocs": {
+      "ticker": "CROX",
+      "videos": 5,
+      "views_30d_top5": 2124424,
+      "comments_read": 295,
+      "intent_per_100": 1.7,
+      "scare_per_100": 4.1,
+      "examples": [
+        "classic lined crocs are the best imo.",
+        "it\u2019s not my fault that my grandma bought me camouflage crocs\ud83d\ude2d",
+        "i throw my white fur lined crocs in the damn washing machine every week\u2026 and i love realtree crocs the rest of these ugly asf though"
+      ]
+    },
+    "elf cosmetics": {
+      "ticker": "ELF",
+      "videos": 5,
+      "views_30d_top5": 5608937,
+      "comments_read": 316,
+      "intent_per_100": 10.8,
+      "scare_per_100": 0.6,
+      "examples": [
+        "is anyone gonna talk about how straight she was able to get that white line on her face in the beginning?\ud83d\ude2d\ud83d\ude2d",
+        "girl that contour is borderline purple \ud83d\ude2d",
+        "why is nobody talking about that straight line"
+      ]
+    },
+    "celsius energy drink": {
+      "ticker": "CELH",
+      "videos": 5,
+      "views_30d_top5": 51004,
+      "comments_read": 103,
+      "intent_per_100": 1.9,
+      "scare_per_100": 1.9,
+      "examples": [
+        "take my money you bloody \ud83d\udc10",
+        "sucralose isn't just an \"artificial sweetener.\" it has an  extremely long chemical forumla that is just one atom away from rat poison, and it's neurotoxic.",
+        "you don't need it. your workout should givr you plenty of energy. liver warning"
+      ]
+    },
+    "swatch": {
+      "ticker": "UHR.SW",
+      "videos": 5,
+      "views_30d_top5": 168054,
+      "comments_read": 31,
+      "intent_per_100": 12.9,
+      "scare_per_100": 0.0,
+      "examples": [
+        "people still buying these?",
+        "or instead of buying that cheap plastic you can always buy a tissot prx powermatic 80. few extra bucks will even get u a automatic swiss movement. currently i h",
+        "if you could actually get these at retail price, they\u2019d be great. unfortunately, every facet of every hobby is plagued by scalpers that spend 20 hours in a line"
+      ]
+    },
+    "ozempic": {
+      "ticker": "NVO",
+      "videos": 5,
+      "views_30d_top5": 210299,
+      "comments_read": 140,
+      "intent_per_100": 1.4,
+      "scare_per_100": 0.7,
+      "examples": [
+        "who the hell believe what fda say. they are a scam",
+        "hola doctora\u2026 usted atiende on line?\u2026.. estoy en cape coral y quisiera usar el glo 1 bajo su control. cu\u00e1nto vale su consulta? o puede ser con seguro?",
+        "comments\n53\n\n\nit would be great not only to mention funders of these early studies, which is important in itself, but also to outline the issues that come into "
+      ]
+    },
+    "hims": {
+      "ticker": "HIMS",
+      "videos": 5,
+      "views_30d_top5": 13737,
+      "comments_read": 20,
+      "intent_per_100": 5.0,
+      "scare_per_100": 0.0,
+      "examples": [
+        "check out the financials of amat, i\u2019m liking their valuation under 300 billion. good growth, margins, net income, earnings yields, and stock buybacks with disci"
+      ]
+    },
+    "robinhood": {
+      "ticker": "HOOD",
+      "videos": 5,
+      "views_30d_top5": 191580,
+      "comments_read": 102,
+      "intent_per_100": 2.0,
+      "scare_per_100": 1.0,
+      "examples": [
+        "literally, every single person on youtube right now is screaming crash....it's already crashed. \ud83d\ude44.\n\ni love people that are extremely wealthy casually screaming ",
+        "i dunno if the market guy's telling you to sell it's because he's buying at the bottom. hedge your positions with options rather than sell if you believe in you",
+        "they will have korean stocks once all the big guys have bought enough to dump on all the new consumers"
+      ]
+    },
+    "pokemon cards": {
+      "ticker": "NTDOY",
+      "videos": 5,
+      "views_30d_top5": 1054034,
+      "comments_read": 323,
+      "intent_per_100": 2.8,
+      "scare_per_100": 1.9,
+      "examples": [
+        "golds aren't my favorite, but i honestly think they look sick in my binder of favorite modern grails, and mix of vintage grails binder so awsome!\ud83e\udd18",
+        "i'm obsessed with the legendary stadium cards. especially the pyroduct. love me a magmar cameo.",
+        "see normally you use sorting and pallet cleanser pitch black to reset the odds and get the taste out of your mouth all in one \ud83e\udd14\ud83d\ude09 since delta reign is the new se"
+      ]
+    },
+    "gta 6": {
+      "ticker": "TTWO",
+      "videos": 5,
+      "views_30d_top5": 5521350,
+      "comments_read": 297,
+      "intent_per_100": 2.0,
+      "scare_per_100": 0.3,
+      "examples": [
+        "accept his watch as collateral and you get to keep to at the end of the questline.",
+        "the shirley questline bit saved me, i was about to rush straight through chapter 3. that gold pistol is such a cool find too, had no idea it was tucked away lik",
+        "yago's questline is always available after unlocking it. i've finished the game and was able to start it"
+      ]
+    },
+    "labubu": {
+      "ticker": "9992.HK",
+      "videos": 5,
+      "views_30d_top5": 3035051,
+      "comments_read": 202,
+      "intent_per_100": 4.0,
+      "scare_per_100": 0.5,
+      "examples": [
+        "it was realy funny to see a toymaker go:\n\"hm.. scalpers are buying off all our products, lets produce a bunch more!\"\nmadlads decided to turn scalpers into whale",
+        "my 6 year old niece recently told me nobody buys labubus anymore because the fake ones (lafufus) are full of asbestos",
+        "i like that this happened primarily because the maker of labubu is mostly responsible for this.   the maker literally gave an interview saying he made this line"
+      ]
+    },
+    "uggs": {
+      "ticker": "DECK",
+      "videos": 5,
+      "views_30d_top5": 653988,
+      "comments_read": 128,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "barbie": {
+      "ticker": "MAT",
+      "videos": 5,
+      "views_30d_top5": 1680400,
+      "comments_read": 0,
+      "intent_per_100": null,
+      "scare_per_100": null,
+      "examples": []
+    },
+    "build a bear": {
+      "ticker": "BBW",
+      "videos": 5,
+      "views_30d_top5": 419916,
+      "comments_read": 82,
+      "intent_per_100": 1.2,
+      "scare_per_100": 1.2,
+      "examples": [
+        "why do you have a listing linked that's a fake build a bear?",
+        "i had a build a bear once. i didn't get to go to a store since, at the time, we didn't live close enough to one, so i had to order it online. her name was peanu"
+      ]
+    }
+  },
+  "errors": []
+}
