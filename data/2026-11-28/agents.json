@@ -1,0 +1,9 @@
+{
+  "regime": "(agent failed: 400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages)",
+  "sectors": "(agent failed: 400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages)",
+  "sentiment": "(agent failed: 400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages)",
+  "themes": "(agent failed: 400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages)",
+  "social_arb": "(agent failed: 400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages)",
+  "skeptic": "(agent failed: 400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages)",
+  "synthesizer": "(agent failed: 400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages)"
+}

@@ -4,8 +4,8 @@
     "coconut water": {
       "ticker": "COCO",
       "videos": 5,
-      "views_30d_top5": 920588,
-      "comments_read": 58,
+      "views_30d_top5": 720433,
+      "comments_read": 70,
       "intent_per_100": 0.0,
       "scare_per_100": 0.0,
       "examples": []
@@ -13,7 +13,7 @@
     "sweetgreen": {
       "ticker": "SG",
       "videos": 5,
-      "views_30d_top5": 6864,
+      "views_30d_top5": 7131,
       "comments_read": 0,
       "intent_per_100": null,
       "scare_per_100": null,
@@ -22,7 +22,7 @@
     "cava": {
       "ticker": "CAVA",
       "videos": 5,
-      "views_30d_top5": 664744,
+      "views_30d_top5": 785229,
       "comments_read": 300,
       "intent_per_100": 0.3,
       "scare_per_100": 0.0,
@@ -33,33 +33,33 @@
     "dutch bros": {
       "ticker": "BROS",
       "videos": 5,
-      "views_30d_top5": 370984,
-      "comments_read": 212,
-      "intent_per_100": 0.9,
-      "scare_per_100": 0.5,
+      "views_30d_top5": 613120,
+      "comments_read": 300,
+      "intent_per_100": 1.0,
+      "scare_per_100": 0.3,
       "examples": [
         "sick video bro but my jaw dropped after i saw those eyebrows \ud83e\udd23\ud83e\udd23\ud83e\udd23",
         "alternate title: 2 high grown chads hanging out at a kids trampoline park",
-        "fully thought you guys would be better on trampolines lmao, i thought every kid in the netherlands did gtramp growing up"
+        "waited so long for this \ud83d\udcaa\u2764"
       ]
     },
     "starbucks": {
       "ticker": "SBUX",
       "videos": 5,
-      "views_30d_top5": 2915865,
-      "comments_read": 500,
-      "intent_per_100": 4.8,
-      "scare_per_100": 1.0,
+      "views_30d_top5": 1634274,
+      "comments_read": 458,
+      "intent_per_100": 7.0,
+      "scare_per_100": 1.3,
       "examples": [
-        "worth adding for anyone following the numbers: two days before this video went up, starbucks reported its fiscal 2026 results. fourth-quarter comparable sales r",
-        "i amazed that this scam lasted as long as it did.  goes to show you how gullible people are.",
-        "their coffee has a cancer causing ingredient in it. people are not buying cancer in a cup."
+        "the hype for these cups seems fake",
+        "my 17 teen talked to me about applying to starbucks and i flat out told her no and here is why.\n1-they do not pay the proper wage for the amount that is require",
+        "personal policy: if i don't know what i'm buying, i'm not paying! \n\ni love lego's minifigure series that they insist on making blind boxes. it used to be in a b"
       ]
     },
     "birkenstock": {
       "ticker": "BIRK",
       "videos": 5,
-      "views_30d_top5": 331846,
+      "views_30d_top5": 334107,
       "comments_read": 45,
       "intent_per_100": 0.0,
       "scare_per_100": 2.2,
@@ -70,62 +70,62 @@
     "hoka": {
       "ticker": "DECK",
       "videos": 5,
-      "views_30d_top5": 940209,
-      "comments_read": 122,
-      "intent_per_100": 4.9,
+      "views_30d_top5": 859678,
+      "comments_read": 91,
+      "intent_per_100": 5.5,
       "scare_per_100": 0.0,
       "examples": [
+        "\u2705 lowest verified prices:\n\u2022 hoka transport 2(best overall): https://geni.us/yxdlaa\n\u2022 hoka bondi 9 (most comfortable): https://geni.us/syo8zq\n\u2022 hoka gaviota 6 (b",
         "i think a very interesting option for seniors is the kybun. they have a unique sole technology which is not soft, but elastic and is especially made for seniors",
-        "i wear the hoka transport like the person below mentioned ~~when i'm not wearing my brooks adrenaline. the hoka is very sturdy, not bouncy and gave good support",
-        "\u2705 lowest verified prices:\n\u2022 hoka transport 2(best overall): https://geni.us/yxdlaa\n\u2022 hoka bondi 9 (most comfortable): https://geni.us/syo8zq\n\u2022 hoka gaviota 6 (b"
+        "i wear the hoka transport like the person below mentioned ~~when i'm not wearing my brooks adrenaline. the hoka is very sturdy, not bouncy and gave good support"
       ]
     },
     "on running shoes": {
       "ticker": "ONON",
       "videos": 5,
-      "views_30d_top5": 285346,
-      "comments_read": 170,
-      "intent_per_100": 8.8,
-      "scare_per_100": 0.6,
+      "views_30d_top5": 1047382,
+      "comments_read": 256,
+      "intent_per_100": 10.5,
+      "scare_per_100": 0.0,
       "examples": [
         "i'm chinese and i bought my pair of li-ning red hare 9 ultra thanks to your recommendation. \nand this is a better pair than superblast in my opinion. what a cra",
-        "2026 is the year i fully transitioned to chinese shoes. i bought a complete rotation (leili 2.0, dynafish xiaonian, mega3pro and c202 g9 2) for about us$228. in",
-        "love these best of videos and always wait for yours, ben. the fact you buy every single pair means you are 100% unbiased. also, just started buying your running"
+        "love these best of videos and always wait for yours, ben. the fact you buy every single pair means you are 100% unbiased. also, just started buying your running",
+        "always a pleasure seeing a new video from you in my feed! and 20% off for bf! glad i waited until today to buy the things i've been eyeballing for a while. \ud83d\ude05"
       ]
     },
     "crocs": {
       "ticker": "CROX",
       "videos": 5,
-      "views_30d_top5": 2438791,
-      "comments_read": 199,
-      "intent_per_100": 1.5,
-      "scare_per_100": 0.5,
+      "views_30d_top5": 2685640,
+      "comments_read": 288,
+      "intent_per_100": 1.7,
+      "scare_per_100": 4.2,
       "examples": [
-        "se sorprenden por crocs fake",
-        "classic lined crocs are the best imo.",
-        "it\u2019s not my fault that my grandma bought me camouflage crocs\ud83d\ude2d"
+        "everything is poison no matter the form, control by comfort, while the healthy stuff is expensive and we can barely get by to get the things we need to move on ",
+        "how can you even tell the difference between authentic material and toxic knockoffs?",
+        "ok now everything is toxic. i\u2019ll die in the next minute."
       ]
     },
     "elf cosmetics": {
       "ticker": "ELF",
       "videos": 5,
-      "views_30d_top5": 6722022,
-      "comments_read": 412,
-      "intent_per_100": 9.2,
-      "scare_per_100": 0.5,
+      "views_30d_top5": 5797600,
+      "comments_read": 315,
+      "intent_per_100": 10.2,
+      "scare_per_100": 0.6,
       "examples": [
         "is anyone gonna talk about how straight she was able to get that white line on her face in the beginning?\ud83d\ude2d\ud83d\ude2d",
         "girl that contour is borderline purple \ud83d\ude2d",
-        "the line is so perfect!"
+        "why is nobody talking about that straight line"
       ]
     },
     "celsius energy drink": {
       "ticker": "CELH",
       "videos": 5,
-      "views_30d_top5": 52148,
-      "comments_read": 104,
-      "intent_per_100": 1.9,
-      "scare_per_100": 1.9,
+      "views_30d_top5": 44021,
+      "comments_read": 44,
+      "intent_per_100": 4.5,
+      "scare_per_100": 4.5,
       "examples": [
         "take my money you bloody \ud83d\udc10",
         "sucralose isn't just an \"artificial sweetener.\" it has an  extremely long chemical forumla that is just one atom away from rat poison, and it's neurotoxic.",
@@ -135,35 +135,33 @@
     "swatch": {
       "ticker": "UHR.SW",
       "videos": 5,
-      "views_30d_top5": 467146,
-      "comments_read": 181,
-      "intent_per_100": 2.2,
-      "scare_per_100": 1.1,
+      "views_30d_top5": 25627,
+      "comments_read": 8,
+      "intent_per_100": 12.5,
+      "scare_per_100": 0.0,
       "examples": [
-        "why is the acting industry obsessed with pairing a younger female actress with actors more than a decade older than them? it instantly gives me the ick and make",
-        "6:35 thank you!!! finally someone else noticed and said it out loud. i've been saying it since the trailer came out. ak's expressions seem so forced and fake. l",
-        "box office india website is active again, enough of the fake collection numbers\u2764"
+        "as a proud owner of many omega's, i had to own this!  more of us serious omega collectors collect these swatch omega collabs than you would ever believe.  i hav"
       ]
     },
     "ozempic": {
       "ticker": "NVO",
       "videos": 5,
-      "views_30d_top5": 246993,
-      "comments_read": 192,
-      "intent_per_100": 2.1,
-      "scare_per_100": 1.0,
+      "views_30d_top5": 425418,
+      "comments_read": 287,
+      "intent_per_100": 3.5,
+      "scare_per_100": 0.7,
       "examples": [
         "who the hell believe what fda say. they are a scam",
-        "ok but i had sudenn blindness 2 years ago among other very strange supernatural things that were happening. and i did not take any medicine at all, any medicine",
-        "it's wild how your body wants to heal by sarah kline is not talked about more. it's so powerful."
+        "it's wild how your body wants to heal by sarah kline is not talked about more. it's so powerful.",
+        "ok but i had sudenn blindness 2 years ago among other very strange supernatural things that were happening. and i did not take any medicine at all, any medicine"
       ]
     },
     "hims": {
       "ticker": "HIMS",
       "videos": 5,
-      "views_30d_top5": 12707,
-      "comments_read": 21,
-      "intent_per_100": 4.8,
+      "views_30d_top5": 9807,
+      "comments_read": 18,
+      "intent_per_100": 5.6,
       "scare_per_100": 0.0,
       "examples": [
         "check out the financials of amat, i\u2019m liking their valuation under 300 billion. good growth, margins, net income, earnings yields, and stock buybacks with disci"
@@ -172,47 +170,47 @@
     "robinhood": {
       "ticker": "HOOD",
       "videos": 5,
-      "views_30d_top5": 456590,
-      "comments_read": 206,
-      "intent_per_100": 1.0,
-      "scare_per_100": 0.5,
+      "views_30d_top5": 184115,
+      "comments_read": 103,
+      "intent_per_100": 1.9,
+      "scare_per_100": 1.0,
       "examples": [
-        "i dunno if the market guy's telling you to sell it's because he's buying at the bottom. hedge your positions with options rather than sell if you believe in you",
         "literally, every single person on youtube right now is screaming crash....it's already crashed. \ud83d\ude44.\n\ni love people that are extremely wealthy casually screaming ",
+        "i dunno if the market guy's telling you to sell it's because he's buying at the bottom. hedge your positions with options rather than sell if you believe in you",
         "they will have korean stocks once all the big guys have bought enough to dump on all the new consumers"
       ]
     },
     "pokemon cards": {
       "ticker": "NTDOY",
       "videos": 5,
-      "views_30d_top5": 665999,
-      "comments_read": 335,
-      "intent_per_100": 6.9,
-      "scare_per_100": 2.1,
+      "views_30d_top5": 1227392,
+      "comments_read": 215,
+      "intent_per_100": 3.7,
+      "scare_per_100": 2.8,
       "examples": [
-        "\u201cinstead of scamming you and walking away with 20% value, i\u2019ll only scam you and walk away with 10% value.\u201d\nyou\u2019re doing gods work bro\ud83d\ude4f\ud83c\udffc\ud83d\ude4f\ud83c\udffc\ud83d\ude4f\ud83c\udffc",
-        "is this the fake white knight?",
-        "\"yeah, sorry buddy, this is fake. i can take it off your hands though.\""
+        "it's almost like paying any amount over $30 for a single piece of shiny cardboard is a complete scam",
+        "golds aren't my favorite, but i honestly think they look sick in my binder of favorite modern grails, and mix of vintage grails binder so awsome!\ud83e\udd18",
+        "see normally you use sorting and pallet cleanser pitch black to reset the odds and get the taste out of your mouth all in one \ud83e\udd14\ud83d\ude09 since delta reign is the new se"
       ]
     },
     "gta 6": {
       "ticker": "TTWO",
       "videos": 5,
-      "views_30d_top5": 20287545,
-      "comments_read": 414,
-      "intent_per_100": 3.4,
-      "scare_per_100": 0.7,
+      "views_30d_top5": 1759799,
+      "comments_read": 203,
+      "intent_per_100": 2.0,
+      "scare_per_100": 1.0,
       "examples": [
-        "another tip is to destroy the kitty litter labs and complete tyrones main quest line so you get the highest possible drug sell price in the game",
-        "number 10: there\u2019s also some cars at the nine1nine in downtown that consistently spawn. it\u2019s even nice after doing the questline because it\u2019s an extremely quick",
-        "the taxi driver one got me, i had no idea you could rob him after a long ride across leonida and then get banned from taxis. the gray hidden arrow is the one i "
+        "did you know you can permanently increase jason and lucia's health, stamina, and focus in gta 6 without constantly having to work out? in this video, i'm breaki",
+        "i don't have that much free time to play, so these tips and tricks hazard provides has made my gaming experience so much more enjoyable! also, i find many great",
+        "another tip is to destroy the kitty litter labs and complete tyrones main quest line so you get the highest possible drug sell price in the game"
       ]
     },
     "labubu": {
       "ticker": "9992.HK",
       "videos": 5,
-      "views_30d_top5": 342965,
-      "comments_read": 78,
+      "views_30d_top5": 1462350,
+      "comments_read": 106,
       "intent_per_100": 0.0,
       "scare_per_100": 0.0,
       "examples": []
@@ -220,35 +218,36 @@
     "uggs": {
       "ticker": "DECK",
       "videos": 5,
-      "views_30d_top5": 1031041,
-      "comments_read": 190,
-      "intent_per_100": 0.0,
-      "scare_per_100": 6.8,
+      "views_30d_top5": 707638,
+      "comments_read": 233,
+      "intent_per_100": 3.4,
+      "scare_per_100": 1.7,
       "examples": [
-        "the fake one is better quality than the real\ud83d\ude02",
-        "i like the fake one",
-        "q: why fake shoes are not coppied better in details?"
+        "imagine buying xerox then trade marking the word \"photocopier\" and telling all other photocopy manufacturers they can't use that word to market their copy machi",
+        "pamela anderson famously wore ugg boots on the beach while filming baywatch in the mid-to-late 1990s\u2014 the boots, as a fashion must-have, then exploded and were ",
+        "i always sympathise with the underdog. i wish he had won the lawsuit."
       ]
     },
     "barbie": {
       "ticker": "MAT",
       "videos": 5,
-      "views_30d_top5": 2081321,
-      "comments_read": 0,
-      "intent_per_100": null,
-      "scare_per_100": null,
+      "views_30d_top5": 1921705,
+      "comments_read": 18,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
       "examples": []
     },
     "build a bear": {
       "ticker": "BBW",
       "videos": 5,
-      "views_30d_top5": 67969,
-      "comments_read": 55,
-      "intent_per_100": 3.6,
-      "scare_per_100": 0.0,
+      "views_30d_top5": 492263,
+      "comments_read": 80,
+      "intent_per_100": 2.5,
+      "scare_per_100": 1.2,
       "examples": [
-        "i dont like these weird shaped bears and i dont like the licensed characters much either.  the point of build a bear is to make a custom bear from scratch but t",
-        "i just ordered the gingerbread house bear \ud83c\udf1e"
+        "lol this sick\u2764\ud83d\ude02",
+        "i had a build a bear once. i didn't get to go to a store since, at the time, we didn't live close enough to one, so i had to order it online. her name was peanu",
+        "omg the bunny is adorable \u2764 pleaaaaaaase bab, put it online \u2764\ud83d\ude2d"
       ]
     }
   },

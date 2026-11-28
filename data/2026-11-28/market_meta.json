@@ -1,9 +1,8 @@
 {
   "n_tickers": 333,
-  "got": 329,
+  "got": 330,
   "missing": [
     "AQUA",
-    "COST",
     "HES",
     "MMC"
   ],

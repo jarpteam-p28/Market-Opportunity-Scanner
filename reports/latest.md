@@ -1,5 +1,5 @@
-# Market Opportunity Scan — 2026-11-21
-_Data through 2026-11-21. Research only, not investment advice._
+# Market Opportunity Scan — 2026-11-28
+_Data through 2026-11-28. Research only, not investment advice._
 
 ## Thesis (agents)
 (agent failed: 400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages)
@@ -9,85 +9,85 @@ _Data through 2026-11-21. Research only, not investment advice._
 
 | | Last | 1 wk | 1 mo | 3 mo | YTD | >50d | >200d |
 |---|---|---|---|---|---|---|---|
-| S&P 500 (SPY) | 689.81 | -8.6% | -9.7% | -9.4% | +1.9% | ❌ | ❌ |
+| S&P 500 (SPY) | 728.32 | +1.7% | -5.7% | -5.1% | +7.6% | ❌ | ❌ |
 
-- VIX 35.89 · 10-yr yield 4.91 · dollar 1-mo +2.5%
-- Equal-weight vs S&P (1 mo): +5.3% · small caps vs S&P: +2.7% · credit appetite (HYG/IEF): -1.3%
+- VIX 23.81 · 10-yr yield 4.94 · dollar 1-mo +2.3%
+- Equal-weight vs S&P (1 mo): +6.5% · small caps vs S&P: +3.2% · credit appetite (HYG/IEF): -2.0%
 - 10-year yield below the 5% danger line
-- Breadth: 43.5% of sector top-10 names above their 50-day, 51.9% above 200-day
+- Breadth: 57.4% of sector top-10 names above their 50-day, 64.8% above 200-day
 
 ## 2. Is it only the Magnificent 7?
 **Broadening: the average stock is keeping up or leading**
 
 | | 1 wk | 1 mo | 3 mo | YTD |
 |---|---|---|---|---|
-| Mag 7 (equal weight) | -8.5% | -9.8% | -17.4% | -15.1% |
-| S&P 500 | -8.6% | -9.7% | -9.4% | +1.9% |
-| Average stock (RSP) | -6.2% | -4.9% | -6.2% | +9.6% |
+| Mag 7 (equal weight) | -2.2% | -11.1% | -18.8% | -17.0% |
+| S&P 500 | +1.7% | -5.7% | -5.1% | +7.6% |
+| Average stock (RSP) | +3.2% | +0.4% | -0.7% | +15.4% |
 
-Each: AAPL -1.6% (1 mo) · MSFT -6.8% (1 mo) · NVDA -40.8% (1 mo) · GOOGL -18.2% (1 mo) · AMZN -1.4% (1 mo) · META -13.6% (1 mo) · TSLA -7.7% (1 mo)
-Mag 7 = 38.9% of the market cap of all tracked large caps.
+Each: AAPL +4.4% (1 mo) · MSFT -7.0% (1 mo) · NVDA -30.1% (1 mo) · GOOGL -15.4% (1 mo) · AMZN -0.2% (1 mo) · META +2.7% (1 mo) · TSLA -1.0% (1 mo)
+Mag 7 = 39.6% of the market cap of all tracked large caps.
 
 ## 3. Sector rotation (vs S&P, last month)
 | Rank | Sector | 1 wk | 1 mo | 3 mo | vs S&P 1 mo | Rank change vs last week | >50d | >200d |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Consumer Staples (XLP) | -2.0% | +0.5% | +4.1% | +10.2% | = | ✅ | ✅ |
-| 2 | Real Estate (XLRE) | -4.3% | -0.1% | -5.5% | +9.6% | ▲4 | ❌ | ❌ |
-| 3 | Utilities (XLU) | -3.1% | -0.4% | -0.5% | +9.3% | ▲2 | ✅ | ❌ |
-| 4 | Consumer Discretionary (XLY) | -6.3% | -2.2% | -4.7% | +7.5% | = | ❌ | ❌ |
-| 4 | Health Care (XLV) | -6.1% | -2.2% | +1.8% | +7.5% | ▼3 | ✅ | ✅ |
-| 6 | Financials (XLF) | -7.0% | -3.7% | -5.9% | +6.0% | ▼3 | ❌ | ✅ |
-| 7 | Industrials (XLI) | -7.4% | -6.2% | -12.4% | +3.5% | ▲1 | ❌ | ❌ |
-| 8 | Materials (XLB) | -7.4% | -6.5% | -9.4% | +3.2% | ▼1 | ❌ | ❌ |
-| 9 | Communication (XLC) | -8.0% | -6.9% | -10.6% | +2.8% | ▲1 | ❌ | ❌ |
-| 10 | Energy (XLE) | -6.9% | -10.4% | -3.5% | -0.7% | ▼1 | ❌ | ✅ |
-| 11 | Technology (XLK) | -12.5% | -18.3% | -17.1% | -8.6% | = | ❌ | ❌ |
+| 1 | Consumer Staples (XLP) | +3.1% | +6.7% | +9.2% | +12.4% | = | ✅ | ✅ |
+| 2 | Real Estate (XLRE) | +2.9% | +4.8% | +0.1% | +10.5% | ▲1 | ✅ | ✅ |
+| 3 | Communication (XLC) | +4.6% | +4.2% | -4.6% | +9.9% | ▲6 | ❌ | ❌ |
+| 4 | Consumer Discretionary (XLY) | +3.5% | +4.0% | +2.6% | +9.7% | = | ✅ | ✅ |
+| 5 | Utilities (XLU) | +1.7% | +2.9% | +3.1% | +8.6% | ▼3 | ✅ | ❌ |
+| 6 | Health Care (XLV) | +3.8% | +2.5% | +8.0% | +8.2% | ▼1 | ✅ | ✅ |
+| 7 | Financials (XLF) | +2.8% | +1.8% | -1.3% | +7.5% | ▼2 | ✅ | ✅ |
+| 8 | Materials (XLB) | +5.5% | +0.6% | -1.5% | +6.3% | ▼1 | ✅ | ✅ |
+| 9 | Industrials (XLI) | +2.6% | -1.7% | -6.3% | +4.0% | ▼1 | ❌ | ❌ |
+| 10 | Energy (XLE) | +1.3% | -9.9% | -1.0% | -4.2% | = | ❌ | ✅ |
+| 11 | Technology (XLK) | -0.3% | -16.2% | -13.7% | -10.5% | = | ❌ | ❌ |
 
 ## 4. Talk vs. tape: themes
 | Theme | 1 mo | 3 mo | vs S&P 1 mo | Reddit talk change | Google Trends change | X | Read |
 |---|---|---|---|---|---|---|---|
-| Distribution moats | -0.9% | +6.1% | +8.8% | – | – | – | STEALTH - price leading, talk quiet |
-| Water | -3.5% | +2.0% | +6.2% | – | -11.9% | – | NEUTRAL |
-| AI efficiency wave | -6.6% | +0.2% | +3.1% | – | -42.8% | – | NEUTRAL |
-| Cooling | -11.5% | -18.4% | -1.8% | – | -6.2% | – | NEUTRAL |
-| Precious metals | -13.7% | -25.7% | -4.0% | – | +33.6% | – | EARLY - talk rising, price not yet (social-arbitrage watch) |
-| AI data centers | -14.5% | -24.8% | -4.8% | – | -18.3% | – | NEUTRAL |
-| Power for AI | -14.6% | -17.5% | -4.9% | – | -29.6% | – | NEUTRAL |
-| AI software | -15.3% | -21.2% | -5.6% | – | -17.5% | – | NEUTRAL |
-| Crypto | -16.1% | -39.0% | -6.4% | – | +28.4% | – | EARLY - talk rising, price not yet (social-arbitrage watch) |
-| Robotics | -16.3% | -21.6% | -6.6% | – | -24.7% | – | NEUTRAL |
-| AI chips | -21.0% | -33.8% | -11.3% | – | +89.6% | – | EARLY - talk rising, price not yet (social-arbitrage watch) |
-| Nuclear | -21.9% | -36.6% | -12.2% | – | -16.7% | – | NEUTRAL |
-| Copper & grid materials | -22.5% | -30.5% | -12.7% | – | +16.0% | – | NEUTRAL |
-| Memory chips | -26.7% | -44.7% | -17.0% | – | -15.2% | – | NEUTRAL |
+| Distribution moats | +0.1% | +9.0% | +5.8% | – | – | – | STEALTH - price leading, talk quiet |
+| Water | -1.5% | +4.1% | +4.2% | – | -48.0% | – | STEALTH - price leading, talk quiet |
+| Cooling | -1.8% | -21.4% | +3.9% | – | -6.6% | – | NEUTRAL |
+| AI efficiency wave | -4.6% | +4.1% | +1.1% | – | -53.5% | – | NEUTRAL |
+| Robotics | -9.7% | -22.1% | -4.0% | – | -12.7% | – | NEUTRAL |
+| AI software | -10.1% | -22.3% | -4.4% | – | -22.2% | – | NEUTRAL |
+| Power for AI | -13.3% | -21.7% | -7.6% | – | -42.2% | – | NEUTRAL |
+| AI data centers | -14.6% | -27.7% | -8.9% | – | -35.1% | – | NEUTRAL |
+| Memory chips | -18.2% | -50.9% | -12.5% | – | -78.0% | – | NEUTRAL |
+| AI chips | -20.0% | -40.0% | -14.3% | – | +28.4% | – | EARLY - talk rising, price not yet (social-arbitrage watch) |
+| Precious metals | -20.6% | -24.5% | -14.9% | – | +19.0% | – | NEUTRAL |
+| Copper & grid materials | -20.9% | -32.3% | -15.2% | – | -3.1% | – | NEUTRAL |
+| Crypto | -21.8% | -38.4% | -16.1% | – | +6.3% | – | NEUTRAL |
+| Nuclear | -24.5% | -36.2% | -18.8% | – | -39.3% | – | NEUTRAL |
 
-- **Distribution moats** leaders (1 mo): COST +8.4%, MCD +8.2%, UPS +6.2%
-- **Water** leaders (1 mo): VLTO +11.2%, WTRG +5.2%, AWK +5.0%
-- **AI efficiency wave** leaders (1 mo): UPS +6.2%, WMT +5.6%, FDX +0.0%
-- **Cooling** leaders (1 mo): MOD -7.8%, JCI -9.0%, CARR -11.2%
-- **Precious metals** leaders (1 mo): WPM -10.9%, AEM -14.1%, NEM -17.0%
-- **AI data centers** leaders (1 mo): EQIX +2.1%, ANET -2.0%, DLR -5.0%
-- **Power for AI** leaders (1 mo): PWR +1.2%, TLN +0.5%, NRG -6.5%
-- **AI software** leaders (1 mo): MSFT -6.8%, SNOW -18.8%, PLTR -26.9%
-- **Crypto** leaders (1 mo): RIOT +25.9%, MARA -29.8%, HOOD -35.6%
-- **Robotics** leaders (1 mo): TSLA -7.7%, ISRG -10.1%, ROK -14.3%
-- **AI chips** leaders (1 mo): AVGO -5.8%, AMD -16.4%, ASML -18.8%
-- **Nuclear** leaders (1 mo): BWXT -14.5%, LEU -21.8%, OKLO -26.5%
-- **Copper & grid materials** leaders (1 mo): TECK -17.7%, SCCO -26.3%, FCX -28.8%
-- **Memory chips** leaders (1 mo): WDC -26.3%, STX -28.8%, MU -30.6%
+- **Distribution moats** leaders (1 mo): COST +15.0%, HD +14.0%, MCD +12.8%
+- **Water** leaders (1 mo): VLTO +16.8%, WTRG +11.2%, AWK +10.7%
+- **Cooling** leaders (1 mo): MOD -1.9%, CARR -2.6%, TT -9.4%
+- **AI efficiency wave** leaders (1 mo): WMT +12.1%, UPS +8.2%, TRV +3.4%
+- **Robotics** leaders (1 mo): SYM -0.7%, TSLA -1.0%, ISRG -3.2%
+- **AI software** leaders (1 mo): MSFT -7.0%, PLTR -12.5%, CRM -18.1%
+- **Power for AI** leaders (1 mo): TLN +3.4%, NRG -2.8%, PWR -4.3%
+- **AI data centers** leaders (1 mo): EQIX -1.8%, ANET -6.4%, DLR -7.0%
+- **Memory chips** leaders (1 mo): WDC -26.3%, STX -27.0%, MU -34.2%
+- **AI chips** leaders (1 mo): AVGO -11.2%, TSM -19.6%, ASML -20.3%
+- **Precious metals** leaders (1 mo): WPM +3.7%, AEM -5.4%, NEM -5.9%
+- **Copper & grid materials** leaders (1 mo): TECK -14.4%, SCCO -23.4%, FCX -23.8%
+- **Crypto** leaders (1 mo): RIOT +22.1%, MARA -23.9%, HOOD -25.7%
+- **Nuclear** leaders (1 mo): BWXT -13.4%, NNE -23.0%, OKLO -23.1%
 
 ## 5a. AI concentration-risk watch
-**Stress in the AI chain: ORCL, CRWV, NVDA, GOOGL, META** (chip index SMH 1 mo -23.6%)
+**Stress in the AI chain: ORCL, CRWV, NVDA, GOOGL** (chip index SMH 1 mo -22.5%)
 
 | Ticker | 1 mo | 3 mo | vs chips 1 mo | >50d | >200d |
 |---|---|---|---|---|---|
-| ORCL | -19.4% | -28.7% | +4.2% | ❌ | ❌ |
-| CRWV | -28.9% | -54.2% | -5.4% | ❌ | ❌ |
-| NVDA | -40.8% | -39.7% | -17.3% | ❌ | ❌ |
-| MSFT | -6.8% | -0.4% | +16.7% | ❌ | ✅ |
-| AMZN | -1.4% | -5.8% | +22.1% | ❌ | ✅ |
-| GOOGL | -18.2% | -23.7% | +5.4% | ❌ | ❌ |
-| META | -13.6% | +0.4% | +10.0% | ❌ | ❌ |
+| ORCL | -25.9% | -28.7% | -3.4% | ❌ | ❌ |
+| CRWV | -30.9% | -47.6% | -8.5% | ❌ | ❌ |
+| NVDA | -30.1% | -30.7% | -7.6% | ❌ | ❌ |
+| MSFT | -7.0% | -3.8% | +15.5% | ❌ | ✅ |
+| AMZN | -0.2% | -4.6% | +22.3% | ❌ | ✅ |
+| GOOGL | -15.4% | -20.6% | +7.1% | ❌ | ❌ |
+| META | +2.7% | +8.9% | +25.2% | ❌ | ✅ |
 
 ## 5e. Narrative meters (talk vs its own usual level)
 | Narrative | Reddit per 1k posts | Change | Headlines per 1k | Change | Dev/IT posts | Accelerating? |
@@ -99,172 +99,166 @@ Mag 7 = 38.9% of the market cap of all tracked large caps.
 ## 5b. Rising talk on Reddit (at least double the usual mentions)
 | Ticker | Mentions | Usual | Change | 1 mo price | >50d |
 |---|---|---|---|---|---|
-| ZS | 20 | 0.0 | +2000.0% | – | – |
-| QQQM | 19 | 0.0 | +1900.0% | – | – |
-| PUMP | 86 | 4.5 | +1481.8% | – | – |
-| LULU | 11 | 0.0 | +1100.0% | – | – |
-| DOW | 11 | 0.0 | +1100.0% | -8.7% | ❌ |
-| UNH | 8 | 0.0 | +800.0% | -20.0% | ❌ |
-| PANW | 8 | 0.0 | +800.0% | -3.3% | ❌ |
-| LINE | 8 | 0.0 | +800.0% | – | – |
-| SO | 96 | 10.5 | +743.5% | +0.1% | ✅ |
-| HPE | 7 | 0.0 | +700.0% | – | – |
-| PD | 6 | 0.0 | +600.0% | – | – |
-| CRWD | 30 | 3.5 | +588.9% | -3.6% | ❌ |
-| TQQQ | 42 | 5.2 | +588.0% | – | – |
-| VGT | 11 | 0.8 | +585.7% | – | – |
-| IONQ | 5 | 0.0 | +500.0% | – | – |
+| NP | 29 | 0.0 | +2900.0% | – | – |
+| HP | 6 | 0.0 | +600.0% | – | – |
+| SAP | 5 | 0.0 | +500.0% | – | – |
+| RTH | 5 | 0.0 | +500.0% | – | – |
+| RR | 7 | 1.0 | +300.0% | – | – |
+| IBKR | 16 | 5.8 | +151.9% | – | – |
 
 ## 5c. Consumer social-arb watch (Google searches, last 4 weeks vs prior 12)
 | Search term | Ticker | Search vs prior 12 wks | vs same weeks last year | 12-mo high | YouTube buying-intent /100 comments | Scare posts | 1 mo price | 3 mo price | vs rival 3 mo | Mkt cap $B | Short % | Read |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| gta 6 | TTWO | +942.1% | +3200.0% | ✅ | 2.5 | 0 | +1.1% | -10.1% | – | 39.3 | +5.0% | 🔥 EARLY - search spike, price and news not there yet: verify (stores, reviews, analyst coverage) |
-| uggs | DECK | +133.1% | -43.1% | ❌ | 3.2 | 0 | -8.6% | -15.4% | – | 10.4 | +9.3% | 🔥 EARLY - search spike, price and news not there yet: verify (stores, reviews, analyst coverage) |
-| starbucks | SBUX | +23.4% | -2.4% | ❌ | 5.0 | 0 | +1.8% | -3.5% | – | 117.6 | +4.3% |  |
-| barbie | MAT | +15.4% | -11.8% | ❌ | 0.5 | 0 | -19.1% | -7.5% | – | 3.9 | +15.1% |  |
-| dutch bros | BROS | +8.1% | -1.4% | ❌ | 1.9 | 0 | -21.5% | -36.9% | SBUX -33.4% | 4.5 | +41.1% |  |
-| build a bear | BBW | +7.6% | -3.0% | ❌ | 2.1 | 0 | +11.6% | -29.3% | – | 0.3 | +25.7% |  |
-| hims | HIMS | +5.5% | -11.4% | ❌ | 9.5 | 0 | -49.9% | -53.0% | – | 3.4 | +26.5% |  |
-| pokemon cards | NTDOY | +2.3% | +42.9% | ❌ | 2.3 | 0 | -2.2% | -1.8% | – | 62.6 | – |  |
-| robinhood | HOOD | +0.2% | -5.4% | ❌ | 0.0 | 0 | -35.6% | -40.0% | – | 56.0 | +4.5% |  |
-| ozempic | NVO | -1.0% | -34.5% | ❌ | 1.1 | 0 | -4.1% | -19.4% | – | 166.7 | +1.2% |  |
-| sweetgreen | SG | -2.4% | -1.2% | ❌ | – | 0 | +19.0% | +73.5% | – | 1.4 | +23.3% |  |
-| elf cosmetics | ELF | -3.8% | -27.0% | ❌ | 9.8 | 0 | -10.0% | -2.3% | – | 6.1 | +8.3% |  |
-| cava | CAVA | -3.9% | +15.3% | ❌ | 0.0 | 0 | -10.7% | -32.1% | – | 5.7 | +14.3% |  |
-| birkenstock | BIRK | -10.4% | -35.8% | ❌ | 3.8 | 0 | -0.6% | -5.1% | – | 5.5 | +12.9% |  |
-| hoka | DECK | -11.2% | -36.3% | ❌ | 2.3 | 0 | -8.6% | -15.4% | – | 10.4 | +9.3% |  |
-| labubu | 9992.HK | -11.8% | -91.0% | ❌ | 4.2 | 0 | +9.3% | -5.8% | – | 184.8 | – |  |
-| on running shoes | ONON | -12.0% | -25.0% | ❌ | 6.2 | 0 | -11.9% | +1.6% | NKE +19.9% | 10.0 | +11.6% |  |
-| crocs | CROX | -13.6% | -33.8% | ❌ | 0.0 | 0 | +27.8% | +22.9% | – | 7.1 | +13.0% |  |
-| celsius energy drink | CELH | -13.9% | -39.6% | ❌ | 4.2 | 0 | +0.4% | -18.8% | – | 7.1 | +12.0% |  |
-| swatch | UHR.SW | -16.3% | +0.0% | ❌ | 1.7 | 0 | +5.3% | +0.1% | – | 9.8 | – |  |
-| coconut water | COCO | -20.7% | +4.0% | ❌ | 2.4 | 0 | +9.1% | +1.6% | – | 3.7 | +15.6% |  |
+| gta 6 | TTWO | +1636.8% | +7233.3% | ✅ | 2.0 | 0 | +17.9% | -2.2% | – | 43.1 | +5.1% | 🔥 EARLY - search spike, price and news not there yet: verify (stores, reviews, analyst coverage) |
+| uggs | DECK | +200.0% | -26.0% | ✅ | 3.4 | 0 | +7.7% | -0.9% | – | 11.6 | +8.1% | 🔥 EARLY - search spike, price and news not there yet: verify (stores, reviews, analyst coverage) |
+| build a bear | BBW | +31.6% | +11.7% | ❌ | 2.5 | 0 | +13.9% | -3.1% | – | 0.4 | +25.1% |  |
+| starbucks | SBUX | +30.5% | +16.7% | ❌ | 7.0 | 0 | +6.0% | +1.5% | – | 124.0 | +5.1% |  |
+| birkenstock | BIRK | +22.2% | -19.6% | ❌ | 0.0 | 0 | +14.9% | +1.9% | – | 6.0 | +13.7% |  |
+| dutch bros | BROS | +20.2% | +8.0% | ❌ | 1.0 | 0 | -15.5% | -27.3% | SBUX -28.8% | 5.0 | +36.6% |  |
+| barbie | MAT | +15.4% | -16.7% | ❌ | 0.0 | 0 | -8.2% | -7.3% | – | 4.0 | +15.0% |  |
+| hoka | DECK | +13.9% | -21.2% | ❌ | 5.5 | 0 | +7.7% | -0.9% | – | 11.6 | +8.1% |  |
+| crocs | CROX | +11.4% | -23.5% | ❌ | 1.7 | 0 | +35.4% | +32.6% | – | 7.4 | +10.5% |  |
+| pokemon cards | NTDOY | +5.0% | +39.9% | ❌ | 3.7 | 0 | +9.5% | +2.7% | – | 65.9 | – |  |
+| on running shoes | ONON | +4.3% | -16.2% | ❌ | 10.5 | 0 | -0.5% | +10.2% | NKE +14.9% | 10.6 | +9.9% |  |
+| swatch | UHR.SW | +2.4% | +16.7% | ❌ | 12.5 | 0 | +21.1% | +14.0% | – | 11.0 | – |  |
+| robinhood | HOOD | +1.6% | -2.0% | ❌ | 1.9 | 0 | -25.7% | -34.9% | – | 61.2 | +4.7% |  |
+| elf cosmetics | ELF | +1.4% | -21.3% | ❌ | 10.2 | 0 | -2.1% | +8.5% | – | 6.7 | +7.5% |  |
+| hims | HIMS | -0.3% | -13.9% | ❌ | 5.6 | 0 | -48.8% | -48.0% | – | 3.5 | +26.8% |  |
+| labubu | 9992.HK | -2.9% | -90.2% | ❌ | 0.0 | 0 | +9.7% | -11.0% | – | 185.6 | – |  |
+| cava | CAVA | -6.3% | +11.7% | ❌ | 0.3 | 0 | +2.7% | -16.7% | – | 6.5 | +13.4% |  |
+| ozempic | NVO | -8.1% | -39.2% | ❌ | 3.5 | 0 | +7.3% | -10.0% | – | 181.0 | +1.3% |  |
+| sweetgreen | SG | -12.9% | -11.6% | ❌ | – | 0 | +1.3% | +63.4% | – | 1.4 | +21.8% |  |
+| celsius energy drink | CELH | -16.1% | -43.0% | ❌ | 4.5 | 0 | +8.0% | -8.4% | – | 7.6 | +11.2% |  |
+| coconut water | COCO | -23.9% | -0.8% | ❌ | 0.0 | 0 | +9.9% | +0.4% | – | 3.5 | +16.8% |  |
 
 ## 5h. Discovery: new things people are talking about (wide funnel, not yet on any list)
-- Google rising searches for 'sold out': noah kahan sold out (+259350%), noah kahan tickets sold out (+109550%), noah kahan fenway sold out (+89050%), are noah kahan tickets sold out (+71300%), is noah kahan presale sold out (+25800%), is montana millionaire sold out (+20850%)
-- Google rising searches for 'restock': zelda switch 2 restock tracker (+133700%), will nintendo restock the zelda switch 2 (+48950%), when will the zelda switch 2 restock (+45050%), zelda switch 2 restock retailers (+20900%), event restock kit mw4 (+14350%), microsoft xbox series x25 restock (+13150%)
-- Google rising searches for 'dupe': dollar tree pottery barn stocking dupe (+66200%), game of spades blue sapphire dupe of (+550%), filofax dupe (+400%), walmart lola blanket dupe (+350%), costco lola blanket dupe (+300%), best lola blanket dupe (+150%)
-- Google rising searches for 'viral': arch manning postgame celebration viral video (+183800%), morgan presley viral baby names (+178250%), trader joe mini bags viral (+67000%), harbor freight viral tool upgrade (+56500%), viral coyote pear tree video (+40000%), ancient manuscript viral dna discovery (+16500%)
-- Google rising searches for 'new flavor': oreo permanent new flavor additions (+649850%), new coca cola mr pibb flavor (+522450%), wendy's new holiday frosty flavor (+389000%), coca cola new flavor (+2150%), new oreo flavor (+1000%), sprite new flavor (+500%)
-- Google rising searches for 'where to buy': where to buy gta 6 on pc (+3850%), dove perfume where to buy (+2650%), where to buy gluten free goldfish (+2250%), gta 6 where to buy (+1650%), luxe foundation where to buy (+190%), where to buy face paint (+170%)
-- Google rising searches for 'shortage': memory chip shortage outlook 2027 (+115650%), durham water shortage (+30100%), geforce rtx 50 series supply shortage (+20950%), john stankey telecommunications labor shortage (+16300%), new mexico daycare provider shortage (+13250%), xbox console stock shortage (+12400%)
-- Google rising searches for 'waitlist': claude duet (+236900%), claude duet waitlist (+236600%), noah kahan waitlist (+111500%), dove perfume waitlist (+36550%), noah kahan waitlist tickets (+32100%), dove perfume (+28150%)
+- Google rising searches for 'sold out': noah kahan sold out (+281850%), are noah kahan tickets sold out (+75250%), is noah kahan fenway sold out (+56750%), is noah kahan presale sold out (+34950%), is montana millionaire sold out (+21900%), sk hynix sold out 2029 (+17250%)
+- Google rising searches for 'restock': zelda switch 2 restock tracker (+138700%), microsoft xbox series x25 restock (+20350%), zelda switch 2 restock retailers (+18900%), event restock kit mw4 (+17050%), do wandering traders restock (+8200%), will comfrt restock before christmas (+6850%)
+- Google rising searches for 'dupe': dollar tree pottery barn stocking dupe (+64850%), lattafa nora dupe of (+7200%), walmart lola blanket dupe (+650%), game of spades blue sapphire dupe of (+600%), krillion dupe (+400%), best lola blanket dupe (+200%)
+- Google rising searches for 'viral': arch manning postgame celebration viral video (+188900%), morgan presley viral baby names (+183850%), trader joe mini bags viral (+114600%), harbor freight viral tool upgrade (+56250%), tiktok viral potato halloween video (+18600%), ancient manuscript viral dna discovery (+16050%)
+- Google rising searches for 'new flavor': new coca cola mr pibb flavor (+633400%), wendy's new holiday frosty flavor (+10300%), new coca cola flavor (+2000%), new celsius flavor 2026 (+350%), brand new cherry flavor book (+350%), what is the new alani flavor (+250%)
+- Google rising searches for 'where to buy': where to buy jewelry gta 6 (+13050%), where to buy masks gta 6 (+12200%), where to buy cars in gta 6 (+12100%), where to buy zombix gta 6 (+7450%), where to buy adrenaline gta 6 (+5700%), where to buy gta 6 (+5350%)
+- Google rising searches for 'shortage': memory chip shortage outlook 2027 (+120000%), is there a strawberry shortage (+73600%), chg shortage (+60350%), costco water shortage (+30100%), john stankey telecommunications labor shortage (+23550%), is there a broccoli shortage (+21400%)
+- Google rising searches for 'waitlist': noah kahan (+117750%), noah kahan waitlist (+117450%), ut austin waitlist (+61450%), noah kahan waitlist tickets (+27250%), noah kahan ticket waitlist (+12650%), bubbas waitlist (+9100%)
 
 ## 5f. Catalyst calendar
-**GTA 6 launch** — 2026-11-19 (-2 days away). Benchmarks: Street year-1 units ~30-50M; online spend per monthly user ~$20-60; GTA 5 online still ~$0.6B/yr
+**GTA 6 launch** — 2026-11-19 (-9 days away). Benchmarks: Street year-1 units ~30-50M; online spend per monthly user ~$20-60; GTA 5 online still ~$0.6B/yr
 
 | Ticker | Role | 1 wk | 1 mo | 3 mo |
 |---|---|---|---|---|
-| TTWO | main | -7.8% | +1.1% | -10.1% |
-| DASH | 2nd-order + | -11.0% | -17.9% | -33.4% |
-| UBER | 2nd-order + | -8.9% | -8.1% | -20.0% |
-| SONY | 2nd-order + | +0.8% | +4.2% | +12.5% |
-| MSFT | 2nd-order + | -7.3% | -6.8% | -0.4% |
-| NFLX | 2nd-order - | -8.7% | -15.4% | -29.1% |
+| TTWO | main | +10.3% | +17.9% | -2.2% |
+| DASH | 2nd-order + | +6.9% | -0.9% | -29.1% |
+| UBER | 2nd-order + | +1.6% | +2.1% | -15.5% |
+| SONY | 2nd-order + | +2.8% | +10.9% | +12.6% |
+| MSFT | 2nd-order + | -1.1% | -7.0% | -3.8% |
+| NFLX | 2nd-order - | +4.2% | -1.7% | -25.4% |
 
 ## 5g. Big movers on the watch list this week (is the reason material or noise?)
 | Ticker | 1 wk | 1 mo | Headlines found |
 |---|---|---|---|
-| MSTR | -30.3% | -46.6% | – |
-| SMR | -27.9% | -37.5% | – |
-| MARA | -27.2% | -29.8% | – |
-| HIMS | -26.0% | -49.9% | – |
-| BE | -25.8% | -34.6% | – |
-| CRWV | -25.6% | -28.9% | – |
-| MU | -23.6% | -30.6% | – |
-| NVDA | -22.9% | -40.8% | – |
-| FCX | -22.4% | -28.8% | – |
-| MRVL | -22.0% | -45.3% | – |
-| LEU | -21.5% | -21.8% | – |
-| AMD | -20.5% | -16.4% | – |
-| HOOD | -20.2% | -35.6% | – |
-| ARM | -20.1% | -27.6% | – |
-| COIN | -20.1% | -39.7% | – |
-| TSM | -20.1% | -22.7% | – |
-| TECK | -19.5% | -17.7% | – |
-| SMCI | -19.4% | -35.8% | – |
 | SNDK | -19.4% | -45.2% | – |
-| DELL | -19.3% | -38.6% | – |
+| SYM | +16.7% | -0.7% | – |
+| AMD | -13.2% | -26.6% | – |
+| WPM | +12.8% | +3.7% | – |
+| UHR.SW | +12.7% | +21.1% | – |
+| PLTR | +12.0% | -12.5% | – |
+| ACN | +10.6% | -0.6% | – |
+| MARA | -10.6% | -23.9% | – |
+| TTWO | +10.3% | +17.9% | – |
+| DECK | +10.1% | +7.7% | – |
+| AVGO | -9.9% | -11.2% | – |
+| AEM | +9.5% | -5.4% | – |
+| CAVA | +8.8% | +2.7% | – |
+| SMR | -8.7% | -38.6% | – |
+| CRM | +8.1% | -18.1% | – |
 
 ## 5d. Most-mentioned tickers on Reddit (this scan)
 | Ticker | Mentions | 1 mo | >50d |
 |---|---|---|---|
-| NVDA | 823 | -40.8% | ❌ |
-| SPY | 371 | -9.7% | ❌ |
-| QQQ | 172 | -13.6% | ❌ |
-| VOO | 144 | – | – |
-| AMD | 129 | -16.4% | ❌ |
-| SO | 96 | +0.1% | ✅ |
-| MU | 93 | -30.6% | ❌ |
-| PUMP | 86 | – | – |
-| SNDK | 71 | -45.2% | ❌ |
-| SOXL | 66 | – | – |
-| GOOG | 55 | – | – |
-| NYT | 54 | – | – |
-| DTE | 50 | – | – |
-| NBIS | 44 | – | – |
-| TQQQ | 42 | – | – |
-| MSTR | 38 | -46.6% | ❌ |
-| SPCX | 37 | – | – |
-| GME | 37 | – | – |
-| AAPL | 36 | -1.6% | ✅ |
-| MS | 36 | -9.4% | ❌ |
+| NVDA | 81 | -30.1% | ❌ |
+| SPY | 68 | -5.7% | ❌ |
+| QQQ | 38 | -10.3% | ❌ |
+| AMD | 29 | -26.6% | ❌ |
+| NP | 29 | – | – |
+| DTE | 24 | – | – |
+| MU | 20 | -34.2% | ❌ |
+| VOO | 19 | – | – |
+| AAPL | 17 | +4.4% | ✅ |
+| IBKR | 16 | – | – |
+| SNDK | 15 | -45.2% | ❌ |
+| SPCX | 14 | – | – |
+| SOXL | 14 | – | – |
+| EU | 14 | – | – |
+| ASML | 13 | -20.3% | ❌ |
+| IT | 12 | – | – |
+| NBIS | 12 | – | – |
+| AGI | 11 | – | – |
+| MAGA | 11 | – | – |
+| MSTR | 11 | -43.8% | ❌ |
 
 ## 5i. Earnings in the next 30 days (watch names)
 | Ticker | Date | Days away | 1 mo price |
 |---|---|---|---|
-| BBW | 2026-12-03 | 12 | +11.6% |
-| COST | 2026-12-10 | 19 | +8.4% |
-| BIRK | 2026-12-10 | 19 | -0.6% |
-| ORCL | 2026-12-14 | 23 | -19.4% |
+| BBW | 2026-12-03 | 5 | +13.9% |
+| COST | 2026-12-10 | 12 | +15.0% |
+| BIRK | 2026-12-10 | 12 | +14.9% |
+| ORCL | 2026-12-14 | 16 | -25.9% |
 
 ## 5j. Insider buying, last 90 days (open-market purchases)
 | Ticker | Buys | $ bought | Sells | $ sold | Who bought | 1 mo price |
 |---|---|---|---|---|---|---|
-| UBER | 2 | 15,314,016 | 2 | 4,491,121 | KHOSROWSHAHI DARA (Chief Executive Officer); MACDONALD ANDREW (President) | -8.1% |
-| ORCL | 1 | 3,483,800 | 3 | 5,342,124 | RUSCKOWSKI STEPHEN H (Director) | -19.4% |
-| CELH | 3 | 1,830,043 | 0 | 0 | DESANTIS DAMON (Director); FIELDLY JOHN ERICK (Chief Executive Officer); KRAVITZ HAL (Dire | +0.4% |
-| CROX | 3 | 612,571 | 3 | 4,954,568 | KAPLAN BETH JANELL (Director); SMACH THOMAS J (Director) | +27.8% |
-| CAVA | 2 | 482,340 | 0 | 0 | KADOW JOSEPH JOHN (Officer); THOMPSON DOUGLAS W (Chief Operating Officer) | -10.7% |
+| UBER | 2 | 15,314,016 | 2 | 4,491,121 | KHOSROWSHAHI DARA (Chief Executive Officer); MACDONALD ANDREW (President) | +2.1% |
+| ORCL | 1 | 3,483,800 | 3 | 5,342,124 | RUSCKOWSKI STEPHEN H (Director) | -25.9% |
+| CELH | 3 | 1,830,043 | 0 | 0 | DESANTIS DAMON (Director); FIELDLY JOHN ERICK (Chief Executive Officer); KRAVITZ HAL (Dire | +8.0% |
+| CROX | 3 | 612,571 | 3 | 4,954,568 | KAPLAN BETH JANELL (Director); SMACH THOMAS J (Director) | +35.4% |
+| CAVA | 2 | 482,340 | 0 | 0 | KADOW JOSEPH JOHN (Officer); THOMPSON DOUGLAS W (Chief Operating Officer) | +2.7% |
 
 ## 5k. Options activity (nearest 2 expirations, last session)
 Unusual = a contract traded at least 3x its open interest and 500+ contracts: new money positioning. Not direction-proof: it can be a hedge.
 
 | Ticker | Call vol | Put vol | Put/call | Volume vs open interest | Biggest unusual contract | 1 mo price |
 |---|---|---|---|---|---|---|
-| TSLA | 128,448 | 106,372 | 0.83 | 3.32 | put 250 exp 2026-11-23: 19,119 vs OI 22 | -7.7% |
-| AAPL | 63,585 | 120,652 | 1.9 | 2.26 | put 345 exp 2026-11-23: 18,474 vs OI 3,826 | -1.6% |
-| GOOGL | 79,653 | 36,233 | 0.45 | 3.97 | call 290 exp 2026-11-23: 9,708 vs OI 638 | -18.2% |
-| AMZN | 57,206 | 47,941 | 0.84 | 2.58 | call 260 exp 2026-11-23: 6,419 vs OI 255 | -1.4% |
-| HOOD | 51,427 | 35,335 | 0.69 | 0.63 | put 40 exp 2026-11-27: 4,554 vs OI 141 | -35.6% |
-| META | 34,484 | 34,434 | 1.0 | 2.52 | call 600 exp 2026-11-23: 4,297 vs OI 227 | -13.6% |
-| UBER | 25,016 | 10,521 | 0.42 | 0.6 | call 67 exp 2026-11-27: 4,243 vs OI 563 | -8.1% |
-| UPS | 7,510 | 1,156 | 0.15 | 1.14 | call 95 exp 2026-12-04: 1,500 vs OI 0 | +6.2% |
-| TTWO | 7,601 | 8,698 | 1.14 | 0.56 | put 175 exp 2026-11-27: 1,413 vs OI 212 | +1.1% |
-| SBUX | 1,932 | 3,534 | 1.83 | 0.56 | – | +1.8% |
+| NVDA | 437,825 | 236,607 | 0.54 | 1.86 | call 160 exp 2026-11-30: 35,773 vs OI 10,742 | -30.1% |
+| TSLA | 165,806 | 112,575 | 0.68 | 3.29 | call 400 exp 2026-11-30: 21,857 vs OI 3,032 | -1.0% |
+| CRWV | 48,815 | 20,032 | 0.41 | 0.46 | call 45 exp 2026-12-04: 17,627 vs OI 1,704 | -30.9% |
+| AAPL | 62,173 | 82,380 | 1.33 | 2.02 | call 360 exp 2026-11-30: 11,759 vs OI 2,408 | +4.4% |
+| GOOGL | 40,713 | 22,699 | 0.56 | 1.78 | put 270 exp 2026-11-30: 10,515 vs OI 186 | -15.4% |
+| AMZN | 60,971 | 44,992 | 0.74 | 1.86 | put 250 exp 2026-11-30: 8,406 vs OI 614 | -0.2% |
+| HOOD | 33,072 | 15,789 | 0.48 | 0.35 | call 72 exp 2026-12-04: 7,769 vs OI 1,182 | -25.7% |
+| UPS | 4,764 | 6,440 | 1.35 | 1.43 | put 109 exp 2026-12-04: 5,697 vs OI 229 | +8.2% |
+| HIMS | 15,573 | 10,488 | 0.67 | 0.61 | call 15 exp 2026-12-04: 5,528 vs OI 1,126 | -48.8% |
+| META | 40,260 | 20,122 | 0.5 | 2.38 | call 655 exp 2026-11-30: 3,550 vs OI 491 | +2.7% |
+| MSFT | 19,974 | 16,952 | 0.85 | 1.65 | call 500 exp 2026-11-30: 2,511 vs OI 297 | -7.0% |
+| ORCL | 27,585 | 17,902 | 0.65 | 0.27 | call 121 exp 2026-12-04: 1,945 vs OI 293 | -25.9% |
+| UBER | 24,198 | 6,029 | 0.25 | 0.61 | call 71 exp 2026-12-04: 1,742 vs OI 470 | +2.1% |
+| DECK | 898 | 1,240 | 1.38 | 0.38 | put 85 exp 2026-12-11: 1,003 vs OI 3 | +7.7% |
+| COST | 4,132 | 11,239 | 2.72 | 0.35 | put 1090 exp 2026-12-04: 829 vs OI 108 | +15.0% |
+| DASH | 1,301 | 2,210 | 1.7 | 0.9 | put 162.5 exp 2026-12-04: 829 vs OI 8 | -0.9% |
+| TTWO | 3,758 | 2,597 | 0.69 | 0.34 | call 247.5 exp 2026-12-11: 502 vs OI 0 | +17.9% |
+| SG | 1,062 | 116 | 0.11 | 0.96 | – | +1.3% |
 
 ## 5l. App Store rank (US top 100)
 | App | Ticker | Free rank | Last week | Paid rank | 1 mo price |
 |---|---|---|---|---|---|
-| Threads | META | 12 | 19 | – | -13.6% |
-| Netflix | NFLX | 22 | 90 | – | -15.4% |
-| Walmart | WMT | 24 | 9 | – | +5.6% |
-| Temu | PDD | 28 | 16 | – | +5.7% |
-| DoorDash | DASH | 29 | 34 | – | -17.9% |
-| Spotify | SPOT | 34 | 39 | – | -1.1% |
-| Amazon Shopping | AMZN | 35 | 36 | – | -1.4% |
-| Uber | UBER | 40 | 43 | – | -8.1% |
-| Cash App | XYZ | 48 | 40 | – | -11.8% |
-| PayPal | PYPL | 50 | 48 | – | -7.4% |
-| McDonald | MCD | 51 | 52 | – | +8.2% |
-| Snapchat | SNAP | 54 | 49 | – | -28.3% |
-| Duolingo | DUOL | 60 | 92 | – | +2.6% |
-| Pinterest | PINS | 61 | 60 | – | -28.8% |
-| Target | TGT | 63 | 63 | – | +5.6% |
-| Reddit | RDDT | 67 | 83 | – | -43.2% |
-| Lyft | LYFT | 68 | 70 | – | -5.5% |
-| Disney+ | DIS | 72 | – | – | +4.3% |
-| Starbucks | SBUX | 92 | 86 | – | +1.8% |
+| Netflix | NFLX | 5 | 22 | – | -1.7% |
+| Walmart | WMT | 14 | 24 | – | +12.1% |
+| Temu | PDD | 17 | 28 | – | +14.1% |
+| Target | TGT | 22 | 63 | – | +16.3% |
+| Amazon Shopping | AMZN | 23 | 35 | – | -0.2% |
+| Threads | META | 24 | 12 | – | +2.7% |
+| Disney+ | DIS | 28 | 72 | – | +16.7% |
+| Reddit | RDDT | 33 | 67 | – | -30.3% |
+| Peacock | CMCSA | 49 | – | – | +20.9% |
+| Spotify | SPOT | 52 | 34 | – | +15.2% |
+| DoorDash | DASH | 54 | 29 | – | -0.9% |
+| Uber | UBER | 57 | 40 | – | +2.1% |
+| PayPal | PYPL | 58 | 50 | – | +4.6% |
+| Pinterest | PINS | 61 | 61 | – | -2.9% |
+| Snapchat | SNAP | 63 | 54 | – | -12.9% |
+| Cash App | XYZ | 75 | 48 | – | +3.3% |
+| McDonald | MCD | 90 | 51 | – | +12.8% |
+| Duolingo | DUOL | 91 | 60 | – | +14.9% |
+| Lyft | LYFT | 95 | 68 | – | +9.2% |
 
 ## 5m. Your setup: on the yearly VWAP (±2%) + under the monthly 20-SMA + under the weekly 200-SMA
 Scanned 291 stocks and ETFs. Unproven rule: every hit is logged to journal/setups.csv and scored vs the S&P and a random pick. Regime today: **RISK-OFF** (your backtests: regime mattered more than stock signals).
@@ -273,74 +267,70 @@ Scanned 291 stocks and ETFs. Unproven rule: every hit is logged to journal/setup
 
 | Ticker | Price | Yearly VWAP | vs VWAP | Monthly SMA | vs it | Weekly SMA | vs it | 1 mo |
 |---|---|---|---|---|---|---|---|---|
-| MCD | 273.24 | 275.64 ✅ | -0.9% | 287.79 ✅ | -5.1% | 275.71 ✅ | -0.9% | +8.2% |
-| GIS | 35.74 | 36.1 ✅ | -1.0% | 40.84 ✅ | -12.5% | 52.39 ✅ | -31.8% | +1.6% |
-| LOW | 220.84 | 223.26 ✅ | -1.1% | 225.65 ✅ | -2.1% | 221.13 ✅ | -0.1% | +8.1% |
-| CCI | 82.4 | 81.24 ✅ | +1.4% | 85.88 ✅ | -4.0% | 90.37 ✅ | -8.8% | +4.5% |
-| STZ | 141.87 | 139.61 ✅ | +1.6% | 143.88 ✅ | -1.4% | 189.39 ✅ | -25.1% | +2.9% |
-| CMCSA | 24.9 | 25.35 ✅ | -1.8% | 26.63 ✅ | -6.5% | 30.9 ✅ | -19.4% | +9.0% |
+| CRM | 198.21 | 197.34 ✅ | +0.4% | 225.1 ✅ | -11.9% | 239.25 ✅ | -17.2% | -18.1% |
+| GIS | 35.85 | 36.09 ✅ | -0.7% | 40.85 ✅ | -12.2% | 52.24 ✅ | -31.4% | +8.5% |
+| STZ | 140.98 | 139.59 ✅ | +1.0% | 143.84 ✅ | -2.0% | 189.04 ✅ | -25.4% | +9.5% |
+| CHTR | 153.87 | 156.14 ✅ | -1.5% | 221.57 ✅ | -30.6% | 297.89 ✅ | -48.3% | +46.0% |
+| BX | 121.96 | 119.75 ✅ | +1.8% | 132.17 ✅ | -7.7% | 122.6 ✅ | -0.5% | +5.2% |
 
 **Two of three (watch for the third):**
 
 | Ticker | Price | Yearly VWAP | vs VWAP | Monthly SMA | vs it | Weekly SMA | vs it | 1 mo |
 |---|---|---|---|---|---|---|---|---|
-| IGV | 91.66 | 90.61 ✅ | +1.2% | 100.21 ✅ | -8.5% | 88.59 ❌ | +3.5% | -15.7% |
-| PEP | 140.54 | 142.43 ✅ | -1.3% | 139.26 ❌ | +0.9% | 148.14 ✅ | -5.1% | +1.2% |
-| AZO | 3255.43 | 3196.44 ✅ | +1.8% | 3521.04 ✅ | -7.5% | 3140.19 ❌ | +3.7% | -0.5% |
-| ABT | 103.0 | 100.37 ❌ | +2.6% | 112.26 ✅ | -8.2% | 107.85 ✅ | -4.5% | +0.5% |
-| SYK | 310.0 | 319.5 ❌ | -3.0% | 343.76 ✅ | -9.8% | 327.78 ✅ | -5.4% | +1.0% |
-| CI | 270.9 | 279.66 ❌ | -3.1% | 281.0 ✅ | -3.6% | 288.86 ✅ | -6.2% | -14.2% |
-| CMG | 35.55 | 34.09 ❌ | +4.3% | 38.34 ✅ | -7.3% | 44.57 ✅ | -20.2% | +26.3% |
-| NTDOY | 13.57 | 12.92 ❌ | +5.0% | 16.6 ✅ | -18.2% | 14.34 ✅ | -5.4% | -2.2% |
-| KMB | 106.38 | 101.2 ❌ | +5.1% | 108.72 ✅ | -2.2% | 114.34 ✅ | -7.0% | -5.3% |
-| HSY | 175.48 | 185.42 ❌ | -5.4% | 176.9 ✅ | -0.8% | 182.47 ✅ | -3.8% | +0.7% |
-| VICI | 24.2 | 26.05 ❌ | -7.1% | 27.36 ✅ | -11.5% | 26.81 ✅ | -9.7% | +0.7% |
-| ISRG | 399.05 | 430.83 ❌ | -7.4% | 470.19 ✅ | -15.1% | 425.63 ✅ | -6.2% | -10.1% |
-| BX | 110.8 | 119.77 ❌ | -7.5% | 131.61 ✅ | -15.8% | 122.41 ✅ | -9.5% | -5.8% |
-| CRM | 180.62 | 197.39 ❌ | -8.5% | 224.22 ✅ | -19.4% | 239.06 ✅ | -24.4% | -27.8% |
-| TMUS | 165.6 | 183.89 ❌ | -9.9% | 201.72 ✅ | -17.9% | 183.43 ✅ | -9.7% | +4.3% |
+| ISRG | 430.18 | 430.71 ✅ | -0.1% | 471.75 ✅ | -8.8% | 426.55 ❌ | +0.9% | -3.2% |
+| CBRE | 139.8 | 140.02 ✅ | -0.2% | 144.17 ✅ | -3.0% | 117.75 ❌ | +18.7% | +13.0% |
+| META | 628.96 | 632.27 ✅ | -0.5% | 647.44 ✅ | -2.9% | 519.49 ❌ | +21.1% | +2.7% |
+| IBM | 248.08 | 246.04 ✅ | +0.8% | 257.26 ✅ | -3.6% | 203.04 ❌ | +22.2% | -1.4% |
+| UNH | 351.41 | 347.15 ✅ | +1.2% | 337.94 ❌ | +4.0% | 426.17 ✅ | -17.5% | -13.7% |
+| PEG | 75.28 | 76.4 ✅ | -1.5% | 78.19 ✅ | -3.7% | 70.47 ❌ | +6.8% | +3.9% |
+| PEP | 144.6 | 142.42 ✅ | +1.5% | 139.46 ❌ | +3.7% | 148.12 ✅ | -2.4% | +9.0% |
+| CI | 272.12 | 279.45 ❌ | -2.6% | 281.06 ✅ | -3.2% | 288.79 ✅ | -5.8% | -7.8% |
+| KKR | 95.78 | 98.4 ❌ | -2.7% | 110.83 ✅ | -13.6% | 100.8 ✅ | -5.0% | +3.2% |
+| CMCSA | 26.08 | 25.35 ❌ | +2.9% | 26.68 ✅ | -2.3% | 30.87 ✅ | -15.5% | +20.9% |
+| VICI | 25.12 | 26.03 ❌ | -3.5% | 27.4 ✅ | -8.3% | 26.8 ✅ | -6.3% | +6.8% |
+| CCI | 84.2 | 81.25 ❌ | +3.6% | 85.97 ✅ | -2.1% | 90.19 ✅ | -6.6% | -4.0% |
+| NVO | 41.07 | 43.54 ❌ | -5.7% | 48.09 ✅ | -14.6% | 74.97 ✅ | -45.2% | +7.3% |
+| ADBE | 234.79 | 249.64 ❌ | -5.9% | 301.59 ✅ | -22.1% | 409.25 ✅ | -42.6% | -6.0% |
+| PCG | 14.43 | 15.46 ❌ | -6.7% | 15.47 ✅ | -6.7% | 16.52 ✅ | -12.7% | +9.7% |
 
 ## 5n. Rule B: deep drawdown in a weak market (from your v30 backtest)
 **ACTIVE**: the S&P is below its 200-day. Rule: 50%+ off the 252-day high, liquid. Buy 1/3 now, 1/3 at −10%, 1/3 at −20%. Exit: once up 40% on your average cost, sell when the close falls 25% from its high since then; otherwise after ~2 years. Expect a typical −19% to −24% drop before it works.
 
 | Ticker | Price | Off 52-wk high | 52-wk high | $ vol/day (M) | Buy 1/3 at | 1 mo |
 |---|---|---|---|---|---|---|
-| SMR | 3.36 | -85.3% | 22.85 | 157 | 3.36 / 3.02 / 2.69 | -37.5% |
-| OKLO | 19.85 | -82.2% | 111.65 | 252 | 19.85 / 17.87 / 15.88 | -26.5% |
-| NNE | 9.1 | -76.6% | 38.86 | 23 | 9.1 / 8.19 / 7.28 | -27.4% |
-| LEU | 81.43 | -75.9% | 337.76 | 80 | 81.43 / 73.29 / 65.14 | -21.8% |
-| CRWV | 39.51 | -71.4% | 137.98 | 3645 | 39.51 / 35.56 / 31.61 | -28.9% |
+| SMR | 3.48 | -84.8% | 22.85 | 141 | 3.48 / 3.13 / 2.78 | -38.6% |
+| OKLO | 20.85 | -81.3% | 111.65 | 248 | 20.85 / 18.77 / 16.68 | -23.1% |
+| NNE | 9.54 | -75.5% | 38.86 | 22 | 9.54 / 8.59 / 7.63 | -23.0% |
+| LEU | 85.43 | -74.7% | 337.76 | 75 | 85.43 / 76.89 / 68.34 | -23.7% |
+| CRWV | 44.15 | -68.0% | 137.98 | 3585 | 44.15 / 39.74 / 35.32 | -30.9% |
 | SNDK | 94.39 | -67.7% | 291.88 | 12604 | 94.39 / 84.96 / 75.52 | -45.2% |
-| MARA | 5.09 | -65.7% | 14.85 | 273 | 5.09 / 4.58 / 4.07 | -29.8% |
-| ARM | 152.2 | -65.4% | 439.46 | 1187 | 152.2 / 136.98 / 121.76 | -27.6% |
-| WDC | 261.11 | -65.0% | 745.99 | 2525 | 261.11 / 235.0 / 208.89 | -26.3% |
-| SYM | 31.1 | -64.4% | 87.3 | 63 | 31.1 / 27.99 / 24.88 | -22.9% |
-| PSLV | 13.17 | -63.8% | 36.36 | 123 | 13.17 / 11.85 / 10.54 | -25.3% |
-| HIMS | 14.6 | -63.5% | 40.02 | 355 | 14.6 / 13.14 / 11.68 | -49.9% |
-| COIN | 101.97 | -63.2% | 277.36 | 1232 | 101.97 / 91.77 / 81.58 | -39.7% |
-| MRVL | 122.28 | -61.3% | 316.28 | 5437 | 122.28 / 110.05 / 97.82 | -45.3% |
-| MSTR | 77.8 | -60.3% | 195.94 | 2223 | 77.8 / 70.02 / 62.24 | -46.6% |
-| INTU | 270.44 | -59.5% | 667.14 | 1041 | 270.44 / 243.4 / 216.35 | -23.8% |
-| MOD | 124.67 | -59.4% | 306.89 | 351 | 124.67 / 112.2 / 99.74 | -7.8% |
-| ORCL | 101.19 | -58.9% | 246.38 | 5216 | 101.19 / 91.07 / 80.95 | -19.4% |
-| BE | 142.39 | -58.8% | 345.85 | 3353 | 142.39 / 128.15 / 113.91 | -34.6% |
-| BSX | 41.98 | -58.7% | 101.58 | 883 | 41.98 / 37.78 / 33.58 | -8.8% |
-| STX | 457.01 | -58.2% | 1092.38 | 3387 | 457.01 / 411.31 / 365.61 | -28.8% |
-| AMAT | 302.63 | -58.0% | 721.14 | 3089 | 302.63 / 272.37 / 242.1 | -19.3% |
-| KLAC | 126.87 | -57.8% | 300.91 | 2205 | 126.87 / 114.18 / 101.5 | -14.0% |
-| LRCX | 183.27 | -57.7% | 432.87 | 2975 | 183.27 / 164.94 / 146.62 | -20.4% |
-| TER | 204.78 | -57.7% | 483.65 | 1138 | 204.78 / 184.3 / 163.82 | -33.7% |
+| HIMS | 15.0 | -62.5% | 40.02 | 338 | 15.0 / 13.5 / 12.0 | -48.8% |
+| MARA | 5.59 | -62.4% | 14.85 | 262 | 5.59 / 5.03 / 4.47 | -23.9% |
+| COIN | 107.04 | -61.4% | 277.36 | 1197 | 107.04 / 96.34 / 85.63 | -34.1% |
+| PSLV | 14.15 | -61.1% | 36.36 | 126 | 14.15 / 12.73 / 11.32 | -18.9% |
+| ARM | 171.55 | -61.0% | 439.46 | 1200 | 171.55 / 154.4 / 137.24 | -27.3% |
+| WDC | 292.11 | -60.8% | 745.99 | 2299 | 292.11 / 262.9 / 233.69 | -26.3% |
+| INTU | 271.94 | -59.2% | 667.14 | 1070 | 271.94 / 244.75 / 217.55 | -17.1% |
+| MSTR | 81.62 | -58.3% | 195.94 | 2248 | 81.62 / 73.46 / 65.3 | -43.8% |
+| ORCL | 107.13 | -56.5% | 246.38 | 4665 | 107.13 / 96.42 / 85.7 | -25.9% |
+| SYM | 38.7 | -55.7% | 87.3 | 76 | 38.7 / 34.83 / 30.96 | -0.7% |
+| MRVL | 140.54 | -55.6% | 316.28 | 5185 | 140.54 / 126.49 / 112.43 | -44.2% |
+| BSX | 45.25 | -55.5% | 101.58 | 719 | 45.25 / 40.73 / 36.2 | +6.6% |
+| LRCX | 192.69 | -55.5% | 432.87 | 3046 | 192.69 / 173.42 / 154.15 | -24.1% |
+| AMAT | 322.04 | -55.3% | 721.14 | 3171 | 322.04 / 289.84 / 257.63 | -22.5% |
+| MOD | 140.85 | -54.1% | 306.89 | 359 | 140.85 / 126.77 / 112.68 | -1.9% |
+| TER | 222.96 | -53.9% | 483.35 | 1056 | 222.96 / 200.66 / 178.37 | -28.8% |
+| STX | 509.66 | -53.3% | 1092.38 | 2757 | 509.66 / 458.69 / 407.73 | -27.0% |
+| KLAC | 140.86 | -53.2% | 300.91 | 2219 | 140.86 / 126.77 / 112.69 | -11.1% |
+| BE | 163.02 | -52.9% | 345.85 | 3223 | 163.02 / 146.72 / 130.42 | -28.5% |
 
 ## 5o. Momentum leaders in a strong market
-**Not active**: the S&P is below its 200-day. Shown for watching only, not logged. Rule: top 10% by 12-month return (skipping the last month), above the 200-day, sector in the top 5 (Consumer Discretionary, Consumer Staples, Health Care, Real Estate, Utilities). Untested on your data: scored like everything else.
+**Not active**: the S&P is below its 200-day. Shown for watching only, not logged. Rule: top 10% by 12-month return (skipping the last month), above the 200-day, sector in the top 5 (Communication, Consumer Discretionary, Consumer Staples, Real Estate, Utilities). Untested on your data: scored like everything else.
 
 | Ticker | Price | 12-1 mo return | Sector | 1 mo |
 |---|---|---|---|---|
-| CNC | 63.78 | +98.2% | theme | -10.5% |
-| TGT | 165.83 | +88.7% | Consumer Staples | +5.6% |
-| SG | 12.16 | +68.9% | theme | +19.0% |
-| ELF | 103.47 | +61.4% | theme | -10.0% |
-| MRK | 133.72 | +59.5% | Health Care | -9.2% |
+| TGT | 171.97 | +76.8% | Consumer Staples | +16.3% |
+| CNC | 65.78 | +69.1% | theme | -1.9% |
 
 ## 5p. Wealth Builder (Oliver Velez style): great company, beaten-down chart
 Chart: under the monthly 20-SMA and the weekly 200-SMA; best if the daily 20-SMA is rising and above the daily 200-SMA. Company: "more money than its problems" score out of 6 (net cash or little debt, positive free cash flow, revenue growing, analysts rate it buy, institutions own 60%+, $10B+ size). "Will it change the world" is your call, not the scanner's.
@@ -349,133 +339,146 @@ Chart: under the monthly 20-SMA and the weekly 200-SMA; best if the daily 20-SMA
 
 | Ticker | Price | vs monthly 20 | vs weekly 200 | Daily 20 rising > 200 | Money score | Cash $B | Debt $B | FCF $B | Rev growth | Analysts (1=buy) | Missing | 1 mo |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| ABT | 103.0 | -8.2% | -4.5% | ✅ | 5/6 | 4.3 | 31.4 | 6.1 | +14.5% | 1.46429 | net cash or little debt | +0.5% |
-| CMG | 35.55 | -7.3% | -20.2% | ✅ | 5/6 | 0.9 | 5.6 | 1.2 | +9.6% | 1.82857 | net cash or little debt | +26.3% |
-| STZ | 141.87 | -1.4% | -25.1% | ✅ | 5/6 | 0.1 | 10.3 | 1.1 | +6.1% | 2.04 | net cash or little debt | +2.9% |
-| CCI | 82.4 | -4.0% | -8.8% | ✅ | 4/6 | 0.1 | 22.9 | 1.0 | -7.2% | 2.17391 | net cash or little debt, revenue growing | +4.5% |
-| ISRG | 399.05 | -15.1% | -6.2% | ❌ | 6/6 | 4.0 | 0.0 | 3.4 | +21.7% | 1.73529 | – | -10.1% |
-| ONON | 29.97 | -26.8% | -23.0% | ❌ | 6/6 | 1.3 | 0.7 | 0.1 | +17.2% | 1.6875 | – | -11.9% |
-| RBLX | 46.72 | -38.0% | -17.5% | ❌ | 6/6 | 3.2 | 1.9 | 1.7 | +15.6% | 2.37143 | – | -13.4% |
-| SYM | 31.1 | -36.2% | -21.7% | ❌ | 6/6 | 1.7 | 0.0 | 0.5 | +21.7% | 2.26316 | – | -22.9% |
-| NFLX | 56.73 | -40.5% | -23.9% | ❌ | 5/6 | 8.2 | 17.5 | 25.5 | +11.8% | 1.92157 | net cash or little debt | -15.4% |
-| CRM | 180.62 | -19.4% | -24.4% | ❌ | 5/6 | 11.4 | 42.4 | 17.7 | +10.8% | 1.67857 | net cash or little debt | -27.8% |
-| UBER | 63.47 | -20.2% | -6.7% | ❌ | 5/6 | 10.1 | 17.7 | 7.4 | +9.6% | 1.58 | net cash or little debt | -8.1% |
-| COIN | 101.97 | -54.6% | -46.5% | ❌ | 5/6 | 8.8 | 6.9 | 3.7 | -34.2% | 1.97297 | revenue growing | -39.7% |
-| ACN | 221.17 | -2.4% | -19.0% | ❌ | 5/6 | 12.8 | 13.4 | 10.7 | +6.2% | 2.28571 | net cash or little debt | -14.5% |
-| BA | 155.89 | -24.9% | -22.2% | ❌ | 5/6 | 20.7 | 48.5 | 4.7 | +3.9% | 1.40741 | net cash or little debt | -16.9% |
-| BSX | 41.98 | -45.0% | -41.9% | ❌ | 5/6 | 0.6 | 12.0 | 2.5 | +1.4% | 1.93548 | net cash or little debt | -8.8% |
-| CARR | 49.96 | -17.8% | -15.0% | ❌ | 5/6 | 1.4 | 11.9 | 1.9 | +12.3% | 2.03846 | net cash or little debt | -11.2% |
-| CI | 270.9 | -3.6% | -6.2% | ❌ | 5/6 | 7.3 | 31.1 | 8.2 | +5.6% | 1.75 | net cash or little debt | -14.2% |
-| DECK | 77.94 | -21.8% | -32.9% | ❌ | 5/6 | 1.2 | 0.5 | 0.8 | +3.5% | 2.51724 | analysts like it | -8.6% |
-| INTU | 270.44 | -46.0% | -49.3% | ❌ | 5/6 | 5.3 | 7.7 | 6.9 | +12.1% | 2.05882 | net cash or little debt | -23.8% |
-| LOW | 220.84 | -2.1% | -0.1% | ❌ | 5/6 | 3.7 | 42.0 | 6.8 | +9.3% | 1.91429 | net cash or little debt | +8.1% |
-| MCD | 273.24 | -5.1% | -0.9% | ❌ | 5/6 | 1.2 | 54.5 | 5.7 | +1.1% | 2.14706 | net cash or little debt | +8.2% |
-| MLM | 500.74 | -13.0% | -4.5% | ❌ | 5/6 | 0.1 | 13.2 | 1.7 | +28.3% | 1.75 | net cash or little debt | -3.3% |
-| NOW | 87.61 | -39.2% | -39.6% | ❌ | 5/6 | 4.6 | 8.4 | 5.8 | +20.5% | 1.44898 | net cash or little debt | -44.2% |
-| NRG | 87.8 | -37.3% | -7.1% | ❌ | 5/6 | 0.2 | 23.1 | 1.4 | +24.0% | 1.4 | net cash or little debt | -6.5% |
-| PDD | 83.68 | -17.0% | -21.8% | ❌ | 5/6 | 455.4 | 4.8 | 55.1 | +0.1% | 1.85294 | big institutions own it | +5.7% |
-| SYK | 310.0 | -9.8% | -5.4% | ❌ | 5/6 | 3.3 | 15.4 | 3.7 | +7.6% | 1.8 | net cash or little debt | +1.0% |
-| PYPL | 53.29 | -7.6% | -16.4% | ❌ | 4/6 | 10.3 | 14.3 | 4.5 | +2.0% | 2.97674 | net cash or little debt, analysts like it | -7.4% |
-| ADBE | 217.71 | -27.6% | -46.9% | ❌ | 4/6 | 5.6 | 6.8 | 9.3 | +12.9% | 2.97436 | net cash or little debt, analysts like it | -19.5% |
-| BKNG | 144.91 | -23.8% | -10.8% | ❌ | 4/6 | 15.8 | 21.3 | 7.6 | -1.3% | 1.55556 | net cash or little debt, revenue growing | -10.0% |
-| BWXT | 108.54 | -35.1% | -10.7% | ❌ | 4/6 | 0.6 | 2.0 | 0.3 | +10.0% | 1.61111 | net cash or little debt, large cap | -14.5% |
-| CCJ | 58.0 | -35.2% | -6.2% | ❌ | 4/6 | 0.9 | 1.0 | 0.2 | +0.7% | 1.52381 | net cash or little debt, analysts like it | -26.5% |
-| CHTR | 128.73 | -41.6% | -57.0% | ❌ | 4/6 | 0.6 | 109.9 | 3.2 | +9.1% | 3.0 | net cash or little debt, analysts like it | +15.2% |
-| HSY | 175.48 | -0.8% | -3.8% | ❌ | 4/6 | 0.7 | 5.4 | 1.7 | +3.0% | 2.56522 | net cash or little debt, analysts like it | +0.7% |
+| CMG | 37.32 | -2.9% | -16.3% | ✅ | 5/6 | 0.9 | 5.6 | 1.2 | +9.6% | 1.82857 | net cash or little debt | +29.9% |
+| STZ | 140.98 | -2.0% | -25.4% | ✅ | 5/6 | 0.1 | 10.3 | 1.1 | +6.1% | 2.04 | net cash or little debt | +9.5% |
+| ONON | 31.79 | -22.5% | -18.4% | ❌ | 6/6 | 1.3 | 0.7 | 0.1 | +17.2% | 1.6875 | – | -0.5% |
+| PINS | 20.32 | -19.9% | -30.2% | ❌ | 6/6 | 1.5 | 1.2 | 1.2 | +11.9% | 2.05263 | – | -2.9% |
+| SYM | 38.7 | -21.2% | -2.9% | ❌ | 6/6 | 2.0 | 0.0 | 0.4 | +25.7% | 2.27778 | – | -0.7% |
+| NFLX | 60.93 | -36.2% | -18.4% | ❌ | 5/6 | 8.2 | 17.5 | 25.5 | +11.8% | 1.92157 | net cash or little debt | -1.7% |
+| CRM | 198.21 | -11.9% | -17.2% | ❌ | 5/6 | 11.4 | 42.4 | 17.7 | +10.8% | 1.69091 | net cash or little debt | -18.1% |
+| UBER | 66.63 | -16.4% | -2.4% | ❌ | 5/6 | 10.1 | 17.7 | 7.4 | +9.6% | 1.58 | net cash or little debt | +2.1% |
+| COIN | 107.04 | -52.4% | -43.9% | ❌ | 5/6 | 8.8 | 6.9 | 3.7 | -34.2% | 1.92308 | revenue growing | -34.1% |
+| BA | 167.24 | -19.7% | -16.4% | ❌ | 5/6 | 20.7 | 48.5 | 4.7 | +3.9% | 1.39286 | net cash or little debt | +0.1% |
+| BSX | 45.25 | -40.8% | -37.3% | ❌ | 5/6 | 0.6 | 12.0 | 2.5 | +1.4% | 1.90323 | net cash or little debt | +6.6% |
+| BWXT | 116.57 | -30.4% | -4.3% | ❌ | 5/6 | 0.6 | 2.0 | 0.3 | +10.0% | 1.61111 | net cash or little debt | -13.4% |
+| CARR | 54.55 | -10.5% | -7.3% | ❌ | 5/6 | 1.4 | 11.9 | 1.9 | +12.3% | 2.03846 | net cash or little debt | -2.6% |
+| CI | 272.12 | -3.2% | -5.8% | ❌ | 5/6 | 7.3 | 31.1 | 8.2 | +5.6% | 1.75 | net cash or little debt | -7.8% |
+| DECK | 86.94 | -13.2% | -25.2% | ❌ | 5/6 | 1.2 | 0.5 | 0.8 | +3.5% | 2.51724 | analysts like it | +7.7% |
+| INTU | 271.94 | -45.8% | -48.9% | ❌ | 5/6 | 5.3 | 7.7 | 6.9 | +12.1% | 2.14286 | net cash or little debt | -17.1% |
+| NOW | 92.8 | -35.7% | -36.0% | ❌ | 5/6 | 4.6 | 8.4 | 5.8 | +20.5% | 1.44898 | net cash or little debt | -38.2% |
+| NRG | 93.83 | -33.1% | -1.0% | ❌ | 5/6 | 0.2 | 23.1 | 1.4 | +24.0% | 1.4375 | net cash or little debt | -2.8% |
+| PDD | 88.43 | -12.5% | -17.3% | ❌ | 5/6 | 455.4 | 4.8 | 55.1 | +0.1% | 1.73529 | big institutions own it | +14.1% |
+| VICI | 25.12 | -8.3% | -6.3% | ❌ | 5/6 | 0.3 | 17.8 | 0.4 | +5.8% | 1.88 | net cash or little debt | +6.8% |
+| ADBE | 234.79 | -22.1% | -42.6% | ❌ | 4/6 | 5.6 | 6.8 | 9.3 | +12.9% | 2.97436 | net cash or little debt, analysts like it | -6.0% |
+| BKNG | 150.39 | -21.0% | -7.6% | ❌ | 4/6 | 15.8 | 21.3 | 7.6 | -1.3% | 1.55556 | net cash or little debt, revenue growing | +1.7% |
+| CCI | 84.2 | -2.1% | -6.6% | ❌ | 4/6 | 0.1 | 22.9 | 1.0 | -7.2% | 2.17391 | net cash or little debt, revenue growing | -4.0% |
+| CHTR | 153.87 | -30.6% | -48.3% | ❌ | 4/6 | 0.6 | 109.9 | 3.2 | +9.1% | 3.0 | net cash or little debt, analysts like it | +46.0% |
+| TMUS | 170.19 | -15.2% | -6.6% | ❌ | 4/6 | 5.6 | 119.0 | 16.4 | +7.4% | 1.60714 | net cash or little debt, big institutions own it | +15.7% |
+| XYL | 95.86 | -21.8% | -18.4% | ❌ | 4/6 | 0.7 | 3.0 | 1.2 | -3.0% | 2.04762 | net cash or little debt, revenue growing | +9.1% |
 
 **Strong company, one timeframe so far:**
 
 | Ticker | Price | vs monthly 20 | vs weekly 200 | Daily 20 rising > 200 | Money score | Cash $B | Debt $B | FCF $B | Rev growth | Analysts (1=buy) | Missing | 1 mo |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| SHOP | 123.72 | -6.3% | +26.2% | ❌ | 6/6 | 4.7 | 0.2 | 1.6 | +31.6% | 1.66667 | – | -26.7% |
-| NVDA | 125.53 | -30.9% | +1.3% | ❌ | 6/6 | 97.7 | 38.1 | 99.2 | +103.2% | 1.80952 | – | -40.8% |
-| XYZ | 69.66 | -1.5% | +0.9% | ❌ | 6/6 | 8.2 | 7.5 | 0.8 | +9.9% | 1.58333 | – | -11.8% |
-| PLTR | 143.49 | -7.3% | +71.0% | ❌ | 6/6 | 10.6 | 0.2 | 2.7 | +95.9% | 1.76471 | – | -26.9% |
-| AEM | 151.3 | -8.2% | +42.2% | ❌ | 6/6 | 3.6 | 0.3 | 3.7 | +17.1% | 1.72727 | – | -14.1% |
-| AMAT | 302.63 | -7.3% | +31.3% | ❌ | 6/6 | 9.3 | 6.5 | 2.5 | +53.1% | 1.475 | – | -19.3% |
-| ARM | 152.2 | -17.0% | – | ❌ | 6/6 | 3.6 | 0.5 | 1.1 | +27.1% | 1.93023 | – | -27.6% |
-| DASH | 152.6 | -25.2% | +0.2% | ❌ | 6/6 | 6.0 | 3.3 | 6.4 | +34.0% | 1.43902 | – | -17.9% |
-| DDOG | 157.37 | -7.5% | +16.6% | ❌ | 6/6 | 5.2 | 1.3 | 1.1 | +35.2% | 1.40816 | – | -38.9% |
-| ELV | 394.48 | +10.9% | -3.8% | ❌ | 6/6 | 37.8 | 30.8 | 8.0 | +1.4% | 1.68182 | – | -11.4% |
-| GEV | 699.33 | -7.8% | – | ❌ | 6/6 | 16.4 | 3.7 | 22.1 | +26.8% | 1.45946 | – | -15.4% |
-| LRCX | 183.27 | -10.4% | +43.3% | ❌ | 6/6 | 7.4 | 3.7 | 4.5 | +54.4% | 1.38235 | – | -20.4% |
-| RDDT | 85.33 | -46.9% | – | ❌ | 6/6 | 3.0 | 0.0 | 0.8 | +53.0% | 2.21875 | – | -43.2% |
-| GOOGL | 265.29 | -7.0% | +29.7% | ❌ | 5/6 | 265.1 | 150.3 | -1.2 | +24.7% | 1.34483 | free cash flow positive | -18.2% |
-| META | 560.84 | -12.9% | +8.5% | ❌ | 5/6 | 82.4 | 114.8 | 16.8 | +26.1% | 1.41935 | net cash or little debt | -13.6% |
+| NVDA | 150.49 | -17.7% | +20.9% | ❌ | 6/6 | 97.7 | 38.1 | 99.2 | +103.2% | 1.66667 | – | -30.1% |
+| AMAT | 322.04 | -1.6% | +39.1% | ❌ | 6/6 | 9.3 | 6.5 | 2.5 | +53.1% | 1.45 | – | -22.5% |
+| ARM | 171.55 | -6.9% | – | ❌ | 6/6 | 3.6 | 0.5 | 1.1 | +27.1% | 1.93023 | – | -27.3% |
+| DASH | 167.9 | -18.0% | +9.9% | ❌ | 6/6 | 6.0 | 3.3 | 6.4 | +34.0% | 1.43902 | – | -0.9% |
+| DDOG | 165.75 | -2.8% | +22.4% | ❌ | 6/6 | 5.2 | 1.3 | 1.1 | +35.2% | 1.38776 | – | -40.5% |
+| ELV | 393.22 | +10.5% | -4.0% | ❌ | 6/6 | 37.8 | 30.8 | 8.0 | +1.4% | 1.68182 | – | -5.1% |
+| GEV | 735.31 | -3.3% | – | ❌ | 6/6 | 16.4 | 3.7 | 22.1 | +26.8% | 1.45946 | – | -16.3% |
+| ISRG | 430.18 | -8.8% | +0.9% | ❌ | 6/6 | 4.0 | 0.0 | 3.4 | +21.7% | 1.71429 | – | -3.2% |
+| LRCX | 192.69 | -6.0% | +49.9% | ❌ | 6/6 | 7.4 | 3.7 | 4.5 | +54.4% | 1.38235 | – | -24.1% |
+| RBLX | 57.38 | -24.4% | +1.2% | ❌ | 6/6 | 3.2 | 1.9 | 1.7 | +15.6% | 2.37143 | – | +7.7% |
+| RDDT | 93.83 | -41.8% | – | ❌ | 6/6 | 3.0 | 0.0 | 0.8 | +53.0% | 2.21875 | – | -30.3% |
+| TER | 222.96 | -7.7% | +35.1% | ❌ | 6/6 | 0.5 | 0.1 | 0.6 | +69.8% | 1.55556 | – | -28.8% |
+| VRT | 178.71 | -12.8% | +43.2% | ❌ | 6/6 | 3.7 | 3.4 | 3.0 | +61.2% | 1.4375 | – | -26.4% |
+| GOOGL | 274.96 | -3.8% | +33.8% | ❌ | 5/6 | 265.1 | 150.3 | -1.2 | +24.7% | 1.38333 | free cash flow positive | -15.4% |
+| META | 628.96 | -2.9% | +21.1% | ❌ | 5/6 | 82.4 | 114.8 | 16.8 | +26.1% | 1.41935 | net cash or little debt | +2.7% |
 
-**Your wealth watch list today:** AAPL M❌W❌ 5/6 · ABNB M❌W❌ 6/6 · ADBE M✅W✅ 4/6 · AMD M❌W❌ 6/6 · AMZN M❌W❌ 4/6 · AVGO M✅W❌ 5/6 · COIN M✅W✅ 5/6 · CRM M✅W✅ 5/6 · DIS M❌W❌ 5/6 · GOOGL M✅W❌ 5/6 · HOOD M✅W❌ 5/6 · LLY M❌W❌ 5/6 · META M✅W❌ 5/6 · MSFT M❌W❌ 5/6 · NFLX M✅W✅ 5/6 · NKE M✅W✅ 3/6 · NVDA M✅W❌ 6/6 · NVO M✅W✅ 3/6 · PLTR M✅W❌ 6/6 · PYPL M✅W✅ 4/6 · SBUX M❌W❌ 4/6 · SHOP M✅W❌ 6/6 · SOFI M✅W✅ 3/6 · TSLA M✅W❌ 4/6 · UBER M✅W✅ 5/6 · UNH M❌W✅ 4/6 · XYZ M✅W❌ 6/6
+**Your wealth watch list today:** AAPL M❌W❌ 5/6 · ABNB M❌W❌ 6/6 · ADBE M✅W✅ 4/6 · AMD M❌W❌ 6/6 · AMZN M❌W❌ 4/6 · AVGO M✅W❌ 5/6 · COIN M✅W✅ 5/6 · CRM M✅W✅ 5/6 · DIS M❌W❌ 5/6 · GOOGL M✅W❌ 5/6 · HOOD M✅W❌ 5/6 · LLY M❌W❌ 5/6 · META M✅W❌ 5/6 · MSFT M❌W❌ 5/6 · NFLX M✅W✅ 5/6 · NKE M✅W✅ 3/6 · NVDA M✅W❌ 6/6 · NVO M✅W✅ 3/6 · PLTR M❌W❌ 6/6 · PYPL M❌W✅ 4/6 · SBUX M❌W❌ 4/6 · SHOP M❌W❌ 6/6 · SOFI M✅W✅ 2/6 · TSLA M❌W❌ 4/6 · UBER M✅W✅ 5/6 · UNH M❌W✅ 4/6 · XYZ M❌W❌ 6/6
 
 ## 8. Crypto and precious metals
-**Bitcoin: DOWNTREND (below 50 and 200-day)** · Crypto Fear & Greed 12 (Extreme Fear), a week ago 13, a month ago 68
+**Bitcoin: DOWNTREND (below 50 and 200-day)** · Crypto Fear & Greed 10 (Extreme Fear), a week ago 12, a month ago 51
 
 | Coin / metal | Last | 1 wk | 1 mo | 3 mo | YTD | >50d | >200d |
 |---|---|---|---|---|---|---|---|
-| Bitcoin | 60,196.06 | -6.1% | -26.0% | -21.9% | -31.2% | ❌ | ❌ |
-| Ethereum | 1,682.31 | -4.9% | -29.5% | -30.6% | -43.3% | ❌ | ❌ |
-| XRP | 0.9335 | +2.2% | -28.6% | -36.2% | -49.3% | ❌ | ❌ |
-| Solana | 70.31 | +0.2% | -32.1% | -25.1% | -43.5% | ❌ | ❌ |
-| BNB | 548.33 | -5.7% | -24.9% | -21.2% | -36.5% | ❌ | ❌ |
-| Dogecoin | 0.05512 | -3.7% | -29.9% | -40.1% | -53.0% | ❌ | ❌ |
-| Cardano | 0.1444 | -2.1% | -31.9% | -36.2% | -56.6% | ❌ | ❌ |
-| Chainlink | 8.63 | -2.7% | -27.7% | -26.0% | -29.2% | ❌ | ❌ |
-| Avalanche | 6.62 | -6.7% | -27.4% | -11.8% | -46.2% | ❌ | ❌ |
-| Litecoin | 39.9 | -10.1% | -32.1% | -24.0% | -48.0% | ❌ | ❌ |
-| Shiba Inu | 4e-06 | -9.5% | -27.6% | -27.6% | -48.3% | ❌ | ❌ |
-| Pepe | 3e-06 | -15.2% | -15.2% | -15.2% | -15.2% | ❌ | ❌ |
-| Gold | 3,515.4 | -9.5% | -15.3% | -24.9% | -19.0% | ❌ | ❌ |
-| Silver | 41.03 | -16.3% | -28.5% | -40.9% | -41.5% | ❌ | ❌ |
-| Platinum | 1,289.4 | -13.4% | -20.7% | -31.7% | -36.6% | ❌ | ❌ |
-| Palladium | 891.7 | -11.4% | -17.8% | -33.9% | -45.3% | ❌ | ❌ |
-| Copper | 5.48 | -9.9% | -16.3% | -16.8% | -2.7% | ❌ | ❌ |
+| Bitcoin | 59,254.53 | -1.4% | -23.8% | -24.3% | -32.3% | ❌ | ❌ |
+| Ethereum | 1,643.83 | -2.3% | -26.9% | -33.1% | -44.6% | ❌ | ❌ |
+| XRP | 0.9352 | +0.4% | -24.3% | -33.0% | -49.2% | ❌ | ❌ |
+| Solana | 70.26 | +0.1% | -26.4% | -33.5% | -43.6% | ❌ | ❌ |
+| BNB | 550.29 | +0.5% | -21.1% | -20.5% | -36.3% | ❌ | ❌ |
+| Dogecoin | 0.05641 | +2.2% | -25.0% | -33.9% | -51.9% | ❌ | ❌ |
+| Cardano | 0.14454 | +0.2% | -24.0% | -28.3% | -56.6% | ❌ | ❌ |
+| Chainlink | 9.03 | +5.0% | -14.8% | -21.2% | -25.9% | ❌ | ❌ |
+| Avalanche | 6.43 | -2.2% | -22.2% | -12.3% | -47.7% | ❌ | ❌ |
+| Litecoin | 43.65 | +9.9% | -20.5% | -10.9% | -43.1% | ❌ | ❌ |
+| Shiba Inu | 4e-06 | -11.3% | -29.0% | -29.0% | -49.3% | ❌ | ❌ |
+| Pepe | 3e-06 | +11.7% | -33.0% | -16.2% | -16.2% | ❌ | ❌ |
+| Gold | 3,639.6 | +3.5% | -10.2% | -19.7% | -16.2% | ❌ | ❌ |
+| Silver | 43.17 | +5.2% | -19.2% | -35.6% | -38.5% | ❌ | ❌ |
+| Platinum | 1,313.9 | +1.9% | -15.1% | -28.9% | -35.4% | ❌ | ❌ |
+| Palladium | 878.8 | -1.4% | -12.9% | -38.5% | -46.1% | ❌ | ❌ |
+| Copper | 5.52 | +0.7% | -16.9% | -15.9% | -2.0% | ❌ | ❌ |
 
-Gold/silver ratio 85.7 (1-year average 65.9). Higher than usual means silver is cheap relative to gold.
+Gold/silver ratio 84.3 (1-year average 66.0). Higher than usual means silver is cheap relative to gold.
 
-**Crypto stocks and ETFs (1 mo):** IBIT -31.0%↓ · ETHA -36.0%↓ · COIN -42.4%↓ · MSTR -49.3%↓ · HOOD -39.0%↓ · MARA -34.7%↓ · RIOT +15.8%↓
+**Crypto stocks and ETFs (1 mo):** IBIT -26.6%↓ · ETHA -29.6%↓ · COIN -34.1%↓ · MSTR -43.8%↓ · HOOD -25.7%↓ · MARA -23.9%↓ · RIOT +22.1%
 
-**Metals stocks and ETFs (1 mo):** GLD -14.8%↓ · SLV -29.3%↓ · GDX -21.1%↓ · GDXJ -25.1%↓ · NEM -19.2%↓ · AEM -19.2%↓ · WPM -16.7%↓ · PSLV -29.5%↓
+**Metals stocks and ETFs (1 mo):** GLD -10.5%↓ · SLV -19.7%↓ · GDX -5.7%↓ · GDXJ -9.2%↓ · NEM -5.9%↓ · AEM -5.4%↓ · WPM +3.7%↓ · PSLV -18.9%↓
 
-**Most searched coins on CoinGecko right now:** PIPI (PIPI, #766, 24h +777.8%), WASTED (WASTED, #844, 24h -5.8%), Zcash (ZEC, #11, 24h +4.3%), Wanted Star (WSTAR, #732, 24h +4033.8%), Chunkee The Manatee (CHUNKEE, #804, 24h +29.3%), Bitcoin (BTC, #1, 24h +3.1%), Pudgy Penguins (PENGU, #130, 24h +1.3%), Derive (DRV, #114, 24h +39.3%), Solana (SOL, #7, 24h +3.4%), Uniswap (UNI, #29, 24h +8.4%)
+**Most searched coins on CoinGecko right now:** World Liberty Financial (WLFI, #92, 24h -53.2%), Variational X (VAR, #947, 24h +766.6%), Zylo Ecosystem (ZYLO, #708, 24h -0.5%), USD1 (USD1, #32, 24h -0.2%), PumpChan (PUMPCHAN, #985, 24h -24.3%), Pudgy Penguins (PENGU, #131, 24h -4.8%), Pearl (PEARL, #83, 24h +0.9%), Bitcoin (BTC, #1, 24h -0.9%), Venice Token (VVV, #58, 24h +0.8%), Stellar (XLM, #20, 24h -2.9%)
 
-**Most-mentioned on crypto Reddit (via ApeWisdom):** BTC.X 291 (24h ago 199), ETH.X 29 (24h ago 37), CAD.X 13 (24h ago 2), NVDA.X 7 (24h ago 8), XRP.X 5 (24h ago 1), FTX.X 5 (24h ago 1), MSTR.X 5 (24h ago 11), LTC.X 3 (24h ago 1), OG.X 3 (24h ago 1), YOU.X 3 (24h ago 1), NOW.X 3 (24h ago 1), ZEC.X 2 (24h ago 1)
-
-**Crypto talk at least double its usual level:** BTC.X 291 vs usual 133.2, CAD.X 13 vs usual 0.5
+**Most-mentioned on crypto Reddit (via ApeWisdom):** BTC.X 128 (24h ago 126), ETH.X 38 (24h ago 24), SHA.X 5 (24h ago 1), SOL.X 4 (24h ago 1), SPY.X 3 (24h ago 1), USDT.X 2 (24h ago 1), XRP.X 2 (24h ago 1), XMR.X 2 (24h ago 2), QC.X 2, ECC.X 2 (24h ago 4), GPT.X 2 (24h ago 3), NVDA.X 2 (24h ago 1)
 
 **Meme coins, by trading volume** (high risk: these can go to zero)
 
 | Coin | Mkt cap $B | 24h volume $B | 24h | 7 d | 30 d |
 |---|---|---|---|---|---|
-| Dogecoin (DOGE) | 8.66 | 0.74 | +3.8% | -8.0% | -29.7% |
-| Pepe (PEPE) | 1.43 | 0.3 | +0.1% | -14.1% | -23.2% |
-| Official Trump (TRUMP) | 0.25 | 0.11 | +5.2% | -9.9% | -49.7% |
-| Shiba Inu (SHIB) | 2.13 | 0.06 | +3.0% | -8.4% | -26.9% |
-| Pudgy Penguins (PENGU) | 0.27 | 0.06 | +1.5% | -16.4% | -44.8% |
-| dogwifhat (WIF) | 0.12 | 0.03 | -0.8% | -11.7% | -39.7% |
-| Bonk (BONK) | 0.18 | 0.03 | -0.8% | -15.7% | -32.7% |
-| Ape and Pepe (APEPE) | 0.31 | 0.02 | -2.1% | +20.6% | +24.7% |
-| Vine (VINE) | 0.01 | 0.02 | +28.3% | +70.7% | +14.2% |
-| Fartcoin (FARTCOIN) | 0.08 | 0.02 | +2.5% | -17.0% | -45.0% |
-| FLOKI (FLOKI) | 0.15 | 0.02 | +1.0% | -11.8% | -31.6% |
-| Useless Coin (USELESS) | 0.08 | 0.01 | +6.9% | -21.6% | -47.1% |
-| ORDI (ORDI) | 0.05 | 0.01 | +2.1% | -9.5% | -33.0% |
-| 牛来 (Niu Lai) (牛来) | 0.04 | 0.01 | +9.4% | -29.7% | -37.4% |
-| Moolah (MOOLAH) | 0.07 | 0.01 | +3.4% | +21.0% | +14.2% |
+| Dogecoin (DOGE) | 8.85 | 0.25 | -2.1% | +2.3% | -28.7% |
+| Official Trump (TRUMP) | 0.22 | 0.19 | -14.1% | -13.5% | -54.4% |
+| Pepe (PEPE) | 1.41 | 0.19 | -4.9% | -1.0% | -36.0% |
+| Shiba Inu (SHIB) | 2.09 | 0.03 | -3.6% | -1.9% | -28.0% |
+| dogwifhat (WIF) | 0.14 | 0.03 | -2.5% | +14.7% | -24.2% |
+| Pudgy Penguins (PENGU) | 0.27 | 0.03 | -4.7% | -0.4% | -44.8% |
+| Ape and Pepe (APEPE) | 0.31 | 0.01 | -0.6% | -0.6% | +10.3% |
+| Bonk (BONK) | 0.18 | 0.01 | -5.0% | +1.4% | -33.6% |
+| MowCat (MOW) | 0.0 | 0.01 | -1.2% | +37.5% | +145.5% |
+| FLOKI (FLOKI) | 0.15 | 0.01 | -3.9% | -0.8% | -33.9% |
+| Act I The AI Prophecy (ACT) | 0.01 | 0.01 | -4.2% | +5.9% | +7.9% |
+| Peanut the Squirrel (PNUT) | 0.03 | 0.01 | -5.5% | -0.3% | -38.6% |
+| ORDI (ORDI) | 0.05 | 0.01 | -5.1% | +0.8% | -30.9% |
+| Melania Meme (MELANIA) | 0.04 | 0.01 | -10.0% | +0.5% | -48.0% |
+| Moo Deng (MOODENG) | 0.03 | 0.0 | -2.9% | +13.9% | -24.3% |
 
 ## 7. Scorecard: are the agents beating the S&P?
-No idea is a month old yet (38 logged). First 1-month scores appear about four weeks after the first watchlist.
+| Window | Ideas scored | Avg vs S&P | Hit rate vs S&P | Avg vs random pick from our list |
+|---|---|---|---|---|
+| 1m | 11 | -1.9% | 54.5% | -4.5% |
+
+_"Random pick" is the average of every stock the scanner tracks over the same days: the placebo. Beating the S&P but not the placebo means the market did the work, not the agents._
+
+**Scan 'momentum' so far:**
+
+| Window | Hits scored | Avg vs S&P | Hit rate vs S&P | Avg vs random pick |
+|---|---|---|---|---|
+| 1m | 12 | -15.8% | 33.3% | -17.7% |
+
+**Scan 'vwap' so far:**
+
+| Window | Hits scored | Avg vs S&P | Hit rate vs S&P | Avg vs random pick |
+|---|---|---|---|---|
+| 1m | 1 | -21.6% | 0.0% | -23.6% |
+
+**Scan 'wealth_builder' so far:**
+
+| Window | Hits scored | Avg vs S&P | Hit rate vs S&P | Avg vs random pick |
+|---|---|---|---|---|
+| 1m | 35 | +3.9% | 68.6% | +2.0% |
 
 ## 6. Top 10 by market cap in each sector
 
-**Technology:** AAPL -1.6% · MSFT -6.8%↓ · NVDA -40.8%↓ · AVGO -5.8%↓ · AMD -16.4%↓ · MU -30.6%↓ · CSCO -13.6%↓ · PLTR -26.9%↓ · ORCL -19.4%↓ · PANW -3.3%↓
-**Communication:** GOOGL -18.2%↓ · META -13.6%↓ · NFLX -15.4%↓ · DIS +4.3% · VZ +2.8% · TMUS +4.3% · T -1.9%↓ · CMCSA +9.0% · WBD –↓ · EA –↓
-**Consumer Discretionary:** AMZN -1.4%↓ · TSLA -7.7%↓ · HD +3.5% · MCD +8.2% · TJX -4.9% · LOW +8.1% · SBUX +1.8% · BKNG -10.0%↓ · MAR +2.7% · ABNB -3.1%
-**Consumer Staples:** WMT +5.6% · COST +8.4% · KO +1.7% · PG +3.0% · PM -8.7%↓ · PEP +1.2% · MO -1.6% · MNST -7.6%↓ · MDLZ +1.7% · CL +1.4%
-**Energy:** XOM -9.7%↓ · CVX -7.3%↓ · COP -5.9%↓ · MPC -19.8%↓ · PSX -15.5%↓ · VLO -21.6%↓ · WMB -8.9%↓ · EOG -5.9%↓ · SLB -7.4%↓ · KMI -9.2%↓
-**Financials:** BRK-B +4.2% · JPM -7.7%↓ · V -2.8% · MA -1.2% · BAC -7.9%↓ · MS -9.4%↓ · WFC -4.7%↓ · GS -11.3%↓ · AXP -7.2%↓ · C -9.2%↓
-**Health Care:** LLY +3.2% · JNJ +1.1% · ABBV +0.4% · MRK -9.2%↓ · UNH -20.0%↓ · TMO -1.0%↓ · AMGN -2.0% · GILD +5.9% · ABT +0.5%↓ · PFE -8.6%↓
-**Industrials:** GE +5.5%↓ · RTX -2.0%↓ · CAT -27.3%↓ · GEV -15.4%↓ · UNP -3.6%↓ · DE -5.3%↓ · LMT -4.1% · UBER -8.1%↓ · BA -16.9%↓ · ETN -15.4%↓
-**Materials:** LIN -1.5% · SCCO -26.3%↓ · NEM -17.0%↓ · ECL +0.8% · SHW -1.5% · APD -3.6% · FCX -28.8%↓ · CRH +2.3% · NUE -7.1%↓ · MLM -3.3%↓
-**Real Estate:** WELL +1.6% · PLD -3.3%↓ · EQIX +2.1%↓ · AMT +1.5% · SPG +5.8% · DLR -5.0%↓ · PSA +5.3% · O +2.2% · CBRE -3.4%↓ · CCI +4.5%
-**Utilities:** NEE +1.9% · SO +0.1% · DUK +4.4% · CEG -6.8%↓ · AEP -3.5% · D +1.3% · XEL +0.5% · ETR -2.9%↓ · SRE -10.2%↓ · EXC +1.9%
+**Technology:** AAPL +4.4% · MSFT -7.0%↓ · NVDA -30.1%↓ · AVGO -11.2%↓ · MU -34.2%↓ · AMD -26.6%↓ · PLTR -12.5%↓ · CSCO -12.0%↓ · ORCL -25.9%↓ · PANW -7.0%
+**Communication:** GOOGL -15.4%↓ · META +2.7%↓ · NFLX -1.7%↓ · DIS +16.7% · VZ +10.1% · TMUS +15.7% · T +12.1% · CMCSA +20.9% · WBD –↓ · EA –↓
+**Consumer Discretionary:** AMZN -0.2%↓ · TSLA -1.0% · HD +14.0% · MCD +12.8% · TJX +4.3% · LOW +19.2% · SBUX +6.0% · BKNG +1.7%↓ · MAR +6.9% · ABNB +7.9%
+**Consumer Staples:** WMT +12.1% · COST +15.0% · KO +6.2% · PG +9.2% · PM -7.3%↓ · PEP +9.0% · MO +5.3% · MDLZ +9.5% · MNST -6.7%↓ · CL +8.8%
+**Energy:** XOM -11.4%↓ · CVX -6.5%↓ · COP -7.6% · MPC -18.1%↓ · PSX -11.1%↓ · VLO -14.9%↓ · WMB -9.6%↓ · EOG -7.6%↓ · SLB -7.7%↓ · KMI -3.6%
+**Financials:** BRK-B +7.5% · JPM -4.8%↓ · V +7.4% · MA +9.3% · BAC -3.5%↓ · MS -9.6%↓ · WFC -1.1%↓ · GS -12.1%↓ · AXP -0.5% · C -6.4%↓
+**Health Care:** LLY +8.2% · JNJ +2.2% · ABBV +2.1% · MRK +0.3%↓ · UNH -13.7%↓ · AMGN +5.5% · TMO -3.0% · GILD +11.2% · ABT +5.3% · PFE -1.7%↓
+**Industrials:** GE +7.6% · RTX +1.7% · CAT -21.3%↓ · GEV -16.3%↓ · UNP +0.0% · DE +2.1%↓ · LMT -3.8% · UBER +2.1%↓ · BA +0.1%↓ · ETN -16.8%↓
+**Materials:** LIN +4.8% · SCCO -23.4%↓ · NEM -5.9%↓ · SHW +13.5% · ECL +6.6% · FCX -23.8%↓ · APD +3.9% · CRH +13.8% · NUE -5.5% · MLM +6.4%
+**Real Estate:** WELL +10.3% · PLD +1.4%↓ · EQIX -1.8%↓ · AMT +0.6% · SPG +11.4% · DLR -7.0%↓ · PSA +9.1% · O +8.1% · CBRE +13.0% · CCI -4.0%
+**Utilities:** NEE +5.6% · SO +4.7% · DUK +7.7% · CEG -7.6%↓ · AEP +0.3% · D +5.7% · XEL +5.6% · SRE -6.6%↓ · ETR +0.7% · EXC +4.2%
 
 ## Agent notes
 ### Regime

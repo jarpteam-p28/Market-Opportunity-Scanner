@@ -5,15 +5,15 @@
   "by_theme": {
     "AI chips": [
       {
-        "title": "I hate that Jensen Huang is back at Nvidia, but I love what it\u2019s done for my 401(k). Am I a hypocrite?",
-        "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-        "published": "Fri, 27 Nov 2026 23:30:00 GMT",
+        "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
+        "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
+        "published": "Sat, 28 Nov 2026 16:00:00 GMT",
         "source": "feeds.content.dowjones.io"
       },
       {
-        "title": "These stocks soared the most during a wild week highlighted by Huang\u2019s return to Nvidia",
-        "link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
-        "published": "Fri, 27 Nov 2026 20:16:00 GMT",
+        "title": "I hate that Jensen Huang is back at Nvidia, but I love what it\u2019s done for my 401(k). Am I a hypocrite?",
+        "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+        "published": "Sat, 28 Nov 2026 13:30:00 GMT",
         "source": "feeds.content.dowjones.io"
       },
       {
@@ -21,100 +21,137 @@
         "link": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
         "published": "Thu, 26 Nov 2026 17:52:15 GMT",
         "source": "www.cnbc.com"
-      },
+      }
+    ],
+    "AI data centers": [
       {
-        "title": "Nvidia chip buyers told to rule out Chinese renters to purchase GPUs, sources say",
-        "link": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
-        "published": "Thu, 26 Nov 2026 17:04:54 GMT",
+        "title": "AI data center boom strains construction labor across the U.S.",
+        "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+        "published": "Sat, 28 Nov 2026 14:00:01 GMT",
         "source": "www.cnbc.com"
       }
     ],
-    "AI data centers": [],
     "Power for AI": [],
     "Nuclear": [],
     "Water": [],
     "Cooling": [],
-    "Copper & grid materials": [
-      {
-        "title": "Latin America has the copper and energy the AI build-out needs. Infrastructure is the test",
-        "link": "https://www.cnbc.com/2026/11/26/latin-america-copper-energy-ai-investment.html",
-        "published": "Thu, 26 Nov 2026 08:59:11 GMT",
-        "source": "www.cnbc.com"
-      }
-    ],
+    "Copper & grid materials": [],
     "AI software": [],
     "Memory chips": [],
     "AI efficiency wave": [],
     "Distribution moats": [],
-    "Crypto": [],
+    "Crypto": [
+      {
+        "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+        "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+        "published": "Sat, 28 Nov 2026 21:25:53 GMT",
+        "source": "www.cnbc.com"
+      }
+    ],
     "Precious metals": [],
     "Robotics": []
   },
   "latest": [
     {
-      "title": "I\u2019m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-      "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-      "published": "Sat, 28 Nov 2026 00:00:00 GMT",
-      "source": "feeds.content.dowjones.io"
-    },
-    {
-      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it\u2019s done for my 401(k). Am I a hypocrite?",
-      "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-      "published": "Fri, 27 Nov 2026 23:30:00 GMT",
-      "source": "feeds.content.dowjones.io"
-    },
-    {
-      "title": "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-      "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-      "published": "Fri, 27 Nov 2026 23:15:00 GMT",
-      "source": "feeds.content.dowjones.io"
-    },
-    {
-      "title": "These stocks soared the most during a wild week highlighted by Huang\u2019s return to Nvidia",
-      "link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
-      "published": "Fri, 27 Nov 2026 20:16:00 GMT",
-      "source": "feeds.content.dowjones.io"
-    },
-    {
-      "title": "Coming next year: Medicare Advantage plans without drug coverage for almost 640,000 people and fewer choices for the rest",
-      "link": "https://www.marketwatch.com/story/coming-next-year-medicare-advantage-plans-without-drug-coverage-for-almost-640-000-people-and-fewer-choices-for-the-rest-25242d69?mod=mw_rss_topstories",
-      "published": "Fri, 27 Nov 2026 19:55:00 GMT",
-      "source": "feeds.content.dowjones.io"
-    },
-    {
-      "title": "The warnings behind this week\u2019s stock-market rally",
-      "link": "https://www.marketwatch.com/story/the-warnings-behind-this-weeks-stock-market-rally-86e5319c?mod=mw_rss_topstories",
-      "published": "Fri, 27 Nov 2026 18:40:00 GMT",
-      "source": "feeds.content.dowjones.io"
-    },
-    {
-      "title": "12 days of sardines and Croc charms: Are Advent calendars getting out of control?",
-      "link": "https://www.marketwatch.com/story/12-days-of-sardines-and-croc-charms-are-advent-calendars-getting-out-of-control-81f24548?mod=mw_rss_topstories",
-      "published": "Fri, 27 Nov 2026 17:04:00 GMT",
+      "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who\u2019s right?",
+      "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
+      "published": "Sat, 28 Nov 2026 18:15:00 GMT",
       "source": "feeds.content.dowjones.io"
     },
     {
       "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who\u2019s to blame?",
       "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-      "published": "Fri, 27 Nov 2026 16:00:00 GMT",
+      "published": "Sat, 28 Nov 2026 18:03:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
+      "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
+      "published": "Sat, 28 Nov 2026 16:00:00 GMT",
       "source": "feeds.content.dowjones.io"
     },
     {
       "title": "I\u2019ve been married for 58 years. It\u2019s \u2018our\u2019 money, not \u2018his\u2019 and \u2018hers.\u2019 Why do so many couples keep their finances separate?",
       "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-      "published": "Fri, 27 Nov 2026 15:45:00 GMT",
+      "published": "Sat, 28 Nov 2026 15:30:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "I\u2019m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+      "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+      "published": "Sat, 28 Nov 2026 15:00:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "What\u2019s the most tax-efficient way to donate to charity?",
+      "link": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
+      "published": "Sat, 28 Nov 2026 14:27:00 GMT",
       "source": "feeds.content.dowjones.io"
     },
     {
       "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
       "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
-      "published": "Fri, 27 Nov 2026 15:30:00 GMT",
+      "published": "Sat, 28 Nov 2026 14:01:00 GMT",
       "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it\u2019s done for my 401(k). Am I a hypocrite?",
+      "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+      "published": "Sat, 28 Nov 2026 13:30:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+      "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+      "published": "Sat, 28 Nov 2026 13:00:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "These tech stocks may let you play defense without giving up on AI",
+      "link": "https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d?mod=mw_rss_topstories",
+      "published": "Sat, 28 Nov 2026 12:30:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+      "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+      "published": "Sat, 28 Nov 2026 14:34:51 GMT",
+      "source": "www.cnbc.com"
     },
     {
       "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
       "link": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
       "published": "Fri, 27 Nov 2026 22:00:57 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
+      "link": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
+      "published": "Fri, 27 Nov 2026 16:43:14 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "AI data center boom strains construction labor across the U.S.",
+      "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "published": "Sat, 28 Nov 2026 14:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+      "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+      "published": "Sat, 28 Nov 2026 21:25:53 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
+      "link": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
+      "published": "Sat, 28 Nov 2026 13:46:46 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
+      "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
+      "published": "Fri, 27 Nov 2026 13:21:56 GMT",
       "source": "www.cnbc.com"
     },
     {
@@ -124,9 +161,45 @@
       "source": "www.cnbc.com"
     },
     {
-      "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-      "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-      "published": "Fri, 27 Nov 2026 13:21:56 GMT",
+      "title": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
+      "link": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
+      "published": "Sat, 28 Nov 2026 13:00:02 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
+      "link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
+      "published": "Sat, 28 Nov 2026 06:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "New car prices are at a record high. Here's where to look for deals",
+      "link": "https://www.cnbc.com/2026/11/27/new-car-buying-deals-buying-tips.html",
+      "published": "Fri, 27 Nov 2026 13:15:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "He fought the Education Department \u2014 and won back his student loan forgiveness credit. What other borrowers can learn",
+      "link": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
+      "published": "Sat, 28 Nov 2026 14:34:57 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Africa\u2019s richest man is taking his mega-refinery public in a blockbuster IPO",
+      "link": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
+      "published": "Sat, 28 Nov 2026 06:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy",
+      "link": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html",
+      "published": "Fri, 27 Nov 2026 18:46:20 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Liesman: Why Greenspan could bet on productivity \u2014 and Warsh needs to hike",
+      "link": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
+      "published": "Wed, 25 Nov 2026 21:56:43 GMT",
       "source": "www.cnbc.com"
     },
     {
@@ -139,18 +212,6 @@
       "title": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
       "link": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html",
       "published": "Fri, 27 Nov 2026 10:13:44 GMT",
-      "source": "www.cnbc.com"
-    },
-    {
-      "title": "Liesman: Why Greenspan could bet on productivity \u2014 and Warsh needs to hike",
-      "link": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
-      "published": "Wed, 25 Nov 2026 21:56:43 GMT",
-      "source": "www.cnbc.com"
-    },
-    {
-      "title": "New car prices are at a record high. Here's where to look for deals",
-      "link": "https://www.cnbc.com/2026/11/27/new-car-buying-deals-buying-tips.html",
-      "published": "Fri, 27 Nov 2026 13:15:01 GMT",
       "source": "www.cnbc.com"
     },
     {
@@ -196,12 +257,6 @@
       "source": "www.cnbc.com"
     },
     {
-      "title": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy",
-      "link": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html",
-      "published": "Fri, 27 Nov 2026 18:46:20 GMT",
-      "source": "www.cnbc.com"
-    },
-    {
       "title": "What is \u2018texture-maxxing\u2019? The food trend putting crunch on the menu",
       "link": "https://www.cnbc.com/2026/11/26/texture-maxxing-food-trends-gen-z.html",
       "published": "Thu, 26 Nov 2026 13:34:51 GMT",
@@ -238,117 +293,63 @@
       "source": "www.cnbc.com"
     },
     {
-      "title": "Switzerland\u2019s biggest bank set for showdown with lawmakers as capital fight intensifies amid crisis planning",
-      "link": "https://www.cnbc.com/2026/11/26/ubs-swiss-capital-rules-finma-crisis-plan.html",
-      "published": "Thu, 26 Nov 2026 11:17:39 GMT",
-      "source": "www.cnbc.com"
-    },
-    {
-      "title": "Judge blocks FCC early-renewal process for Disney-owned ABC stations, for now",
-      "link": "https://www.cnbc.com/2026/11/26/fcc-disney-abc-stations-judge-block.html",
-      "published": "Thu, 26 Nov 2026 04:00:15 GMT",
-      "source": "www.cnbc.com"
-    },
-    {
-      "title": "Trump, NATO chief caution Russia as attacks on Ukraine\u2019s energy infrastructure intensify",
-      "link": "https://www.cnbc.com/2026/11/26/trump-nato-rutte-russia-ukraine-war.html",
-      "published": "Thu, 26 Nov 2026 16:12:47 GMT",
-      "source": "www.cnbc.com"
-    },
-    {
-      "title": "Spain\u2019s Pablo Hern\u00e1ndez de Cos set to lead European Central Bank",
-      "link": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
-      "published": "Fri, 27 Nov 2026 06:50:38 GMT",
-      "source": "www.cnbc.com"
-    },
-    {
-      "title": "Nvidia chip buyers told to rule out Chinese renters to purchase GPUs, sources say",
-      "link": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
-      "published": "Thu, 26 Nov 2026 17:04:54 GMT",
-      "source": "www.cnbc.com"
-    },
-    {
-      "title": "Latin America has the copper and energy the AI build-out needs. Infrastructure is the test",
-      "link": "https://www.cnbc.com/2026/11/26/latin-america-copper-energy-ai-investment.html",
-      "published": "Thu, 26 Nov 2026 08:59:11 GMT",
-      "source": "www.cnbc.com"
-    },
-    {
-      "title": "Fast cars, big money: Why sportswear races into Formula 1 as sponsorship spending soars 75%",
-      "link": "https://www.cnbc.com/2026/11/27/nike-formula-1-sportswear-brands-sponsorship-adidas-puma.html",
-      "published": "Fri, 27 Nov 2026 05:46:04 GMT",
-      "source": "www.cnbc.com"
-    },
-    {
-      "title": "Sovereign wealth funds are acting more like private equity giants \u2014 and inheriting their risks",
-      "link": "https://www.cnbc.com/2026/11/27/swf-private-equity-risks.html",
-      "published": "Fri, 27 Nov 2026 00:22:29 GMT",
-      "source": "www.cnbc.com"
-    },
-    {
-      "title": "Microdrama apps chase profits as Hollywood moves into short-form, vertical video",
-      "link": "https://www.cnbc.com/2026/11/26/micro-drama-apps-hollywood-vertical-video.html",
-      "published": "Thu, 26 Nov 2026 18:27:43 GMT",
-      "source": "www.cnbc.com"
-    },
-    {
-      "title": "Are recent outages bad for software?",
-      "link": "https://www.investing.com/news/stock-market-news/are-recent-outages-bad-for-software-5054117",
-      "published": "2026-11-28 03:09:47",
+      "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5054407",
+      "published": "2026-11-28 21:20:04",
       "source": "www.investing.com"
     },
     {
-      "title": "Glass Lewis backs Vail Resorts board in proxy fight with activist Oasis",
-      "link": "https://www.investing.com/news/stock-market-news/glass-lewis-backs-vail-resorts-board-in-proxy-fight-with-activist-oasis-5053937",
-      "published": "2026-11-28 02:42:20",
+      "title": "Taiwan\u2019s ruling party gains ground in local elections watched by China",
+      "link": "https://www.investing.com/news/stock-market-news/taiwans-ruling-party-gains-ground-in-local-elections-watched-by-china-93CH-5054403",
+      "published": "2026-11-28 21:01:45",
       "source": "www.investing.com"
     },
     {
-      "title": "AI stocks rebound: Catch the next move with AI picks at 60% off, Black Friday only",
-      "link": "https://www.investing.com/news/stock-market-news/ai-stocks-rebound-catch-the-next-move-with-ai-picks-at-60-off-black-friday-only-5054103",
-      "published": "2026-11-28 02:34:55",
+      "title": "Argentina\u2019s bid to stop UK oil activity near Falklands rejected by international court",
+      "link": "https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314",
+      "published": "2026-11-28 20:54:18",
       "source": "www.investing.com"
     },
     {
-      "title": "American Airlines jets clip wings on taxiway at Reagan National Airport",
-      "link": "https://www.investing.com/news/stock-market-news/american-airlines-jets-clip-wings-on-taxiway-at-reagan-national-airport-5054097",
-      "published": "2026-11-28 02:20:26",
+      "title": "5.0 earthquake strikes near Los Angeles, no major damage reported",
+      "link": "https://www.investing.com/news/stock-market-news/50-earthquake-strikes-near-los-angeles-no-major-damage-reported-93CH-5054384",
+      "published": "2026-11-28 19:54:55",
       "source": "www.investing.com"
     },
     {
-      "title": "THE INSANE SAVINGS ARE ENDING! InvestingPro for less than $1.9/week",
-      "link": "https://www.investing.com/news/stock-market-news/the-insane-savings-are-ending-investingpro-for-less-than-19week-5054096",
-      "published": "2026-11-28 02:17:58",
+      "title": "Thailand eyes EU trade deal by end of 2027, PM says after U.S. pact",
+      "link": "https://www.investing.com/news/stock-market-news/thailand-eyes-eu-trade-deal-by-end-of-2027-pm-says-after-us-pact-93CH-5054382",
+      "published": "2026-11-28 19:40:21",
       "source": "www.investing.com"
     },
     {
-      "title": "ECB officials signal further rate hikes as inflation remains elevated",
-      "link": "https://www.investing.com/news/stock-market-news/ecb-officials-signal-further-rate-hikes-as-inflation-remains-elevated-5054086",
-      "published": "2026-11-28 01:40:11",
+      "title": "Volkswagen stock fights $1.2B India tax demand, citing rival imports, Reuters reports",
+      "link": "https://www.investing.com/news/stock-market-news/volkswagen-stock-fights-12b-india-tax-demand-citing-rival-imports-reuters-reports-93CH-5054380",
+      "published": "2026-11-28 19:17:41",
       "source": "www.investing.com"
     },
     {
-      "title": "China\u2019s premium puffer jacket\u00a0push meets consumer resistance",
-      "link": "https://www.investing.com/news/stock-market-news/chinas-premium-puffer-jacketpush-meets-consumer-resistance-5054071",
-      "published": "2026-11-28 01:18:16",
+      "title": "Saab wins \u20ac450M radar order from Ukraine",
+      "link": "https://www.investing.com/news/stock-market-news/saab-wins-450m-radar-order-from-ukraine-93CH-5054376",
+      "published": "2026-11-28 18:52:50",
       "source": "www.investing.com"
     },
     {
-      "title": "U.S. Black Friday online sales set to exceed $13 billion, Adobe predicts",
-      "link": "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-set-to-exceed-13-billion-adobe-predicts-5054063",
-      "published": "2026-11-28 00:56:46",
+      "title": "Indonesia weighs first subsidised fuel price hike in five years",
+      "link": "https://www.investing.com/news/stock-market-news/indonesia-weighs-first-subsidised-fuel-price-hike-in-five-years-93CH-5054371",
+      "published": "2026-11-28 18:19:32",
       "source": "www.investing.com"
     },
     {
-      "title": "US Black Friday online sales to cross $13 billion, Adobe says",
-      "link": "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031",
-      "published": "2026-11-28 00:18:41",
+      "title": "US Black Friday online spend rises 11% to a new high of $13.1 billion",
+      "link": "https://www.investing.com/news/stock-market-news/black-friday-online-shopping-rises-to-131-billion-in-the-us-adobe-analytics-data-shows-5054328",
+      "published": "2026-11-28 15:54:24",
       "source": "www.investing.com"
     },
     {
-      "title": "US shoppers confront uphill battle in Black Friday discount quest",
-      "link": "https://www.investing.com/news/stock-market-news/us-shoppers-confront-uphill-battle-in-black-friday-discount-quest-5054041",
-      "published": "2026-11-28 00:18:23",
+      "title": "China\u2019s Chery Automobile moves into police and nurse robots, FT reports",
+      "link": "https://www.investing.com/news/stock-market-news/chinas-chery-automobile-moves-into-police-and-nurse-robots-ft-reports-5054345",
+      "published": "2026-11-28 15:53:26",
       "source": "www.investing.com"
     }
   ],
