@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-01",
+  "n": 50,
+  "errors": [],
+  "by_theme": {
+    "AI chips": [
+      {
+        "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+        "link": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+        "published": "Tue, 01 Dec 2026 10:00:01 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
+        "link": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+        "published": "Tue, 01 Dec 2026 10:00:01 GMT",
+        "source": "www.cnbc.com"
+      }
+    ],
+    "AI data centers": [],
+    "Power for AI": [
+      {
+        "title": "Why is Bloom Energy stock surging today?",
+        "link": "https://www.investing.com/news/stock-market-news/why-is-bloom-energy-stock-surging-today-93CH-5057808",
+        "published": "2026-12-01 09:35:38",
+        "source": "www.investing.com"
+      }
+    ],
+    "Nuclear": [],
+    "Water": [],
+    "Cooling": [],
+    "Copper & grid materials": [],
+    "AI software": [],
+    "Memory chips": [
+      {
+        "title": "Micron\u2019s stock took a beating in November. Here\u2019s how December could change its fortunes.",
+        "link": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories",
+        "published": "Mon, 30 Nov 2026 21:36:00 GMT",
+        "source": "feeds.content.dowjones.io"
+      }
+    ],
+    "AI efficiency wave": [],
+    "Distribution moats": [],
+    "Crypto": [
+      {
+        "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+        "link": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+        "published": "Mon, 30 Nov 2026 15:26:52 GMT",
+        "source": "www.cnbc.com"
+      }
+    ],
+    "Precious metals": [],
+    "Robotics": [
+      {
+        "title": "China restricts exports of humanoid robots \u2014 and underlying tech",
+        "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+        "published": "Tue, 01 Dec 2026 02:56:04 GMT",
+        "source": "www.cnbc.com"
+      }
+    ]
+  },
+  "latest": [
+    {
+      "title": "Hugh Jackman finds a buyer for New York apartment listed for $29 million",
+      "link": "https://www.marketwatch.com/story/hugh-jackman-finds-a-buyer-for-new-york-apartment-listed-for-29-million-e59c6c0f?mod=mw_rss_topstories",
+      "published": "Tue, 01 Dec 2026 10:03:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "published": "Mon, 30 Nov 2026 22:30:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+      "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+      "published": "Mon, 30 Nov 2026 22:29:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "This biotech\u2019s stock rocketed 92% after lung-cancer drug outperforms Merck\u2019s Keytruda",
+      "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+      "published": "Mon, 30 Nov 2026 22:08:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+      "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+      "published": "Mon, 30 Nov 2026 22:00:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "These were the worst-performing stocks during a November marked by market mood swings",
+      "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
+      "published": "Mon, 30 Nov 2026 21:56:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn\u2019t so clear.",
+      "link": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
+      "published": "Mon, 30 Nov 2026 21:50:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "The S&P 500\u2019s 200-day moving average used to predict bear markets. Not anymore \u2014 here\u2019s what broke it.",
+      "link": "https://www.marketwatch.com/story/the-s-p-500s-200-day-moving-average-used-to-predict-bear-markets-not-anymore-heres-what-broke-it-6a89be34?mod=mw_rss_topstories",
+      "published": "Mon, 30 Nov 2026 21:48:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Micron\u2019s stock took a beating in November. Here\u2019s how December could change its fortunes.",
+      "link": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories",
+      "published": "Mon, 30 Nov 2026 21:36:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+      "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+      "published": "Mon, 30 Nov 2026 21:30:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+      "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+      "published": "Mon, 30 Nov 2026 22:34:10 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+      "link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+      "published": "Tue, 01 Dec 2026 08:30:14 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+      "link": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+      "published": "Tue, 01 Dec 2026 10:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
+      "link": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+      "published": "Tue, 01 Dec 2026 10:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
+      "link": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
+      "published": "Tue, 01 Dec 2026 08:33:20 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Firm blamed for U.S. air-traffic stoppage last month points to router failure",
+      "link": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html",
+      "published": "Tue, 01 Dec 2026 05:50:51 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+      "link": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
+      "published": "Tue, 01 Dec 2026 04:06:48 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Treasury yields inch higher as investors await jobs data",
+      "link": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html",
+      "published": "Tue, 01 Dec 2026 08:56:44 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "China restricts exports of humanoid robots \u2014 and underlying tech",
+      "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "published": "Tue, 01 Dec 2026 02:56:04 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump allies are battling over an \u2018extinction-level event\u2019 for U.S. hemp industry",
+      "link": "https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html",
+      "published": "Mon, 30 Nov 2026 11:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
+      "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+      "published": "Tue, 01 Dec 2026 10:08:09 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+      "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+      "published": "Tue, 01 Dec 2026 09:32:00 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
+      "link": "https://www.cnbc.com/2026/11/30/jim-cramer-anthropic-stock-rebound-ai-market.html",
+      "published": "Mon, 30 Nov 2026 23:27:29 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "South Korea exports more than double in November as chip shipments surge 265%",
+      "link": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+      "published": "Tue, 01 Dec 2026 08:27:32 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Xpeng says its own chip now powers every car it sells \u2014 and eyes sales to rival robot, EV makers",
+      "link": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+      "published": "Tue, 01 Dec 2026 06:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+      "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+      "published": "Tue, 01 Dec 2026 05:07:54 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
+      "link": "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html",
+      "published": "Mon, 30 Nov 2026 20:53:28 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+      "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "published": "Mon, 30 Nov 2026 21:16:20 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+      "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+      "published": "Mon, 30 Nov 2026 19:55:38 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+      "link": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+      "published": "Mon, 30 Nov 2026 15:26:52 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Bill Ackman sees a \u2018bull run\u2019 to end 2026",
+      "link": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
+      "published": "Mon, 30 Nov 2026 13:39:19 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+      "link": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+      "published": "Mon, 30 Nov 2026 22:00:35 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it \u2018dead\u2019 last year",
+      "link": "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
+      "published": "Mon, 30 Nov 2026 05:11:28 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Netflix taps seasoned WBD execs for new film label",
+      "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+      "published": "Mon, 30 Nov 2026 20:58:36 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Obamacare subsidies could return in 2027 as Democrats take Congress",
+      "link": "https://www.cnbc.com/2026/11/30/obamacare-aca-subsidies-democrats-trump-republicans-2027.html",
+      "published": "Mon, 30 Nov 2026 18:26:38 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I\u2019m buying it into next week\u2019s earnings",
+      "link": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
+      "published": "Mon, 30 Nov 2026 17:37:30 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "The U.S. shut a chip loophole. Could China\u2019s AI momentum stall?",
+      "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "published": "Mon, 30 Nov 2026 15:09:23 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "U.S. crude oil posts biggest monthly loss since March 2020",
+      "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+      "published": "Mon, 30 Nov 2026 20:13:09 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "S\u00e1nchez's defeat puts Spain on course for a rightward shift \u2014 and a reset with Trump",
+      "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+      "published": "Mon, 30 Nov 2026 12:22:25 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+      "link": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+      "published": "Mon, 30 Nov 2026 23:39:36 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Why is Forvia stock rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-forvia-stock-rallying-today-93CH-5057825",
+      "published": "2026-12-01 09:52:01",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Why is Pharming stock rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-pharming-stock-rallying-today-93CH-5057824",
+      "published": "2026-12-01 09:50:21",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Mall operator Westfield to use CCTV data on shoppers to drive growth",
+      "link": "https://www.investing.com/news/stock-market-news/mall-operator-westfield-to-use-cctv-data-on-shoppers-to-drive-growth-5057822",
+      "published": "2026-12-01 09:48:55",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Ford to end vehicle production in Germany, local media say",
+      "link": "https://www.investing.com/news/stock-market-news/ford-to-end-vehicle-production-in-germany-ntv-reports-5057814",
+      "published": "2026-12-01 09:48:24",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Forvia stock rises after completing sale of Interiors unit to Apollo",
+      "link": "https://www.investing.com/news/stock-market-news/forvia-stock-rises-after-completing-sale-of-interiors-unit-to-apollo-93CH-5057809",
+      "published": "2026-12-01 09:35:58",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Why is Bloom Energy stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-bloom-energy-stock-surging-today-93CH-5057808",
+      "published": "2026-12-01 09:35:38",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Pharming stock jumps on positive mid-stage trial data for leniolisib",
+      "link": "https://www.investing.com/news/stock-market-news/pharming-stock-jumps-on-positive-midstage-trial-data-for-leniolisib-93CH-5057806",
+      "published": "2026-12-01 09:30:47",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Indonesia stocks higher at close of trade; IDX Composite Index up 1.39%",
+      "link": "https://www.investing.com/news/stock-market-news/indonesia-stocks-higher-at-close-of-trade-idx-composite-index-up-139-5057798",
+      "published": "2026-12-01 09:30:04",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Why is Xeros Technology stock climbing today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-xeros-technology-stock-climbing-today-93CH-5057797",
+      "published": "2026-12-01 09:29:53",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Why is Rubrik stock plunging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-rubrik-stock-plunging-today-93CH-5057795",
+      "published": "2026-12-01 09:27:21",
+      "source": "www.investing.com"
+    }
+  ],
+  "narratives": {
+    "ai_fear": {
+      "count": 0,
+      "examples": []
+    },
+    "ai_efficiency": {
+      "count": 0,
+      "examples": []
+    },
+    "leverage": {
+      "count": 0,
+      "examples": []
+    }
+  }
+}
