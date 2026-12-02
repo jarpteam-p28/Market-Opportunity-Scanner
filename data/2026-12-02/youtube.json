@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-02",
+  "terms": {
+    "coconut water": {
+      "ticker": "COCO",
+      "videos": 5,
+      "views_30d_top5": 132301,
+      "comments_read": 57,
+      "intent_per_100": 3.5,
+      "scare_per_100": 0.0,
+      "examples": [
+        "thanks. i keep buying it because i know it's good for me. but i leave it in the fridge because i know i dont like it. will try this method.  \ud83d\ude0a let's get it\ud83d\udcaa\ud83c\udffe",
+        "great video because i dislike coconut water. i bought some yesterday and added organic cranberry juice. i love it."
+      ]
+    },
+    "sweetgreen": {
+      "ticker": "SG",
+      "videos": 5,
+      "views_30d_top5": 5946,
+      "comments_read": 0,
+      "intent_per_100": null,
+      "scare_per_100": null,
+      "examples": []
+    },
+    "cava": {
+      "ticker": "CAVA",
+      "videos": 5,
+      "views_30d_top5": 296595,
+      "comments_read": 274,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "dutch bros": {
+      "ticker": "BROS",
+      "videos": 5,
+      "views_30d_top5": 712182,
+      "comments_read": 321,
+      "intent_per_100": 1.2,
+      "scare_per_100": 1.2,
+      "examples": [
+        "sick video bro but my jaw dropped after i saw those eyebrows \ud83e\udd23\ud83e\udd23\ud83e\udd23",
+        "i was so bitter about modern dating that id already accepted spending the rest of my life alone. i was done with looksmaxxing, done chasing money just to impres",
+        "alternate title: 2 high grown chads hanging out at a kids trampoline park"
+      ]
+    },
+    "starbucks": {
+      "ticker": "SBUX",
+      "videos": 5,
+      "views_30d_top5": 3249085,
+      "comments_read": 417,
+      "intent_per_100": 5.5,
+      "scare_per_100": 1.2,
+      "examples": [
+        "they need to keep cookies on the menu like the chocolate one they had for halloween. it was sold out at all locations near me",
+        "if there are any gluten-free people be aware starbucks added wheat to their winter cold foam. and they do not wash between drinks so every coald foam will be cr",
+        "the hype for these cups seems fake"
+      ]
+    },
+    "birkenstock": {
+      "ticker": "BIRK",
+      "videos": 5,
+      "views_30d_top5": 36948,
+      "comments_read": 26,
+      "intent_per_100": 0.0,
+      "scare_per_100": 3.8,
+      "examples": [
+        "in february 2025, germany's federal court of justice ruled that birkenstock sandals are not copyright-protected works of applied art, and dismissed the company'"
+      ]
+    },
+    "hoka": {
+      "ticker": "DECK",
+      "videos": 5,
+      "views_30d_top5": 34773,
+      "comments_read": 34,
+      "intent_per_100": 8.8,
+      "scare_per_100": 0.0,
+      "examples": [
+        "\u2705 lowest verified prices:\n\u2022 hoka transport 2(best overall): https://geni.us/yxdlaa\n\u2022 hoka bondi 9 (most comfortable): https://geni.us/syo8zq\n\u2022 hoka gaviota 6 (b",
+        "i think a very interesting option for seniors is the kybun. they have a unique sole technology which is not soft, but elastic and is especially made for seniors",
+        "i wear the hoka transport like the person below mentioned ~~when i'm not wearing my brooks adrenaline. the hoka is very sturdy, not bouncy and gave good support"
+      ]
+    },
+    "on running shoes": {
+      "ticker": "ONON",
+      "videos": 5,
+      "views_30d_top5": 438212,
+      "comments_read": 199,
+      "intent_per_100": 7.5,
+      "scare_per_100": 0.0,
+      "examples": [
+        "2026 is the year i fully transitioned to chinese shoes. i bought a complete rotation (leili 2.0, dynafish xiaonian, mega3pro and c202 g9 2) for about us$228. in",
+        "i'm chinese and i bought my pair of li-ning red hare 9 ultra thanks to your recommendation. \nand this is a better pair than superblast in my opinion. what a cra",
+        "love these best of videos and always wait for yours, ben. the fact you buy every single pair means you are 100% unbiased. also, just started buying your running"
+      ]
+    },
+    "crocs": {
+      "ticker": "CROX",
+      "videos": 5,
+      "views_30d_top5": 3893669,
+      "comments_read": 323,
+      "intent_per_100": 1.5,
+      "scare_per_100": 3.4,
+      "examples": [
+        "everything is poison no matter the form, control by comfort, while the healthy stuff is expensive and we can barely get by to get the things we need to move on ",
+        "how can you even tell the difference between authentic material and toxic knockoffs?",
+        "can't they make a y thing that's not poison"
+      ]
+    },
+    "elf cosmetics": {
+      "ticker": "ELF",
+      "videos": 5,
+      "views_30d_top5": 3863812,
+      "comments_read": 221,
+      "intent_per_100": 10.9,
+      "scare_per_100": 0.5,
+      "examples": [
+        "is anyone gonna talk about how straight she was able to get that white line on her face in the beginning?\ud83d\ude2d\ud83d\ude2d",
+        "girl that contour is borderline purple \ud83d\ude2d",
+        "why is nobody talking about that straight line"
+      ]
+    },
+    "celsius energy drink": {
+      "ticker": "CELH",
+      "videos": 5,
+      "views_30d_top5": 57345,
+      "comments_read": 107,
+      "intent_per_100": 1.9,
+      "scare_per_100": 1.9,
+      "examples": [
+        "take my money you bloody \ud83d\udc10",
+        "sucralose isn't just an \"artificial sweetener.\" it has an  extremely long chemical forumla that is just one atom away from rat poison, and it's neurotoxic.",
+        "you don't need it. your workout should givr you plenty of energy. liver warning"
+      ]
+    },
+    "swatch": {
+      "ticker": "UHR.SW",
+      "videos": 5,
+      "views_30d_top5": 35239,
+      "comments_read": 25,
+      "intent_per_100": 4.0,
+      "scare_per_100": 0.0,
+      "examples": [
+        "people still buying these?"
+      ]
+    },
+    "ozempic": {
+      "ticker": "NVO",
+      "videos": 5,
+      "views_30d_top5": 161553,
+      "comments_read": 132,
+      "intent_per_100": 1.5,
+      "scare_per_100": 1.5,
+      "examples": [
+        "who the hell believe what fda say. they are a scam",
+        "ok but i had sudenn blindness 2 years ago among other very strange supernatural things that were happening. and i did not take any medicine at all, any medicine",
+        "it's wild how your body wants to heal by sarah kline is not talked about more. it's so powerful."
+      ]
+    },
+    "hims": {
+      "ticker": "HIMS",
+      "videos": 5,
+      "views_30d_top5": 33883,
+      "comments_read": 56,
+      "intent_per_100": 7.1,
+      "scare_per_100": 3.6,
+      "examples": [
+        "if you think hims is a sell, you probably shouldn\u2019t be investing in stocks. their margins compressed cos they went from compounding to selling branded glps whic",
+        "i recommend you use hims and evaluate the service; im an investor that decided to try out hims in part to evaluate the meat and potatoes of \"is this good\" - in-",
+        "it\u2019s a company based entirely off loopholes. they will have endless lawsuits and that\u2019s how they keep their cost down, their model will become more expensive as"
+      ]
+    },
+    "robinhood": {
+      "ticker": "HOOD",
+      "videos": 5,
+      "views_30d_top5": 350312,
+      "comments_read": 127,
+      "intent_per_100": 4.7,
+      "scare_per_100": 0.8,
+      "examples": [
+        "making buying a stock feel like ordering an uber is such a clear goal.",
+        "both of you have never seen a down cycle...and then he mentioned trump accounts?  the greatest conman ever?  jesus buy index funds and don't buy individual stoc",
+        "i dunno if the market guy's telling you to sell it's because he's buying at the bottom. hedge your positions with options rather than sell if you believe in you"
+      ]
+    },
+    "pokemon cards": {
+      "ticker": "NTDOY",
+      "videos": 5,
+      "views_30d_top5": 1745707,
+      "comments_read": 319,
+      "intent_per_100": 0.9,
+      "scare_per_100": 4.1,
+      "examples": [
+        "gonzo doing \"francis cam\" is my all time favorite thing that's ever happened in a dpm video and i need it to happen more.",
+        "oh my goodness!!!!  it is soooooo cute!  i need it! \u2764\u2764\u2764\u2764\u2764\u2764\u2764",
+        "even tho that they are fake they have some good details on it"
+      ]
+    },
+    "gta 6": {
+      "ticker": "TTWO",
+      "videos": 5,
+      "views_30d_top5": 2380498,
+      "comments_read": 359,
+      "intent_per_100": 5.0,
+      "scare_per_100": 1.9,
+      "examples": [
+        "jasons voice actor did have a tough job always hitting the threeliners",
+        "1:20 at around 120 hours now, and haven't even done the half of it. yes i beat the storyline by now but dear god is there still so much to do and so much i'm ad",
+        "lucia even makes fun of jason's one line \"yeah, okay\" haha"
+      ]
+    },
+    "labubu": {
+      "ticker": "9992.HK",
+      "videos": 5,
+      "views_30d_top5": 638034,
+      "comments_read": 147,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "uggs": {
+      "ticker": "DECK",
+      "videos": 5,
+      "views_30d_top5": 892192,
+      "comments_read": 225,
+      "intent_per_100": 3.6,
+      "scare_per_100": 0.4,
+      "examples": [
+        "the first time i bought uggs, the girl told me they are not meant to be worn in rain or snow. so i never did and i still have them and they\u2019re pretty much in th",
+        "meanwhile, the british-made doc martens 1490s my dad bought me for christmas in 1996 still fit and i still wear them every day.",
+        "i had real ones...my mom was so dumb and washed them in the washing maschine...real ones!! oh, well, she bought them \ud83e\udd37\ud83c\udffd\u200d\u2640\ufe0f"
+      ]
+    },
+    "barbie": {
+      "ticker": "MAT",
+      "videos": 5,
+      "views_30d_top5": 4583395,
+      "comments_read": 7,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "build a bear": {
+      "ticker": "BBW",
+      "videos": 5,
+      "views_30d_top5": 2056848,
+      "comments_read": 153,
+      "intent_per_100": 0.7,
+      "scare_per_100": 1.3,
+      "examples": [
+        "lol this sick\u2764\ud83d\ude02",
+        "\ud83e\uddf8\ud83c\udf89 the world's largest build-a-bear is officially open!!\ud83d\udc3b\n\nhippies!! can you believe how huge those opening-day lines were?! \ud83d\ude31 we had so much fun celebrating th",
+        "on my sixth birthday it was literally my first birthday party because every single other year my nana was sick so it was the best one that i've ever had and i l"
+      ]
+    }
+  },
+  "errors": []
+}
