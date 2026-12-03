@@ -1,0 +1,832 @@
+{
+  "date": "2026-12-03",
+  "names": {
+    "COST": {
+      "next_earnings": "2026-12-10",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 4,
+        "sell_value": 4777958,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 8281,
+        "put_vol": 10618,
+        "put_call": 1.28,
+        "vol_vs_oi": 0.32,
+        "unusual": []
+      }
+    },
+    "UPS": {
+      "next_earnings": "2027-01-26",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 0,
+        "sell_value": 0,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 8024,
+        "put_vol": 556,
+        "put_call": 0.07,
+        "vol_vs_oi": 0.34,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-11",
+            "strike": 120.0,
+            "volume": 2757,
+            "oi": 776
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 103.0,
+            "volume": 820,
+            "oi": 0
+          }
+        ]
+      }
+    },
+    "AWK": {
+      "next_earnings": "2027-02-17",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 0,
+        "sell_value": 0,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 205,
+        "put_vol": 396,
+        "put_call": 1.93,
+        "vol_vs_oi": 0.06,
+        "unusual": []
+      }
+    },
+    "TTWO": {
+      "next_earnings": "2027-02-09",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 5,
+        "sell_value": 2392045,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 3123,
+        "put_vol": 2188,
+        "put_call": 0.7,
+        "vol_vs_oi": 0.2,
+        "unusual": []
+      }
+    },
+    "SONY": {
+      "next_earnings": "2027-02-04",
+      "insiders_90d": null,
+      "options": {
+        "call_vol": 1673,
+        "put_vol": 134,
+        "put_call": 0.08,
+        "vol_vs_oi": 0.67,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 26.5,
+            "volume": 1444,
+            "oi": 20
+          }
+        ]
+      }
+    },
+    "NVDA": {
+      "next_earnings": "2027-02-24",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 3,
+        "sell_value": 311476409,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 1315043,
+        "put_vol": 723067,
+        "put_call": 0.55,
+        "vol_vs_oi": 1.51,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 150.0,
+            "volume": 196146,
+            "oi": 25681
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 155.0,
+            "volume": 175683,
+            "oi": 30392
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 152.5,
+            "volume": 132759,
+            "oi": 40857
+          }
+        ]
+      }
+    },
+    "ORCL": {
+      "next_earnings": "2026-12-14",
+      "insiders_90d": {
+        "buys": 1,
+        "buy_value": 3483800,
+        "sells": 3,
+        "sell_value": 5342124,
+        "buyers": [
+          "RUSCKOWSKI STEPHEN H (Director)"
+        ]
+      },
+      "options": {
+        "call_vol": 63242,
+        "put_vol": 43871,
+        "put_call": 0.69,
+        "vol_vs_oi": 0.47,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 109.0,
+            "volume": 2831,
+            "oi": 826
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-11",
+            "strike": 112.0,
+            "volume": 2031,
+            "oi": 605
+          }
+        ]
+      }
+    },
+    "CRWV": {
+      "next_earnings": "2027-02-25",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 20,
+        "sell_value": 138867958,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 107269,
+        "put_vol": 79644,
+        "put_call": 0.74,
+        "vol_vs_oi": 0.58,
+        "unusual": [
+          {
+            "side": "put",
+            "exp": "2026-12-04",
+            "strike": 56.0,
+            "volume": 9546,
+            "oi": 435
+          },
+          {
+            "side": "put",
+            "exp": "2026-12-04",
+            "strike": 55.0,
+            "volume": 8548,
+            "oi": 2190
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 61.0,
+            "volume": 6723,
+            "oi": 1951
+          }
+        ]
+      }
+    },
+    "MSFT": {
+      "next_earnings": "2027-01-27",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 4,
+        "sell_value": 31380781,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 78956,
+        "put_vol": 58756,
+        "put_call": 0.74,
+        "vol_vs_oi": 1.02,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 470.0,
+            "volume": 9103,
+            "oi": 560
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 480.0,
+            "volume": 8741,
+            "oi": 1776
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 475.0,
+            "volume": 7781,
+            "oi": 1397
+          }
+        ]
+      }
+    },
+    "AMZN": {
+      "next_earnings": "2027-02-04",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 10,
+        "sell_value": 18275202,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 169971,
+        "put_vol": 77885,
+        "put_call": 0.46,
+        "vol_vs_oi": 1.01,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 260.0,
+            "volume": 35259,
+            "oi": 10578
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 257.5,
+            "volume": 16648,
+            "oi": 5329
+          },
+          {
+            "side": "put",
+            "exp": "2026-12-04",
+            "strike": 255.0,
+            "volume": 14600,
+            "oi": 3637
+          }
+        ]
+      }
+    },
+    "GOOGL": {
+      "next_earnings": "2027-02-03",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 0,
+        "sell_value": 0,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 98369,
+        "put_vol": 31808,
+        "put_call": 0.32,
+        "vol_vs_oi": 0.67,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 295.0,
+            "volume": 16443,
+            "oi": 3672
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 292.5,
+            "volume": 10595,
+            "oi": 2591
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-07",
+            "strike": 292.5,
+            "volume": 904,
+            "oi": 208
+          }
+        ]
+      }
+    },
+    "META": {
+      "next_earnings": "2027-01-27",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 23,
+        "sell_value": 118142850,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 113851,
+        "put_vol": 59826,
+        "put_call": 0.53,
+        "vol_vs_oi": 1.44,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 650.0,
+            "volume": 12401,
+            "oi": 1827
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 640.0,
+            "volume": 10602,
+            "oi": 1543
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-07",
+            "strike": 665.0,
+            "volume": 9956,
+            "oi": 1442
+          }
+        ]
+      }
+    },
+    "AAPL": {
+      "next_earnings": "2027-01-28",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 17,
+        "sell_value": 166740088,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 292008,
+        "put_vol": 216114,
+        "put_call": 0.74,
+        "vol_vs_oi": 1.52,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 350.0,
+            "volume": 59958,
+            "oi": 8675
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 347.5,
+            "volume": 44398,
+            "oi": 1861
+          },
+          {
+            "side": "put",
+            "exp": "2026-12-04",
+            "strike": 345.0,
+            "volume": 38709,
+            "oi": 9130
+          }
+        ]
+      }
+    },
+    "TSLA": {
+      "next_earnings": "2027-01-27",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 1,
+        "sell_value": 938419,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 390698,
+        "put_vol": 210899,
+        "put_call": 0.54,
+        "vol_vs_oi": 1.19,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 430.0,
+            "volume": 50256,
+            "oi": 8978
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 425.0,
+            "volume": 40223,
+            "oi": 7139
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 440.0,
+            "volume": 34655,
+            "oi": 8954
+          }
+        ]
+      }
+    },
+    "COCO": {
+      "next_earnings": "2027-02-17",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 2,
+        "sell_value": 636277,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 267,
+        "put_vol": 303,
+        "put_call": 1.13,
+        "vol_vs_oi": 0.08,
+        "unusual": []
+      }
+    },
+    "SG": {
+      "next_earnings": "2027-02-25",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 7,
+        "sell_value": 819222,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 1549,
+        "put_vol": 525,
+        "put_call": 0.34,
+        "vol_vs_oi": 0.65,
+        "unusual": []
+      }
+    },
+    "CAVA": {
+      "next_earnings": "2027-02-23",
+      "insiders_90d": {
+        "buys": 1,
+        "buy_value": 49960,
+        "sells": 0,
+        "sell_value": 0,
+        "buyers": [
+          "KADOW JOSEPH JOHN (Officer)"
+        ]
+      },
+      "options": {
+        "call_vol": 1262,
+        "put_vol": 2087,
+        "put_call": 1.65,
+        "vol_vs_oi": 0.45,
+        "unusual": [
+          {
+            "side": "put",
+            "exp": "2026-12-04",
+            "strike": 58.0,
+            "volume": 800,
+            "oi": 23
+          }
+        ]
+      }
+    },
+    "BROS": {
+      "next_earnings": "2027-02-11",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 6,
+        "sell_value": 225657904,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 913,
+        "put_vol": 1004,
+        "put_call": 1.1,
+        "vol_vs_oi": 0.38,
+        "unusual": []
+      }
+    },
+    "SBUX": {
+      "next_earnings": "2027-01-27",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 3,
+        "sell_value": 459491,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 15814,
+        "put_vol": 3178,
+        "put_call": 0.2,
+        "vol_vs_oi": 0.85,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 113.0,
+            "volume": 12515,
+            "oi": 563
+          }
+        ]
+      }
+    },
+    "BIRK": {
+      "next_earnings": "2026-12-10",
+      "insiders_90d": null,
+      "options": {
+        "call_vol": 482,
+        "put_vol": 270,
+        "put_call": 0.56,
+        "vol_vs_oi": 0.06,
+        "unusual": []
+      }
+    },
+    "DECK": {
+      "next_earnings": "2027-01-28",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 0,
+        "sell_value": 0,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 640,
+        "put_vol": 1337,
+        "put_call": 2.09,
+        "vol_vs_oi": 0.21,
+        "unusual": []
+      }
+    },
+    "ONON": {
+      "next_earnings": "2027-03-02",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 2,
+        "sell_value": 59978,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 755,
+        "put_vol": 2313,
+        "put_call": 3.06,
+        "vol_vs_oi": 0.25,
+        "unusual": []
+      }
+    },
+    "CROX": {
+      "next_earnings": "2027-02-11",
+      "insiders_90d": {
+        "buys": 3,
+        "buy_value": 612571,
+        "sells": 3,
+        "sell_value": 4954568,
+        "buyers": [
+          "KAPLAN BETH JANELL (Director)",
+          "SMACH THOMAS J (Director)"
+        ]
+      },
+      "options": {
+        "call_vol": 650,
+        "put_vol": 435,
+        "put_call": 0.67,
+        "vol_vs_oi": 0.05,
+        "unusual": []
+      }
+    },
+    "ELF": {
+      "next_earnings": "2027-02-03",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 8,
+        "sell_value": 9648163,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 759,
+        "put_vol": 422,
+        "put_call": 0.56,
+        "vol_vs_oi": 0.2,
+        "unusual": []
+      }
+    },
+    "CELH": {
+      "next_earnings": "2027-02-25",
+      "insiders_90d": {
+        "buys": 3,
+        "buy_value": 1830043,
+        "sells": 0,
+        "sell_value": 0,
+        "buyers": [
+          "DESANTIS DAMON (Director)",
+          "FIELDLY JOHN ERICK (Chief Executive Officer)",
+          "KRAVITZ HAL (Director)"
+        ]
+      },
+      "options": {
+        "call_vol": 8344,
+        "put_vol": 2157,
+        "put_call": 0.26,
+        "vol_vs_oi": 0.42,
+        "unusual": []
+      }
+    },
+    "NVO": {
+      "next_earnings": "2027-02-03",
+      "insiders_90d": null,
+      "options": {
+        "call_vol": 8441,
+        "put_vol": 4476,
+        "put_call": 0.53,
+        "vol_vs_oi": 0.33,
+        "unusual": []
+      }
+    },
+    "HIMS": {
+      "next_earnings": "2027-03-01",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 9,
+        "sell_value": 2392842,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 18031,
+        "put_vol": 4917,
+        "put_call": 0.27,
+        "vol_vs_oi": 0.27,
+        "unusual": []
+      }
+    },
+    "HOOD": {
+      "next_earnings": "2027-02-10",
+      "insiders_90d": {
+        "buys": 1,
+        "buy_value": 14996970,
+        "sells": 9,
+        "sell_value": 118139718,
+        "buyers": [
+          "MALKA MEYER (Director)"
+        ]
+      },
+      "options": {
+        "call_vol": 86326,
+        "put_vol": 47372,
+        "put_call": 0.55,
+        "vol_vs_oi": 0.61,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-11",
+            "strike": 75.0,
+            "volume": 9609,
+            "oi": 1477
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 73.0,
+            "volume": 5315,
+            "oi": 1766
+          },
+          {
+            "side": "put",
+            "exp": "2026-12-11",
+            "strike": 67.0,
+            "volume": 2876,
+            "oi": 361
+          }
+        ]
+      }
+    },
+    "NTDOY": {
+      "next_earnings": "2027-02-02",
+      "insiders_90d": null,
+      "options": null
+    },
+    "MAT": {
+      "next_earnings": "2027-02-09",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 0,
+        "sell_value": 0,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 5898,
+        "put_vol": 216,
+        "put_call": 0.04,
+        "vol_vs_oi": 0.02,
+        "unusual": []
+      }
+    },
+    "BBW": {
+      "next_earnings": "2026-12-03",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 0,
+        "sell_value": 0,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 672,
+        "put_vol": 882,
+        "put_call": 1.31,
+        "vol_vs_oi": 0.08,
+        "unusual": []
+      }
+    },
+    "DASH": {
+      "next_earnings": "2027-02-17",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 15,
+        "sell_value": 22742360,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 849,
+        "put_vol": 592,
+        "put_call": 0.7,
+        "vol_vs_oi": 0.2,
+        "unusual": []
+      }
+    },
+    "UBER": {
+      "next_earnings": "2027-02-03",
+      "insiders_90d": {
+        "buys": 1,
+        "buy_value": 10005952,
+        "sells": 2,
+        "sell_value": 4491121,
+        "buyers": [
+          "KHOSROWSHAHI DARA (Chief Executive Officer)"
+        ]
+      },
+      "options": {
+        "call_vol": 39067,
+        "put_vol": 15917,
+        "put_call": 0.41,
+        "vol_vs_oi": 0.45,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 66.0,
+            "volume": 5482,
+            "oi": 1714
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-11",
+            "strike": 65.0,
+            "volume": 3816,
+            "oi": 470
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-04",
+            "strike": 65.0,
+            "volume": 3183,
+            "oi": 676
+          }
+        ]
+      }
+    }
+  },
+  "errors": [],
+  "apps": {
+    "charts": {},
+    "errors": [
+      "top-free: HTTPSConnectionPool(host='rss.marketingtools.apple.com', port=443): Read timed out. (read timeout=20)"
+    ]
+  }
+}
