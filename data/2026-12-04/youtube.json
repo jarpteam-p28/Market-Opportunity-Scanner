@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-04",
+  "terms": {
+    "coconut water": {
+      "ticker": "COCO",
+      "videos": 5,
+      "views_30d_top5": 129616,
+      "comments_read": 69,
+      "intent_per_100": 2.9,
+      "scare_per_100": 0.0,
+      "examples": [
+        "thanks. i keep buying it because i know it's good for me. but i leave it in the fridge because i know i dont like it. will try this method.  \ud83d\ude0a let's get it\ud83d\udcaa\ud83c\udffe",
+        "great video because i dislike coconut water. i bought some yesterday and added organic cranberry juice. i love it."
+      ]
+    },
+    "sweetgreen": {
+      "ticker": "SG",
+      "videos": 5,
+      "views_30d_top5": 34978,
+      "comments_read": 16,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "cava": {
+      "ticker": "CAVA",
+      "videos": 5,
+      "views_30d_top5": 484846,
+      "comments_read": 200,
+      "intent_per_100": 0.5,
+      "scare_per_100": 0.0,
+      "examples": [
+        "desde fuera parece que esta persona lleva una vida de ensue\u00f1o. a m\u00ed lo que m\u00e1s me llama la atenci\u00f3n es lo pensado que est\u00e1 todo. da igual que te dediques a las "
+      ]
+    },
+    "dutch bros": {
+      "ticker": "BROS",
+      "videos": 5,
+      "views_30d_top5": 462806,
+      "comments_read": 206,
+      "intent_per_100": 1.0,
+      "scare_per_100": 0.5,
+      "examples": [
+        "sick video bro but my jaw dropped after i saw those eyebrows \ud83e\udd23\ud83e\udd23\ud83e\udd23",
+        "alternate title: 2 high grown chads hanging out at a kids trampoline park",
+        "fully thought you guys would be better on trampolines lmao, i thought every kid in the netherlands did gtramp growing up"
+      ]
+    },
+    "starbucks": {
+      "ticker": "SBUX",
+      "videos": 5,
+      "views_30d_top5": 613643,
+      "comments_read": 329,
+      "intent_per_100": 9.7,
+      "scare_per_100": 1.2,
+      "examples": [
+        "mark my words: goodwill will be packed with these by valentine\u2019s day. i don\u2019t understand being a superfan of a corporation, where you are being manipulated by a",
+        "starbucks loves watching these people fight and be obsessed over a kiddy cup \ud83d\ude02",
+        "i actually think the carseat cupholder is pretty clever from a design pov. but i'm still not buying it."
+      ]
+    },
+    "birkenstock": {
+      "ticker": "BIRK",
+      "videos": 5,
+      "views_30d_top5": 23986,
+      "comments_read": 26,
+      "intent_per_100": 0.0,
+      "scare_per_100": 3.8,
+      "examples": [
+        "in february 2025, germany's federal court of justice ruled that birkenstock sandals are not copyright-protected works of applied art, and dismissed the company'"
+      ]
+    },
+    "hoka": {
+      "ticker": "DECK",
+      "videos": 5,
+      "views_30d_top5": 53250,
+      "comments_read": 82,
+      "intent_per_100": 9.8,
+      "scare_per_100": 0.0,
+      "examples": [
+        "\u2705 lowest verified prices:\n\u2022 hoka transport 2(best overall): https://geni.us/yxdlaa\n\u2022 hoka bondi 9 (most comfortable): https://geni.us/syo8zq\n\u2022 hoka gaviota 6 (b",
+        "i realize that probably some improvements have been made, but it's been a hard-pass on anything outdoor hoka for me since i bought the kaha 2 gtx at full price ",
+        "always funny when the interviewer knows more about the product than the vp interviewed. lol. the evo looks good.  however, i dont understand why mt and rt have "
+      ]
+    },
+    "on running shoes": {
+      "ticker": "ONON",
+      "videos": 5,
+      "views_30d_top5": 324999,
+      "comments_read": 167,
+      "intent_per_100": 10.8,
+      "scare_per_100": 0.0,
+      "examples": [
+        "2026 is the year i fully transitioned to chinese shoes. i bought a complete rotation (leili 2.0, dynafish xiaonian, mega3pro and c202 g9 2) for about us$228. in",
+        "love these best of videos and always wait for yours, ben. the fact you buy every single pair means you are 100% unbiased. also, just started buying your running",
+        "always a pleasure seeing a new video from you in my feed! and 20% off for bf! glad i waited until today to buy the things i've been eyeballing for a while. \ud83d\ude05"
+      ]
+    },
+    "crocs": {
+      "ticker": "CROX",
+      "videos": 5,
+      "views_30d_top5": 4100846,
+      "comments_read": 299,
+      "intent_per_100": 1.3,
+      "scare_per_100": 0.0,
+      "examples": [
+        "it\u2019s not my fault that my grandma bought me camouflage crocs\ud83d\ude2d",
+        "i throw my white fur lined crocs in the damn washing machine every week\u2026 and i love realtree crocs the rest of these ugly asf though",
+        "i\u2019m obsessed with them scott omggggg!!! they turned out incredible!!!!"
+      ]
+    },
+    "elf cosmetics": {
+      "ticker": "ELF",
+      "videos": 5,
+      "views_30d_top5": 3983165,
+      "comments_read": 251,
+      "intent_per_100": 12.0,
+      "scare_per_100": 0.4,
+      "examples": [
+        "i got my ulta order with the $2.50 essence the slim stick lipsticks in multiple colors that you had recommended.  i put one on just to test the color in the eve",
+        "the nyx duckplump liners last very long for sure and quite a burn with the plumping",
+        "hi morgan, thanks for the video! i'm enjoying this series. some thoughts: for those of us with sensitive skin who want a glowy primer, the cover girl product is"
+      ]
+    },
+    "celsius energy drink": {
+      "ticker": "CELH",
+      "videos": 5,
+      "views_30d_top5": 48864,
+      "comments_read": 55,
+      "intent_per_100": 3.6,
+      "scare_per_100": 3.6,
+      "examples": [
+        "take my money you bloody \ud83d\udc10",
+        "sucralose isn't just an \"artificial sweetener.\" it has an  extremely long chemical forumla that is just one atom away from rat poison, and it's neurotoxic.",
+        "you don't need it. your workout should givr you plenty of energy. liver warning"
+      ]
+    },
+    "swatch": {
+      "ticker": "UHR.SW",
+      "videos": 5,
+      "views_30d_top5": 104344,
+      "comments_read": 72,
+      "intent_per_100": 6.9,
+      "scare_per_100": 1.4,
+      "examples": [
+        "@16:19 - i'd buy a brand new tissot or longines over an apple wrist device all day every day. the cost isnt the driver of the purchase. its the extension of per",
+        "the japanese watchmakers seiko, casio, and citizen have focused on innovation and value, while the swiss have focused on raising prices and creating false short",
+        "i knew all those omega gate keepers were not buying anything \ud83d\ude02"
+      ]
+    },
+    "ozempic": {
+      "ticker": "NVO",
+      "videos": 5,
+      "views_30d_top5": 1311002,
+      "comments_read": 333,
+      "intent_per_100": 3.9,
+      "scare_per_100": 0.6,
+      "examples": [
+        "who the hell believe what fda say. they are a scam",
+        "saving this one. watching it again tonight with your body wants to heal by dr. sarah kline next to me.",
+        "if a child is way too obese, if they aren't sick of something like a thyroid gland issue, it's 100% the parents fault and they should be held accountable."
+      ]
+    },
+    "hims": {
+      "ticker": "HIMS",
+      "videos": 5,
+      "views_30d_top5": 46295,
+      "comments_read": 84,
+      "intent_per_100": 8.3,
+      "scare_per_100": 2.4,
+      "examples": [
+        "check out the financials of amat, i\u2019m liking their valuation under 300 billion. good growth, margins, net income, earnings yields, and stock buybacks with disci",
+        "great job dr.candles! keep them coming!\nsold hims at $28. buying rocket lab, nebius and asts.   hoping to make good profits by 2030.",
+        "they say they turned down marketing but sg and a at record level up 26 precent yoy yet subscriber growth is flat. i think its a good investment as they build th"
+      ]
+    },
+    "robinhood": {
+      "ticker": "HOOD",
+      "videos": 5,
+      "views_30d_top5": 293694,
+      "comments_read": 112,
+      "intent_per_100": 4.5,
+      "scare_per_100": 0.9,
+      "examples": [
+        "making buying a stock feel like ordering an uber is such a clear goal.",
+        "\u200breally sharp and revealing conversation, because it quietly exposes one of the biggest illusions in today's ai narrative: the belief that fluent conversation w",
+        "both of you have never seen a down cycle...and then he mentioned trump accounts?  the greatest conman ever?  jesus buy index funds and don't buy individual stoc"
+      ]
+    },
+    "pokemon cards": {
+      "ticker": "NTDOY",
+      "videos": 5,
+      "views_30d_top5": 1369070,
+      "comments_read": 220,
+      "intent_per_100": 2.3,
+      "scare_per_100": 5.0,
+      "examples": [
+        "even tho that they are fake they have some good details on it",
+        "bro, you got scammed those are fake cards",
+        "and i also have a pack of golden cards they\u2019re fake one rainbow me too. it\u2019s fake. it doesn\u2019t say what you from."
+      ]
+    },
+    "gta 6": {
+      "ticker": "TTWO",
+      "videos": 5,
+      "views_30d_top5": 3999759,
+      "comments_read": 352,
+      "intent_per_100": 3.4,
+      "scare_per_100": 0.6,
+      "examples": [
+        "this is so sick i love this car thanks for letting me know it so good",
+        "just got mines decked out in matte sunshine it\u2019s a beaut & fast af!!! love the coal animation it\u2019s badass!!!",
+        "this is the truck i used to use on gta online to rob stores lol"
+      ]
+    },
+    "labubu": {
+      "ticker": "9992.HK",
+      "videos": 5,
+      "views_30d_top5": 661738,
+      "comments_read": 148,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "uggs": {
+      "ticker": "DECK",
+      "videos": 5,
+      "views_30d_top5": 551231,
+      "comments_read": 149,
+      "intent_per_100": 5.4,
+      "scare_per_100": 1.3,
+      "examples": [
+        "the first time i bought uggs, the girl told me they are not meant to be worn in rain or snow. so i never did and i still have them and they\u2019re pretty much in th",
+        "meanwhile, the british-made doc martens 1490s my dad bought me for christmas in 1996 still fit and i still wear them every day.",
+        "i had real ones...my mom was so dumb and washed them in the washing maschine...real ones!! oh, well, she bought them \ud83e\udd37\ud83c\udffd\u200d\u2640\ufe0f"
+      ]
+    },
+    "barbie": {
+      "ticker": "MAT",
+      "videos": 5,
+      "views_30d_top5": 5568794,
+      "comments_read": 103,
+      "intent_per_100": 1.0,
+      "scare_per_100": 0.0,
+      "examples": [
+        "i really liked your video and can you turn barbie doll into coraline"
+      ]
+    },
+    "build a bear": {
+      "ticker": "BBW",
+      "videos": 5,
+      "views_30d_top5": 459093,
+      "comments_read": 162,
+      "intent_per_100": 1.2,
+      "scare_per_100": 0.0,
+      "examples": [
+        "i had a build a bear once. i didn't get to go to a store since, at the time, we didn't live close enough to one, so i had to order it online. her name was peanu",
+        "\ud83e\uddf8\ud83c\udf89 the world's largest build-a-bear is officially open!!\ud83d\udc3b\n\nhippies!! can you believe how huge those opening-day lines were?! \ud83d\ude31 we had so much fun celebrating th"
+      ]
+    }
+  },
+  "errors": []
+}
