@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-05",
+  "terms": {
+    "data center": {
+      "theme": "AI data centers",
+      "last_week": 40.57142857142857,
+      "prior_4w": 48.357142857142854,
+      "change": -0.16100443131462328,
+      "peak_3m": 100.0
+    },
+    "uranium": {
+      "theme": "Nuclear",
+      "last_week": 51.285714285714285,
+      "prior_4w": 58.75,
+      "change": -0.12705167173252285,
+      "peak_3m": 100.0
+    },
+    "water shortage": {
+      "theme": "Water",
+      "last_week": 17.714285714285715,
+      "prior_4w": 38.464285714285715,
+      "change": -0.5394614670380686,
+      "peak_3m": 100.0
+    },
+    "AI agents": {
+      "theme": "AI software",
+      "last_week": 50.42857142857143,
+      "prior_4w": 58.67857142857143,
+      "change": -0.140596469872185,
+      "peak_3m": 100.0
+    },
+    "buy gold": {
+      "theme": "Precious metals",
+      "last_week": 70.0,
+      "prior_4w": 73.5,
+      "change": -0.04761904761904767,
+      "peak_3m": 100.0
+    },
+    "humanoid robot": {
+      "theme": "Robotics",
+      "last_week": 33.714285714285715,
+      "prior_4w": 26.821428571428573,
+      "change": 0.25699067909454065,
+      "peak_3m": 100.0
+    }
+  },
+  "consumer": {
+    "cava": {
+      "ticker": "CAVA",
+      "last_4w": 74.25,
+      "prior_12w": 79.83333333333333,
+      "year_avg": 82.23076923076923,
+      "change": -0.06993736951983298,
+      "at_12m_high": false,
+      "yoy_same_season": 0.10820895522388052,
+      "at_5y_high": false
+    },
+    "dutch bros": {
+      "ticker": "BROS",
+      "last_4w": 73.25,
+      "prior_12w": 64.5,
+      "year_avg": 69.86538461538461,
+      "change": 0.1356589147286822,
+      "at_12m_high": false,
+      "yoy_same_season": 0.03169014084507049,
+      "at_5y_high": false
+    },
+    "starbucks": {
+      "ticker": "SBUX",
+      "last_4w": 59.0,
+      "prior_12w": 50.083333333333336,
+      "year_avg": 47.90384615384615,
+      "change": 0.17803660565723778,
+      "at_12m_high": false,
+      "yoy_same_season": 0.107981220657277,
+      "at_5y_high": false
+    },
+    "birkenstock": {
+      "ticker": "BIRK",
+      "last_4w": 62.5,
+      "prior_12w": 45.083333333333336,
+      "year_avg": 55.21153846153846,
+      "change": 0.38632162661737524,
+      "at_12m_high": false,
+      "yoy_same_season": -0.11660777385159016,
+      "at_5y_high": false
+    },
+    "hoka": {
+      "ticker": "DECK",
+      "last_4w": 47.5,
+      "prior_12w": 35.833333333333336,
+      "year_avg": 49.30769230769231,
+      "change": 0.3255813953488371,
+      "at_12m_high": false,
+      "yoy_same_season": -0.07317073170731703,
+      "at_5y_high": false
+    },
+    "on running shoes": {
+      "ticker": "ONON",
+      "last_4w": 25.25,
+      "prior_12w": 21.833333333333332,
+      "year_avg": 34.65384615384615,
+      "change": 0.1564885496183206,
+      "at_12m_high": false,
+      "yoy_same_season": -0.08181818181818179,
+      "at_5y_high": false
+    },
+    "crocs": {
+      "ticker": "CROX",
+      "last_4w": 54.25,
+      "prior_12w": 39.916666666666664,
+      "year_avg": 48.75,
+      "change": 0.35908141962421714,
+      "at_12m_high": false,
+      "yoy_same_season": -0.12851405622489964,
+      "at_5y_high": false
+    },
+    "elf cosmetics": {
+      "ticker": "ELF",
+      "last_4w": 25.5,
+      "prior_12w": 24.0,
+      "year_avg": 29.826923076923077,
+      "change": 0.0625,
+      "at_12m_high": false,
+      "yoy_same_season": -0.18400000000000005,
+      "at_5y_high": false
+    },
+    "celsius energy drink": {
+      "ticker": "CELH",
+      "last_4w": 15.5,
+      "prior_12w": 18.166666666666668,
+      "year_avg": 29.365384615384617,
+      "change": -0.14678899082568808,
+      "at_12m_high": false,
+      "yoy_same_season": -0.4789915966386554,
+      "at_5y_high": false
+    },
+    "swatch": {
+      "ticker": "UHR.SW",
+      "last_4w": 3.75,
+      "prior_12w": 3.5,
+      "year_avg": 6.615384615384615,
+      "change": 0.0714285714285714,
+      "at_12m_high": false,
+      "yoy_same_season": 0.25,
+      "at_5y_high": false
+    },
+    "ozempic": {
+      "ticker": "NVO",
+      "last_4w": 28.0,
+      "prior_12w": 29.583333333333332,
+      "year_avg": 39.40384615384615,
+      "change": -0.05352112676056331,
+      "at_12m_high": false,
+      "yoy_same_season": -0.3707865168539326,
+      "at_5y_high": false
+    },
+    "hims": {
+      "ticker": "HIMS",
+      "last_4w": 33.25,
+      "prior_12w": 32.833333333333336,
+      "year_avg": 42.61538461538461,
+      "change": 0.01269035532994911,
+      "at_12m_high": false,
+      "yoy_same_season": -0.08904109589041098,
+      "at_5y_high": false
+    },
+    "robinhood": {
+      "ticker": "HOOD",
+      "last_4w": 48.25,
+      "prior_12w": 45.583333333333336,
+      "year_avg": 58.15384615384615,
+      "change": 0.058500914076782484,
+      "at_12m_high": false,
+      "yoy_same_season": 0.03208556149732611,
+      "at_5y_high": false
+    },
+    "gta 6": {
+      "ticker": "TTWO",
+      "last_4w": 68.5,
+      "prior_12w": 3.6666666666666665,
+      "year_avg": 7.115384615384615,
+      "change": 17.681818181818183,
+      "at_12m_high": true,
+      "yoy_same_season": 136.0,
+      "at_5y_high": true
+    },
+    "labubu": {
+      "ticker": "9992.HK",
+      "last_4w": 3.0,
+      "prior_12w": 2.75,
+      "year_avg": 7.230769230769231,
+      "change": 0.09090909090909083,
+      "at_12m_high": false,
+      "yoy_same_season": -0.8918918918918919,
+      "at_5y_high": false
+    },
+    "uggs": {
+      "ticker": "DECK",
+      "last_4w": 53.5,
+      "prior_12w": 17.583333333333332,
+      "year_avg": 16.596153846153847,
+      "change": 2.042654028436019,
+      "at_12m_high": true,
+      "yoy_same_season": -0.19548872180451127,
+      "at_5y_high": false
+    },
+    "build a bear": {
+      "ticker": "BBW",
+      "last_4w": 69.25,
+      "prior_12w": 43.083333333333336,
+      "year_avg": 46.13461538461539,
+      "change": 0.6073500967117988,
+      "at_12m_high": false,
+      "yoy_same_season": 0.19913419913419905,
+      "at_5y_high": false
+    }
+  },
+  "errors": [
+    "AI chips: The request failed: Google returned a response with code 429",
+    "Nvidia stock: The request failed: Google returned a response with code 429",
+    "AI data center: The request failed: Google returned a response with code 429",
+    "data center power: The request failed: Google returned a response with code 429",
+    "electricity prices: The request failed: Google returned a response with code 429",
+    "nuclear energy: The request failed: Google returned a response with code 429",
+    "data center water: The request failed: Google returned a response with code 429",
+    "liquid cooling: The request failed: Google returned a response with code 429",
+    "copper price: The request failed: Google returned a response with code 429",
+    "memory chip shortage: The request failed: Google returned a response with code 429",
+    "AI layoffs: The request failed: Google returned a response with code 429",
+    "bitcoin: The request failed: Google returned a response with code 429",
+    "XRP: The request failed: Google returned a response with code 429",
+    "meme coin: The request failed: Google returned a response with code 429",
+    "silver price: The request failed: Google returned a response with code 429",
+    "coconut water: The request failed: Google returned a response with code 429",
+    "sweetgreen: The request failed: Google returned a response with code 429",
+    "pokemon cards: The request failed: Google returned a response with code 429",
+    "barbie: The request failed: Google returned a response with code 429",
+    "discovery sold out: The request failed: Google returned a response with code 429",
+    "discovery restock: The request failed: Google returned a response with code 429",
+    "discovery dupe: The request failed: Google returned a response with code 429",
+    "discovery viral: The request failed: Google returned a response with code 429",
+    "discovery new flavor: The request failed: Google returned a response with code 429",
+    "discovery where to buy: The request failed: Google returned a response with code 429",
+    "discovery shortage: The request failed: Google returned a response with code 429",
+    "discovery waitlist: The request failed: Google returned a response with code 429"
+  ],
+  "discovery": {}
+}

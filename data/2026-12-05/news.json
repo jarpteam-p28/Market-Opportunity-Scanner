@@ -1,0 +1,412 @@
+{
+  "date": "2026-12-05",
+  "n": 50,
+  "errors": [],
+  "by_theme": {
+    "AI chips": [
+      {
+        "title": "Nvidia\u2019s stock falls further as 10-Q filing is delayed due to \u2018material weaknesses\u2019 in its protocols",
+        "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+        "published": "Fri, 04 Dec 2026 23:08:00 GMT",
+        "source": "feeds.content.dowjones.io"
+      },
+      {
+        "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is \u2018too cozy\u2019 with China",
+        "link": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+        "published": "Fri, 04 Dec 2026 13:39:52 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
+        "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-release-transcript-of-nvidia-ceo-huangs-tuesday-testimony-5068359",
+        "published": "2026-12-05 02:42:19",
+        "source": "www.investing.com"
+      },
+      {
+        "title": "Takeaways from Nvidia CEO Huang\u2019s US House testimony",
+        "link": "https://www.investing.com/news/stock-market-news/takeaways-from-nvidia-ceo-huangs-us-house-testimony-5068485",
+        "published": "2026-12-05 02:18:36",
+        "source": "www.investing.com"
+      },
+      {
+        "title": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts",
+        "link": "https://www.investing.com/news/stock-market-news/nvidia-likely-to-delay-its-quarterly-financial-report-semafor-reports-5067539",
+        "published": "2026-12-05 01:12:45",
+        "source": "www.investing.com"
+      },
+      {
+        "title": "Nvidia\u2019s Huang to appear before US House intelligence panel on December 10",
+        "link": "https://www.investing.com/news/stock-market-news/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10-5068259",
+        "published": "2026-12-05 01:06:24",
+        "source": "www.investing.com"
+      }
+    ],
+    "AI data centers": [],
+    "Power for AI": [],
+    "Nuclear": [],
+    "Water": [],
+    "Cooling": [],
+    "Copper & grid materials": [
+      {
+        "title": "Why BHP is investing in copper smelting as the West retreats",
+        "link": "https://www.investing.com/news/stock-market-news/why-bhp-is-investing-in-copper-smelting-as-the-west-retreats-5068421",
+        "published": "2026-12-05 01:00:38",
+        "source": "www.investing.com"
+      }
+    ],
+    "AI software": [],
+    "Memory chips": [],
+    "AI efficiency wave": [],
+    "Distribution moats": [],
+    "Crypto": [
+      {
+        "title": "Bitcoin faces a race against time to prepare for quantum threat",
+        "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+        "published": "Fri, 04 Dec 2026 21:28:07 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+        "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+        "published": "Fri, 04 Dec 2026 20:52:36 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "As bitcoin price falls, investors can get a tax break \u2014 but there are key things to know",
+        "link": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
+        "published": "Fri, 04 Dec 2026 20:25:04 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Bitcoin sell-off tests Trump Media\u2019s new $200 million loan",
+        "link": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+        "published": "Fri, 04 Dec 2026 15:02:30 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
+        "link": "https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609",
+        "published": "2026-12-05 00:25:04",
+        "source": "www.investing.com"
+      }
+    ],
+    "Precious metals": [],
+    "Robotics": []
+  },
+  "latest": [
+    {
+      "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+      "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+      "published": "Sat, 05 Dec 2026 02:02:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+      "published": "Sat, 05 Dec 2026 01:45:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Jensen Huang said \u2018I do not recall\u2019 more than 100 times in House testimony \u2014 and other new takeaways",
+      "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+      "published": "Sat, 05 Dec 2026 01:27:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+      "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 23:38:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 23:30:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Nvidia\u2019s stock falls further as 10-Q filing is delayed due to \u2018material weaknesses\u2019 in its protocols",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 23:08:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Here\u2019s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+      "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 23:07:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 23:01:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "\u2018I\u2019m appalled\u2019: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+      "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 23:00:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Warren Buffett found 3 \u2018magic beans\u2019 to grow your wealth. I find them invaluable.",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 22:30:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Bitcoin faces a race against time to prepare for quantum threat",
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+      "published": "Fri, 04 Dec 2026 21:28:07 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+      "published": "Fri, 04 Dec 2026 22:49:55 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "OpenAI tells employees it must \u2018lean into the pressures\u2019 of being public company",
+      "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+      "published": "Fri, 04 Dec 2026 20:51:32 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "published": "Fri, 04 Dec 2026 21:11:46 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+      "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+      "published": "Fri, 04 Dec 2026 20:44:17 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "How cryptography guards what matters most: Visualization",
+      "link": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
+      "published": "Fri, 04 Dec 2026 17:38:35 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "published": "Fri, 04 Dec 2026 20:52:36 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+      "published": "Fri, 04 Dec 2026 19:08:18 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "published": "Fri, 04 Dec 2026 22:03:36 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
+      "link": "https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html",
+      "published": "Fri, 04 Dec 2026 14:00:32 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Are \u2018zero-sugar\u2019 foods actually healthier? What nutrition experts say",
+      "link": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html",
+      "published": "Fri, 04 Dec 2026 19:53:37 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Business leaders warn AI boom could be leaving Black Americans behind",
+      "link": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
+      "published": "Fri, 04 Dec 2026 21:24:04 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "As bitcoin price falls, investors can get a tax break \u2014 but there are key things to know",
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
+      "published": "Fri, 04 Dec 2026 20:25:04 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
+      "link": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
+      "published": "Fri, 04 Dec 2026 21:05:59 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "published": "Fri, 04 Dec 2026 15:52:20 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "CNBC\u2019s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
+      "link": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
+      "published": "Fri, 04 Dec 2026 11:57:37 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+      "link": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
+      "published": "Fri, 04 Dec 2026 19:49:21 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+      "published": "Fri, 04 Dec 2026 02:13:48 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump says he \u2018saw nothing criminal\u2019 in Huang\u2019s testimony, wants Congress to wrap hearings",
+      "link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+      "published": "Fri, 04 Dec 2026 16:50:00 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+      "link": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
+      "published": "Fri, 04 Dec 2026 19:28:52 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+      "link": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+      "published": "Fri, 04 Dec 2026 21:42:58 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Potential government shutdown could derail holiday travel",
+      "link": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+      "published": "Fri, 04 Dec 2026 19:44:58 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
+      "link": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html",
+      "published": "Fri, 04 Dec 2026 17:20:07 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is \u2018too cozy\u2019 with China",
+      "link": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+      "published": "Fri, 04 Dec 2026 13:39:52 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Bitcoin sell-off tests Trump Media\u2019s new $200 million loan",
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+      "published": "Fri, 04 Dec 2026 15:02:30 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Warren Buffett said buying his home was one of his best investments\u2014but not because of how much money it made him",
+      "link": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
+      "published": "Fri, 04 Dec 2026 20:11:40 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
+      "link": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
+      "published": "Fri, 04 Dec 2026 23:34:48 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "The cyber industry\u2019s 'open secret': AI attacks are overwhelming the firms meant to stop them",
+      "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+      "published": "Fri, 04 Dec 2026 13:58:13 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Connecticut attorney general asks Yale to disclose prediction market ties",
+      "link": "https://www.cnbc.com/2026/12/04/yale-university-asked-to-disclose-prediction-market-ties-.html",
+      "published": "Fri, 04 Dec 2026 18:21:51 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
+      "link": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
+      "published": "Fri, 04 Dec 2026 17:53:54 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
+      "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-release-transcript-of-nvidia-ceo-huangs-tuesday-testimony-5068359",
+      "published": "2026-12-05 02:42:19",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Huang\u2019s \u2019I don\u2019t recall\u2019 testimony offers legal cover but angers Congress",
+      "link": "https://www.investing.com/news/stock-market-news/huangs-testimony-provides-him-legal-flexibility-but-at-the-cost-of-angering-us-congress-5068186",
+      "published": "2026-12-05 02:30:25",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Takeaways from Nvidia CEO Huang\u2019s US House testimony",
+      "link": "https://www.investing.com/news/stock-market-news/takeaways-from-nvidia-ceo-huangs-us-house-testimony-5068485",
+      "published": "2026-12-05 02:18:36",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "TSMC says it has not increased investment in Arizona factory",
+      "link": "https://www.investing.com/news/stock-market-news/tsmc-says-it-has-not-increased-investment-in-arizona-factory-5068464",
+      "published": "2026-12-05 02:00:25",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Militants attack Barrick gold mine in Pakistan, take foreign hostages",
+      "link": "https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269",
+      "published": "2026-12-05 01:48:22",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "China-linked hackers used AI to breach US agencies, NYT reports",
+      "link": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924",
+      "published": "2026-12-05 01:13:12",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts",
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-likely-to-delay-its-quarterly-financial-report-semafor-reports-5067539",
+      "published": "2026-12-05 01:12:45",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Nvidia\u2019s Huang to appear before US House intelligence panel on December 10",
+      "link": "https://www.investing.com/news/stock-market-news/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10-5068259",
+      "published": "2026-12-05 01:06:24",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Why BHP is investing in copper smelting as the West retreats",
+      "link": "https://www.investing.com/news/stock-market-news/why-bhp-is-investing-in-copper-smelting-as-the-west-retreats-5068421",
+      "published": "2026-12-05 01:00:38",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
+      "link": "https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609",
+      "published": "2026-12-05 00:25:04",
+      "source": "www.investing.com"
+    }
+  ],
+  "narratives": {
+    "ai_fear": {
+      "count": 0,
+      "examples": []
+    },
+    "ai_efficiency": {
+      "count": 0,
+      "examples": []
+    },
+    "leverage": {
+      "count": 0,
+      "examples": []
+    }
+  }
+}
