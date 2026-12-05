@@ -37,3 +37,9 @@ date,ticker,theme,stance,conviction,thesis_breaker,idea,price,spy
 2026-11-14,TTWO,GTA 6,watch,low,"A delay past the holidays, or weak engagement and spend near $20 per user.","Launch is Nov 19 and the stock has run up, so the expectations are already high.",227.82,754.37
 2026-11-14,SONY,GTA 6 second-order,watch,low,Gives back gains if GTA 6 is delayed or disappoints.,"+9.6% on the month, confirming the GTA 6 second-order effect.",27.07,754.37
 2026-11-14,NVDA,AI chips,avoid,medium,Holds up after earnings while ORCL and CRWV recover their 50-days and chips outperform the S&P.,"Down 25% on the month, with talk driven by a leadership scandal and earnings in 3 days.",162.85,754.37
+2026-12-05,COST,Distribution moats,watch,low,An earnings miss or a break below the 50-day.,"Relative strength leader, but the theme is crowded and earnings come Dec 10.",1105.04,728.08
+2026-12-05,WTRG,Water,long-bias,low,Losing the 50-day or yields rising further.,Defensive group with positive 1- and 3-month relative strength.,47.57,728.08
+2026-12-05,CSCO,AI data-center networking,long-bias,low,ORCL on Dec 14 triggers a fresh AI-capex scare.,Strongest part of the data-center chain in a weak AI group.,109.46,728.08
+2026-12-05,TTWO,GTA 6 catalyst,watch,low,Weak post-launch spend or engagement.,"Launched Nov 19 and the stock is up, but there is no engagement data and the story is widely known.",232.38,728.08
+2026-12-05,MSTR,Crypto,avoid,low,Not applicable to an avoid; revisit if prices stabilize and talk calms.,"Extreme talk with collapsing prices looks like capitulation, and a bottom is unconfirmed.",64.4,728.08
+2026-12-05,ORCL,AI infrastructure stress,avoid,medium,Holding up after earnings while NVDA beats SMH.,"-60% from its high with earnings Dec 14, and the AI chain is broken.",97.52,728.08

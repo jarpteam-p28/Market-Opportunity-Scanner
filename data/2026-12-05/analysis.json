@@ -1,0 +1,7194 @@
+{
+  "date": "2026-12-05",
+  "last_bar": "2026-12-05",
+  "regime": {
+    "spy": {
+      "last": 728.08,
+      "w": -0.0,
+      "m": -5.1,
+      "q": -5.2,
+      "ytd": 7.6,
+      "above50": false,
+      "above200": false
+    },
+    "equal_vs_cap_1m": 3.6,
+    "small_vs_large_1m": 2.3,
+    "credit_appetite_1m": -0.7,
+    "vix": {
+      "last": 21.67,
+      "m_change": -23.1
+    },
+    "ten_year": {
+      "last": 5.02,
+      "m_change": 2.6
+    },
+    "dollar": {
+      "last": 30.01,
+      "m_change": 3.8
+    },
+    "ten_year_alert": true,
+    "label": "RISK-OFF",
+    "score_0_4": 0
+  },
+  "breadth": {
+    "pct_top10s_above_50d": 63.9,
+    "pct_top10s_above_200d": 65.7
+  },
+  "sectors": [
+    {
+      "sector": "Communication",
+      "etf": "XLC",
+      "w": 0.5,
+      "m": 2.9,
+      "q": -3.3,
+      "rs_m_now": 8.0,
+      "rs_m_last_week": 9.9,
+      "above50": true,
+      "above200": false,
+      "rank_now": 1,
+      "rank_last_week": 3,
+      "rank_change": 2
+    },
+    {
+      "sector": "Utilities",
+      "etf": "XLU",
+      "w": 1.6,
+      "m": 1.8,
+      "q": 3.8,
+      "rs_m_now": 6.9,
+      "rs_m_last_week": 8.6,
+      "above50": true,
+      "above200": true,
+      "rank_now": 2,
+      "rank_last_week": 5,
+      "rank_change": 3
+    },
+    {
+      "sector": "Industrials",
+      "etf": "XLI",
+      "w": 3.1,
+      "m": 0.7,
+      "q": -2.4,
+      "rs_m_now": 5.8,
+      "rs_m_last_week": 4.0,
+      "above50": true,
+      "above200": false,
+      "rank_now": 3,
+      "rank_last_week": 9,
+      "rank_change": 6
+    },
+    {
+      "sector": "Consumer Staples",
+      "etf": "XLP",
+      "w": -0.1,
+      "m": 0.7,
+      "q": 10.2,
+      "rs_m_now": 5.8,
+      "rs_m_last_week": 12.4,
+      "above50": true,
+      "above200": true,
+      "rank_now": 3,
+      "rank_last_week": 1,
+      "rank_change": -2
+    },
+    {
+      "sector": "Energy",
+      "etf": "XLE",
+      "w": 2.0,
+      "m": -1.0,
+      "q": -1.2,
+      "rs_m_now": 4.1,
+      "rs_m_last_week": -4.2,
+      "above50": false,
+      "above200": true,
+      "rank_now": 5,
+      "rank_last_week": 10,
+      "rank_change": 5
+    },
+    {
+      "sector": "Real Estate",
+      "etf": "XLRE",
+      "w": 0.5,
+      "m": -1.7,
+      "q": 1.8,
+      "rs_m_now": 3.4,
+      "rs_m_last_week": 10.5,
+      "above50": true,
+      "above200": true,
+      "rank_now": 6,
+      "rank_last_week": 2,
+      "rank_change": -4
+    },
+    {
+      "sector": "Consumer Discretionary",
+      "etf": "XLY",
+      "w": -0.0,
+      "m": -1.9,
+      "q": 4.6,
+      "rs_m_now": 3.1,
+      "rs_m_last_week": 9.7,
+      "above50": true,
+      "above200": true,
+      "rank_now": 7,
+      "rank_last_week": 4,
+      "rank_change": -3
+    },
+    {
+      "sector": "Health Care",
+      "etf": "XLV",
+      "w": 0.6,
+      "m": -2.3,
+      "q": 8.5,
+      "rs_m_now": 2.8,
+      "rs_m_last_week": 8.2,
+      "above50": true,
+      "above200": true,
+      "rank_now": 8,
+      "rank_last_week": 6,
+      "rank_change": -2
+    },
+    {
+      "sector": "Materials",
+      "etf": "XLB",
+      "w": 0.8,
+      "m": -2.4,
+      "q": 0.7,
+      "rs_m_now": 2.6,
+      "rs_m_last_week": 6.3,
+      "above50": true,
+      "above200": true,
+      "rank_now": 9,
+      "rank_last_week": 8,
+      "rank_change": -1
+    },
+    {
+      "sector": "Financials",
+      "etf": "XLF",
+      "w": -1.2,
+      "m": -4.6,
+      "q": -2.5,
+      "rs_m_now": 0.4,
+      "rs_m_last_week": 7.5,
+      "above50": true,
+      "above200": true,
+      "rank_now": 10,
+      "rank_last_week": 7,
+      "rank_change": -3
+    },
+    {
+      "sector": "Technology",
+      "etf": "XLK",
+      "w": 0.4,
+      "m": -8.9,
+      "q": -14.0,
+      "rs_m_now": -3.8,
+      "rs_m_last_week": -10.5,
+      "above50": false,
+      "above200": false,
+      "rank_now": 11,
+      "rank_last_week": 11,
+      "rank_change": 0
+    }
+  ],
+  "mag7": {
+    "members": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "GOOGL",
+      "AMZN",
+      "META",
+      "TSLA"
+    ],
+    "mag7_w": -3.7,
+    "spy_w": -0.0,
+    "equal_weight_w": 0.6,
+    "mag7_m": -13.7,
+    "spy_m": -5.1,
+    "equal_weight_m": -1.6,
+    "mag7_q": -23.0,
+    "spy_q": -5.2,
+    "equal_weight_q": 0.7,
+    "mag7_ytd": -20.0,
+    "spy_ytd": 7.6,
+    "equal_weight_ytd": 16.1,
+    "mag7_share_of_tracked_mcap": 38.6,
+    "each": {
+      "AAPL": {
+        "m": -1.0,
+        "q": 8.2,
+        "ytd": 27.7
+      },
+      "MSFT": {
+        "m": -18.9,
+        "q": -9.8,
+        "ytd": -6.2
+      },
+      "NVDA": {
+        "m": -30.5,
+        "q": -39.6,
+        "ytd": -25.3
+      },
+      "GOOGL": {
+        "m": -1.2,
+        "q": -15.7,
+        "ytd": -8.6
+      },
+      "AMZN": {
+        "m": -4.3,
+        "q": -1.5,
+        "ytd": 10.3
+      },
+      "META": {
+        "m": -0.7,
+        "q": 1.5,
+        "ytd": -5.0
+      },
+      "TSLA": {
+        "m": 6.6,
+        "q": 16.0,
+        "ytd": -8.7
+      }
+    },
+    "read": "Broadening: the average stock is keeping up or leading"
+  },
+  "top10": {
+    "Technology": [
+      {
+        "ticker": "AAPL",
+        "mcap_b": 5026,
+        "m": -1.0,
+        "q": 8.2,
+        "ytd": 27.7,
+        "vs_sector_m": 7.9,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "NVDA",
+        "mcap_b": 3352,
+        "m": -30.5,
+        "q": -39.6,
+        "ytd": -25.3,
+        "vs_sector_m": -21.6,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "MSFT",
+        "mcap_b": 3342,
+        "m": -18.9,
+        "q": -9.8,
+        "ytd": -6.2,
+        "vs_sector_m": -10.0,
+        "above50": false,
+        "above200": true
+      },
+      {
+        "ticker": "AVGO",
+        "mcap_b": 1514,
+        "m": -2.6,
+        "q": -11.2,
+        "ytd": -7.9,
+        "vs_sector_m": 6.3,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "MU",
+        "mcap_b": 825,
+        "m": -8.6,
+        "q": -28.5,
+        "ytd": 154.9,
+        "vs_sector_m": 0.3,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "AMD",
+        "mcap_b": 747,
+        "m": -7.7,
+        "q": -5.5,
+        "ytd": 110.7,
+        "vs_sector_m": 1.2,
+        "above50": false,
+        "above200": true
+      },
+      {
+        "ticker": "CSCO",
+        "mcap_b": 432,
+        "m": 5.6,
+        "q": 0.6,
+        "ytd": 44.7,
+        "vs_sector_m": 14.5,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "PLTR",
+        "mcap_b": 429,
+        "m": 3.6,
+        "q": 2.1,
+        "ytd": 0.1,
+        "vs_sector_m": 12.5,
+        "above50": false,
+        "above200": true
+      },
+      {
+        "ticker": "PANW",
+        "mcap_b": 383,
+        "m": 34.1,
+        "q": 40.0,
+        "ytd": 153.3,
+        "vs_sector_m": 43.0,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "ORCL",
+        "mcap_b": 304,
+        "m": -21.2,
+        "q": -38.4,
+        "ytd": -49.3,
+        "vs_sector_m": -12.3,
+        "above50": false,
+        "above200": false
+      }
+    ],
+    "Communication": [
+      {
+        "ticker": "GOOGL",
+        "mcap_b": 3509,
+        "m": -1.2,
+        "q": -15.7,
+        "ytd": -8.6,
+        "vs_sector_m": -4.2,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "META",
+        "mcap_b": 1599,
+        "m": -0.7,
+        "q": 1.5,
+        "ytd": -5.0,
+        "vs_sector_m": -3.6,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "NFLX",
+        "mcap_b": 238,
+        "m": -12.7,
+        "q": -25.9,
+        "ytd": -38.2,
+        "vs_sector_m": -15.6,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "DIS",
+        "mcap_b": 222,
+        "m": 9.3,
+        "q": 23.5,
+        "ytd": 15.2,
+        "vs_sector_m": 6.4,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "VZ",
+        "mcap_b": 201,
+        "m": 4.9,
+        "q": -1.9,
+        "ytd": 26.9,
+        "vs_sector_m": 2.0,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "TMUS",
+        "mcap_b": 178,
+        "m": 6.4,
+        "q": -6.7,
+        "ytd": -15.2,
+        "vs_sector_m": 3.5,
+        "above50": true,
+        "above200": false
+      },
+      {
+        "ticker": "T",
+        "mcap_b": 154,
+        "m": 4.9,
+        "q": -9.8,
+        "ytd": -3.4,
+        "vs_sector_m": 2.0,
+        "above50": true,
+        "above200": false
+      },
+      {
+        "ticker": "CMCSA",
+        "mcap_b": 87,
+        "m": -1.6,
+        "q": -6.3,
+        "ytd": -8.0,
+        "vs_sector_m": -4.5,
+        "above50": true,
+        "above200": false
+      },
+      {
+        "ticker": "WBD",
+        "mcap_b": 78,
+        "m": null,
+        "q": null,
+        "ytd": 0.0,
+        "vs_sector_m": null,
+        "above50": null,
+        "above200": null
+      },
+      {
+        "ticker": "EA",
+        "mcap_b": 53,
+        "m": null,
+        "q": null,
+        "ytd": 0.0,
+        "vs_sector_m": null,
+        "above50": null,
+        "above200": null
+      }
+    ],
+    "Consumer Discretionary": [
+      {
+        "ticker": "AMZN",
+        "mcap_b": 2752,
+        "m": -4.3,
+        "q": -1.5,
+        "ytd": 10.3,
+        "vs_sector_m": -2.4,
+        "above50": false,
+        "above200": true
+      },
+      {
+        "ticker": "TSLA",
+        "mcap_b": 1623,
+        "m": 6.6,
+        "q": 16.0,
+        "ytd": -8.7,
+        "vs_sector_m": 8.6,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "HD",
+        "mcap_b": 356,
+        "m": 1.0,
+        "q": 11.9,
+        "ytd": 6.6,
+        "vs_sector_m": 3.0,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "MCD",
+        "mcap_b": 201,
+        "m": 2.3,
+        "q": 12.1,
+        "ytd": -4.4,
+        "vs_sector_m": 4.2,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "TJX",
+        "mcap_b": 152,
+        "m": -3.8,
+        "q": 5.5,
+        "ytd": -8.5,
+        "vs_sector_m": -1.8,
+        "above50": true,
+        "above200": false
+      },
+      {
+        "ticker": "LOW",
+        "mcap_b": 134,
+        "m": 4.4,
+        "q": 17.9,
+        "ytd": 1.5,
+        "vs_sector_m": 6.4,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "SBUX",
+        "mcap_b": 125,
+        "m": 0.3,
+        "q": 5.3,
+        "ytd": 33.0,
+        "vs_sector_m": 2.2,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "BKNG",
+        "mcap_b": 112,
+        "m": -12.0,
+        "q": -21.9,
+        "ytd": -29.2,
+        "vs_sector_m": -10.0,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "MAR",
+        "mcap_b": 109,
+        "m": -0.3,
+        "q": 25.9,
+        "ytd": 37.4,
+        "vs_sector_m": 1.7,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "ABNB",
+        "mcap_b": 106,
+        "m": 2.3,
+        "q": -0.8,
+        "ytd": 33.0,
+        "vs_sector_m": 4.3,
+        "above50": true,
+        "above200": true
+      }
+    ],
+    "Consumer Staples": [
+      {
+        "ticker": "WMT",
+        "mcap_b": 1004,
+        "m": -1.9,
+        "q": 18.3,
+        "ytd": 14.5,
+        "vs_sector_m": -2.6,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "COST",
+        "mcap_b": 490,
+        "m": 8.6,
+        "q": 24.2,
+        "ytd": 32.5,
+        "vs_sector_m": 7.8,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "KO",
+        "mcap_b": 412,
+        "m": 0.5,
+        "q": 9.9,
+        "ytd": 40.4,
+        "vs_sector_m": -0.3,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "PG",
+        "mcap_b": 408,
+        "m": 5.1,
+        "q": 20.9,
+        "ytd": 26.3,
+        "vs_sector_m": 4.4,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "PM",
+        "mcap_b": 297,
+        "m": -9.8,
+        "q": 5.3,
+        "ytd": 21.9,
+        "vs_sector_m": -10.5,
+        "above50": false,
+        "above200": true
+      },
+      {
+        "ticker": "PEP",
+        "mcap_b": 188,
+        "m": -1.9,
+        "q": 1.5,
+        "ytd": 0.3,
+        "vs_sector_m": -2.7,
+        "above50": true,
+        "above200": false
+      },
+      {
+        "ticker": "MO",
+        "mcap_b": 132,
+        "m": 1.6,
+        "q": 16.9,
+        "ytd": 44.2,
+        "vs_sector_m": 0.9,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "MNST",
+        "mcap_b": 88,
+        "m": -7.4,
+        "q": 3.0,
+        "ytd": 17.8,
+        "vs_sector_m": -8.1,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "MDLZ",
+        "mcap_b": 84,
+        "m": -1.3,
+        "q": 9.5,
+        "ytd": 26.8,
+        "vs_sector_m": -2.0,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "TGT",
+        "mcap_b": 80,
+        "m": 9.2,
+        "q": 8.3,
+        "ytd": 87.2,
+        "vs_sector_m": 8.4,
+        "above50": true,
+        "above200": true
+      }
+    ],
+    "Energy": [
+      {
+        "ticker": "XOM",
+        "mcap_b": 662,
+        "m": -3.5,
+        "q": 2.4,
+        "ytd": 38.4,
+        "vs_sector_m": -2.6,
+        "above50": false,
+        "above200": true
+      },
+      {
+        "ticker": "CVX",
+        "mcap_b": 414,
+        "m": -1.3,
+        "q": 2.6,
+        "ytd": 44.4,
+        "vs_sector_m": -0.4,
+        "above50": false,
+        "above200": true
+      },
+      {
+        "ticker": "COP",
+        "mcap_b": 162,
+        "m": 0.9,
+        "q": 3.0,
+        "ytd": 50.9,
+        "vs_sector_m": 1.9,
+        "above50": false,
+        "above200": true
+      },
+      {
+        "ticker": "MPC",
+        "mcap_b": 102,
+        "m": -3.9,
+        "q": -3.0,
+        "ytd": 134.7,
+        "vs_sector_m": -3.0,
+        "above50": false,
+        "above200": true
+      },
+      {
+        "ticker": "VLO",
+        "mcap_b": 99,
+        "m": -2.1,
+        "q": -3.5,
+        "ytd": 123.0,
+        "vs_sector_m": -1.1,
+        "above50": false,
+        "above200": true
+      },
+      {
+        "ticker": "PSX",
+        "mcap_b": 98,
+        "m": -2.5,
+        "q": -0.8,
+        "ytd": 100.3,
+        "vs_sector_m": -1.5,
+        "above50": false,
+        "above200": true
+      },
+      {
+        "ticker": "WMB",
+        "mcap_b": 91,
+        "m": 7.7,
+        "q": -0.7,
+        "ytd": 24.3,
+        "vs_sector_m": 8.7,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "EOG",
+        "mcap_b": 78,
+        "m": 1.9,
+        "q": 3.9,
+        "ytd": 47.3,
+        "vs_sector_m": 2.9,
+        "above50": false,
+        "above200": true
+      },
+      {
+        "ticker": "KMI",
+        "mcap_b": 74,
+        "m": 5.4,
+        "q": 6.8,
+        "ytd": 25.4,
+        "vs_sector_m": 6.4,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "SLB",
+        "mcap_b": 71,
+        "m": -5.5,
+        "q": -15.3,
+        "ytd": 29.0,
+        "vs_sector_m": -4.5,
+        "above50": false,
+        "above200": false
+      }
+    ],
+    "Financials": [
+      {
+        "ticker": "BRK-B",
+        "mcap_b": 1236,
+        "m": 0.5,
+        "q": 15.0,
+        "ytd": 15.8,
+        "vs_sector_m": 5.1,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "JPM",
+        "mcap_b": 844,
+        "m": -9.7,
+        "q": -10.9,
+        "ytd": 0.5,
+        "vs_sector_m": -5.1,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "V",
+        "mcap_b": 804,
+        "m": -1.1,
+        "q": 15.1,
+        "ytd": 23.9,
+        "vs_sector_m": 3.5,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "MA",
+        "mcap_b": 582,
+        "m": -0.7,
+        "q": 15.5,
+        "ytd": 17.8,
+        "vs_sector_m": 4.0,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "BAC",
+        "mcap_b": 323,
+        "m": -8.7,
+        "q": -24.8,
+        "ytd": -13.0,
+        "vs_sector_m": -4.1,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "MS",
+        "mcap_b": 266,
+        "m": -12.4,
+        "q": -21.5,
+        "ytd": -2.1,
+        "vs_sector_m": -7.8,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "WFC",
+        "mcap_b": 242,
+        "m": -7.3,
+        "q": -9.9,
+        "ytd": -11.6,
+        "vs_sector_m": -2.6,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "GS",
+        "mcap_b": 236,
+        "m": -11.2,
+        "q": -20.6,
+        "ytd": -4.8,
+        "vs_sector_m": -6.5,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "AXP",
+        "mcap_b": 207,
+        "m": -7.1,
+        "q": -5.0,
+        "ytd": -15.5,
+        "vs_sector_m": -2.4,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "C",
+        "mcap_b": 193,
+        "m": -6.5,
+        "q": -14.9,
+        "ytd": 2.0,
+        "vs_sector_m": -1.9,
+        "above50": false,
+        "above200": false
+      }
+    ],
+    "Health Care": [
+      {
+        "ticker": "LLY",
+        "mcap_b": 1268,
+        "m": 0.6,
+        "q": 24.1,
+        "ytd": 33.3,
+        "vs_sector_m": 2.8,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "JNJ",
+        "mcap_b": 646,
+        "m": -2.4,
+        "q": -2.0,
+        "ytd": 32.4,
+        "vs_sector_m": -0.2,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "ABBV",
+        "mcap_b": 512,
+        "m": -1.8,
+        "q": 13.6,
+        "ytd": 30.5,
+        "vs_sector_m": 0.5,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "MRK",
+        "mcap_b": 356,
+        "m": -3.9,
+        "q": -3.3,
+        "ytd": 40.2,
+        "vs_sector_m": -1.6,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "UNH",
+        "mcap_b": 325,
+        "m": -11.5,
+        "q": -8.2,
+        "ytd": 11.9,
+        "vs_sector_m": -9.3,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "AMGN",
+        "mcap_b": 263,
+        "m": 2.0,
+        "q": 11.6,
+        "ytd": 52.2,
+        "vs_sector_m": 4.3,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "TMO",
+        "mcap_b": 262,
+        "m": -0.0,
+        "q": 15.1,
+        "ytd": 22.2,
+        "vs_sector_m": 2.2,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "GILD",
+        "mcap_b": 217,
+        "m": 0.3,
+        "q": 16.5,
+        "ytd": 45.1,
+        "vs_sector_m": 2.5,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "ABT",
+        "mcap_b": 180,
+        "m": -10.1,
+        "q": -3.6,
+        "ytd": -15.1,
+        "vs_sector_m": -7.9,
+        "above50": false,
+        "above200": true
+      },
+      {
+        "ticker": "PFE",
+        "mcap_b": 164,
+        "m": -4.9,
+        "q": 2.9,
+        "ytd": 23.7,
+        "vs_sector_m": -2.6,
+        "above50": true,
+        "above200": true
+      }
+    ],
+    "Industrials": [
+      {
+        "ticker": "GE",
+        "mcap_b": 348,
+        "m": 2.2,
+        "q": 0.1,
+        "ytd": 9.8,
+        "vs_sector_m": 1.5,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "RTX",
+        "mcap_b": 278,
+        "m": 4.3,
+        "q": 3.1,
+        "ytd": 14.1,
+        "vs_sector_m": 3.6,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "CAT",
+        "mcap_b": 268,
+        "m": -0.8,
+        "q": -27.8,
+        "ytd": 3.2,
+        "vs_sector_m": -1.5,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "GEV",
+        "mcap_b": 208,
+        "m": -5.7,
+        "q": -16.6,
+        "ytd": 20.4,
+        "vs_sector_m": -6.4,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "DE",
+        "mcap_b": 181,
+        "m": -0.9,
+        "q": -3.1,
+        "ytd": 45.1,
+        "vs_sector_m": -1.6,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "UNP",
+        "mcap_b": 180,
+        "m": -1.6,
+        "q": 4.9,
+        "ytd": 33.3,
+        "vs_sector_m": -2.3,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "LMT",
+        "mcap_b": 145,
+        "m": 6.0,
+        "q": 20.1,
+        "ytd": 32.8,
+        "vs_sector_m": 5.3,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "BA",
+        "mcap_b": 134,
+        "m": -4.2,
+        "q": -20.1,
+        "ytd": -21.9,
+        "vs_sector_m": -4.9,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "ETN",
+        "mcap_b": 133,
+        "m": -2.6,
+        "q": -16.3,
+        "ytd": 8.9,
+        "vs_sector_m": -3.3,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "UBER",
+        "mcap_b": 132,
+        "m": -7.6,
+        "q": -14.8,
+        "ytd": -21.0,
+        "vs_sector_m": -8.3,
+        "above50": false,
+        "above200": false
+      }
+    ],
+    "Materials": [
+      {
+        "ticker": "LIN",
+        "mcap_b": 243,
+        "m": 1.1,
+        "q": 11.1,
+        "ytd": 25.7,
+        "vs_sector_m": 3.5,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "SCCO",
+        "mcap_b": 130,
+        "m": -13.6,
+        "q": -22.4,
+        "ytd": 12.5,
+        "vs_sector_m": -11.2,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "NEM",
+        "mcap_b": 119,
+        "m": -2.9,
+        "q": -10.4,
+        "ytd": 15.6,
+        "vs_sector_m": -0.4,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "ECL",
+        "mcap_b": 88,
+        "m": -0.5,
+        "q": 12.5,
+        "ytd": 20.3,
+        "vs_sector_m": 1.9,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "SHW",
+        "mcap_b": 88,
+        "m": -0.0,
+        "q": 8.9,
+        "ytd": 12.9,
+        "vs_sector_m": 2.4,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "FCX",
+        "mcap_b": 78,
+        "m": -13.6,
+        "q": -25.5,
+        "ytd": 7.4,
+        "vs_sector_m": -11.2,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "APD",
+        "mcap_b": 71,
+        "m": -0.1,
+        "q": 6.4,
+        "ytd": 32.4,
+        "vs_sector_m": 2.3,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "CRH",
+        "mcap_b": 64,
+        "m": -2.4,
+        "q": 2.3,
+        "ytd": -21.8,
+        "vs_sector_m": 0.1,
+        "above50": true,
+        "above200": false
+      },
+      {
+        "ticker": "NUE",
+        "mcap_b": 62,
+        "m": 2.3,
+        "q": 5.3,
+        "ytd": 69.5,
+        "vs_sector_m": 4.8,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "MLM",
+        "mcap_b": 40,
+        "m": 0.1,
+        "q": 8.2,
+        "ytd": -10.2,
+        "vs_sector_m": 2.5,
+        "above50": true,
+        "above200": false
+      }
+    ],
+    "Real Estate": [
+      {
+        "ticker": "WELL",
+        "mcap_b": 186,
+        "m": 2.8,
+        "q": 8.0,
+        "ytd": 38.9,
+        "vs_sector_m": 4.5,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "PLD",
+        "mcap_b": 122,
+        "m": -2.3,
+        "q": -5.8,
+        "ytd": 2.9,
+        "vs_sector_m": -0.6,
+        "above50": true,
+        "above200": false
+      },
+      {
+        "ticker": "EQIX",
+        "mcap_b": 100,
+        "m": -3.3,
+        "q": -1.6,
+        "ytd": 35.1,
+        "vs_sector_m": -1.6,
+        "above50": true,
+        "above200": false
+      },
+      {
+        "ticker": "AMT",
+        "mcap_b": 87,
+        "m": -3.6,
+        "q": 7.9,
+        "ytd": 10.2,
+        "vs_sector_m": -1.9,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "SPG",
+        "mcap_b": 75,
+        "m": 1.8,
+        "q": 12.2,
+        "ytd": 29.9,
+        "vs_sector_m": 3.5,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "DLR",
+        "mcap_b": 64,
+        "m": -8.4,
+        "q": -9.5,
+        "ytd": 11.7,
+        "vs_sector_m": -6.7,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "PSA",
+        "mcap_b": 63,
+        "m": -1.3,
+        "q": 13.1,
+        "ytd": 34.2,
+        "vs_sector_m": 0.4,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "O",
+        "mcap_b": 57,
+        "m": 2.2,
+        "q": -0.2,
+        "ytd": 12.2,
+        "vs_sector_m": 3.9,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "CBRE",
+        "mcap_b": 39,
+        "m": -3.6,
+        "q": -8.0,
+        "ytd": -15.4,
+        "vs_sector_m": -1.9,
+        "above50": true,
+        "above200": false
+      },
+      {
+        "ticker": "CCI",
+        "mcap_b": 37,
+        "m": -6.8,
+        "q": 14.9,
+        "ytd": 0.4,
+        "vs_sector_m": -5.1,
+        "above50": true,
+        "above200": true
+      }
+    ],
+    "Utilities": [
+      {
+        "ticker": "NEE",
+        "mcap_b": 183,
+        "m": -0.4,
+        "q": 5.6,
+        "ytd": 12.1,
+        "vs_sector_m": -2.2,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "SO",
+        "mcap_b": 112,
+        "m": 3.7,
+        "q": 9.6,
+        "ytd": 13.5,
+        "vs_sector_m": 1.9,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "DUK",
+        "mcap_b": 103,
+        "m": 2.9,
+        "q": 10.9,
+        "ytd": 16.7,
+        "vs_sector_m": 1.0,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "CEG",
+        "mcap_b": 87,
+        "m": 1.1,
+        "q": -16.9,
+        "ytd": -29.4,
+        "vs_sector_m": -0.7,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "AEP",
+        "mcap_b": 71,
+        "m": 1.1,
+        "q": 5.0,
+        "ytd": 15.9,
+        "vs_sector_m": -0.7,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "D",
+        "mcap_b": 61,
+        "m": 0.1,
+        "q": 6.1,
+        "ytd": 22.9,
+        "vs_sector_m": -1.7,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "SRE",
+        "mcap_b": 54,
+        "m": -1.3,
+        "q": -1.8,
+        "ytd": -5.2,
+        "vs_sector_m": -3.1,
+        "above50": true,
+        "above200": false
+      },
+      {
+        "ticker": "ETR",
+        "mcap_b": 53,
+        "m": -1.1,
+        "q": 3.1,
+        "ytd": 21.9,
+        "vs_sector_m": -3.0,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "XEL",
+        "mcap_b": 52,
+        "m": 1.6,
+        "q": 8.8,
+        "ytd": 13.3,
+        "vs_sector_m": -0.3,
+        "above50": true,
+        "above200": true
+      },
+      {
+        "ticker": "EXC",
+        "mcap_b": 48,
+        "m": 0.3,
+        "q": 6.3,
+        "ytd": 9.4,
+        "vs_sector_m": -1.5,
+        "above50": true,
+        "above200": true
+      }
+    ]
+  },
+  "themes": [
+    {
+      "theme": "Water",
+      "basket": [
+        "PHO",
+        "FIW",
+        "CGW",
+        "XYL",
+        "ECL",
+        "AWK",
+        "WTRG",
+        "VLTO",
+        "WTS"
+      ],
+      "w": 2.5,
+      "m": 1.6,
+      "q": 6.8,
+      "rs_vs_spy_m": 6.6,
+      "rs_vs_spy_q": 12.0,
+      "above50": true,
+      "reddit_mentions_per_1k_posts": null,
+      "reddit_change": null,
+      "google_trends_change": -40.2,
+      "x_volume": null,
+      "news_headlines": 0,
+      "label": "STEALTH - price leading, talk quiet",
+      "leaders_m": [
+        [
+          "WTRG",
+          6.3
+        ],
+        [
+          "WTS",
+          5.9
+        ],
+        [
+          "AWK",
+          5.6
+        ]
+      ],
+      "laggards_m": [
+        [
+          "XYL",
+          -0.2
+        ],
+        [
+          "ECL",
+          -0.5
+        ]
+      ],
+      "top_posts": []
+    },
+    {
+      "theme": "Distribution moats",
+      "basket": [
+        "AMZN",
+        "WMT",
+        "COST",
+        "HD",
+        "PG",
+        "KO",
+        "PEP",
+        "MCD",
+        "UPS",
+        "V"
+      ],
+      "w": 0.8,
+      "m": -0.2,
+      "q": 11.5,
+      "rs_vs_spy_m": 4.9,
+      "rs_vs_spy_q": 16.7,
+      "above50": true,
+      "reddit_mentions_per_1k_posts": null,
+      "reddit_change": null,
+      "google_trends_change": null,
+      "x_volume": null,
+      "news_headlines": 0,
+      "label": "STEALTH - price leading, talk quiet",
+      "leaders_m": [
+        [
+          "COST",
+          8.6
+        ],
+        [
+          "UPS",
+          5.7
+        ],
+        [
+          "PG",
+          5.1
+        ]
+      ],
+      "laggards_m": [
+        [
+          "PEP",
+          -1.9
+        ],
+        [
+          "AMZN",
+          -4.3
+        ]
+      ],
+      "top_posts": []
+    },
+    {
+      "theme": "AI efficiency wave",
+      "basket": [
+        "AMZN",
+        "UPS",
+        "FDX",
+        "UNH",
+        "CVS",
+        "JPM",
+        "WMT",
+        "ACN",
+        "CNC",
+        "TRV"
+      ],
+      "w": 1.5,
+      "m": -4.9,
+      "q": 4.9,
+      "rs_vs_spy_m": 0.2,
+      "rs_vs_spy_q": 10.2,
+      "above50": false,
+      "reddit_mentions_per_1k_posts": null,
+      "reddit_change": null,
+      "google_trends_change": 15.2,
+      "x_volume": null,
+      "news_headlines": 0,
+      "label": "NEUTRAL",
+      "leaders_m": [
+        [
+          "CVS",
+          7.6
+        ],
+        [
+          "UPS",
+          5.7
+        ],
+        [
+          "TRV",
+          -0.4
+        ]
+      ],
+      "laggards_m": [
+        [
+          "UNH",
+          -11.5
+        ],
+        [
+          "CNC",
+          -14.1
+        ]
+      ],
+      "top_posts": []
+    },
+    {
+      "theme": "Cooling",
+      "basket": [
+        "VRT",
+        "MOD",
+        "JCI",
+        "TT",
+        "CARR"
+      ],
+      "w": 2.1,
+      "m": -5.2,
+      "q": -21.6,
+      "rs_vs_spy_m": -0.1,
+      "rs_vs_spy_q": -16.4,
+      "above50": false,
+      "reddit_mentions_per_1k_posts": null,
+      "reddit_change": null,
+      "google_trends_change": -15.4,
+      "x_volume": null,
+      "news_headlines": 0,
+      "label": "NEUTRAL",
+      "leaders_m": [
+        [
+          "MOD",
+          44.7
+        ],
+        [
+          "TT",
+          3.1
+        ],
+        [
+          "JCI",
+          2.7
+        ]
+      ],
+      "laggards_m": [
+        [
+          "CARR",
+          0.7
+        ],
+        [
+          "VRT",
+          -6.8
+        ]
+      ],
+      "top_posts": []
+    },
+    {
+      "theme": "Precious metals",
+      "basket": [
+        "GLD",
+        "SLV",
+        "GDX",
+        "NEM",
+        "AEM",
+        "WPM",
+        "PSLV"
+      ],
+      "w": 7.2,
+      "m": -6.3,
+      "q": -18.9,
+      "rs_vs_spy_m": -1.3,
+      "rs_vs_spy_q": -13.7,
+      "above50": false,
+      "reddit_mentions_per_1k_posts": null,
+      "reddit_change": null,
+      "google_trends_change": -1.7,
+      "x_volume": null,
+      "news_headlines": 0,
+      "label": "NEUTRAL",
+      "leaders_m": [
+        [
+          "WPM",
+          6.1
+        ],
+        [
+          "AEM",
+          -0.1
+        ],
+        [
+          "NEM",
+          -2.9
+        ]
+      ],
+      "laggards_m": [
+        [
+          "NEM",
+          -2.9
+        ],
+        [
+          "PSLV",
+          -11.0
+        ]
+      ],
+      "top_posts": []
+    },
+    {
+      "theme": "Robotics",
+      "basket": [
+        "BOTZ",
+        "TSLA",
+        "ISRG",
+        "TER",
+        "SYM",
+        "ROK"
+      ],
+      "w": -0.8,
+      "m": -9.6,
+      "q": -25.3,
+      "rs_vs_spy_m": -4.5,
+      "rs_vs_spy_q": -20.1,
+      "above50": false,
+      "reddit_mentions_per_1k_posts": null,
+      "reddit_change": null,
+      "google_trends_change": 23.2,
+      "x_volume": null,
+      "news_headlines": 0,
+      "label": "EARLY - talk rising, price not yet (social-arbitrage watch)",
+      "leaders_m": [
+        [
+          "TSLA",
+          6.6
+        ],
+        [
+          "SYM",
+          4.8
+        ],
+        [
+          "TER",
+          -6.1
+        ]
+      ],
+      "laggards_m": [
+        [
+          "ROK",
+          -9.0
+        ],
+        [
+          "ISRG",
+          -12.5
+        ]
+      ],
+      "top_posts": []
+    },
+    {
+      "theme": "Power for AI",
+      "basket": [
+        "XLU",
+        "GRID",
+        "VST",
+        "CEG",
+        "NRG",
+        "TLN",
+        "GEV",
+        "ETN",
+        "PWR",
+        "BE"
+      ],
+      "w": 4.3,
+      "m": -9.7,
+      "q": -20.6,
+      "rs_vs_spy_m": -4.6,
+      "rs_vs_spy_q": -15.4,
+      "above50": false,
+      "reddit_mentions_per_1k_posts": null,
+      "reddit_change": null,
+      "google_trends_change": -21.8,
+      "x_volume": null,
+      "news_headlines": 0,
+      "label": "NEUTRAL",
+      "leaders_m": [
+        [
+          "NRG",
+          19.4
+        ],
+        [
+          "TLN",
+          16.5
+        ],
+        [
+          "PWR",
+          12.8
+        ]
+      ],
+      "laggards_m": [
+        [
+          "ETN",
+          -2.6
+        ],
+        [
+          "GEV",
+          -5.7
+        ]
+      ],
+      "top_posts": []
+    },
+    {
+      "theme": "AI software",
+      "basket": [
+        "IGV",
+        "PLTR",
+        "MSFT",
+        "NOW",
+        "CRM",
+        "SNOW",
+        "DDOG"
+      ],
+      "w": -0.6,
+      "m": -10.4,
+      "q": -24.7,
+      "rs_vs_spy_m": -5.4,
+      "rs_vs_spy_q": -19.5,
+      "above50": false,
+      "reddit_mentions_per_1k_posts": null,
+      "reddit_change": null,
+      "google_trends_change": -11.6,
+      "x_volume": null,
+      "news_headlines": 0,
+      "label": "NEUTRAL",
+      "leaders_m": [
+        [
+          "PLTR",
+          3.6
+        ],
+        [
+          "SNOW",
+          0.9
+        ],
+        [
+          "DDOG",
+          -1.2
+        ]
+      ],
+      "laggards_m": [
+        [
+          "CRM",
+          -20.6
+        ],
+        [
+          "NOW",
+          -22.4
+        ]
+      ],
+      "top_posts": []
+    },
+    {
+      "theme": "AI data centers",
+      "basket": [
+        "DTCR",
+        "SRVR",
+        "EQIX",
+        "DLR",
+        "VRT",
+        "ANET",
+        "CSCO",
+        "SMCI",
+        "DELL",
+        "CRWV"
+      ],
+      "w": 4.3,
+      "m": -11.6,
+      "q": -26.4,
+      "rs_vs_spy_m": -6.5,
+      "rs_vs_spy_q": -21.1,
+      "above50": false,
+      "reddit_mentions_per_1k_posts": null,
+      "reddit_change": null,
+      "google_trends_change": -22.3,
+      "x_volume": null,
+      "news_headlines": 0,
+      "label": "NEUTRAL",
+      "leaders_m": [
+        [
+          "ANET",
+          9.8
+        ],
+        [
+          "CSCO",
+          5.6
+        ],
+        [
+          "CRWV",
+          -1.0
+        ]
+      ],
+      "laggards_m": [
+        [
+          "DLR",
+          -8.4
+        ],
+        [
+          "SMCI",
+          -17.1
+        ]
+      ],
+      "top_posts": []
+    },
+    {
+      "theme": "Copper & grid materials",
+      "basket": [
+        "COPX",
+        "CPER",
+        "FCX",
+        "SCCO",
+        "TECK"
+      ],
+      "w": 3.7,
+      "m": -12.4,
+      "q": -30.7,
+      "rs_vs_spy_m": -7.3,
+      "rs_vs_spy_q": -25.5,
+      "above50": false,
+      "reddit_mentions_per_1k_posts": null,
+      "reddit_change": null,
+      "google_trends_change": -3.1,
+      "x_volume": null,
+      "news_headlines": 0,
+      "label": "NEUTRAL",
+      "leaders_m": [
+        [
+          "TECK",
+          -12.0
+        ],
+        [
+          "FCX",
+          -13.6
+        ],
+        [
+          "SCCO",
+          -13.6
+        ]
+      ],
+      "laggards_m": [
+        [
+          "FCX",
+          -13.6
+        ],
+        [
+          "SCCO",
+          -13.6
+        ]
+      ],
+      "top_posts": []
+    },
+    {
+      "theme": "Nuclear",
+      "basket": [
+        "URA",
+        "NLR",
+        "CCJ",
+        "OKLO",
+        "SMR",
+        "LEU",
+        "BWXT",
+        "NNE"
+      ],
+      "w": -2.9,
+      "m": -19.5,
+      "q": -37.1,
+      "rs_vs_spy_m": -14.4,
+      "rs_vs_spy_q": -31.8,
+      "above50": false,
+      "reddit_mentions_per_1k_posts": null,
+      "reddit_change": null,
+      "google_trends_change": -8.8,
+      "x_volume": null,
+      "news_headlines": 0,
+      "label": "NEUTRAL",
+      "leaders_m": [
+        [
+          "BWXT",
+          8.1
+        ],
+        [
+          "CCJ",
+          -7.6
+        ],
+        [
+          "LEU",
+          -9.8
+        ]
+      ],
+      "laggards_m": [
+        [
+          "NNE",
+          -21.7
+        ],
+        [
+          "SMR",
+          -30.6
+        ]
+      ],
+      "top_posts": []
+    },
+    {
+      "theme": "Memory chips",
+      "basket": [
+        "EWY",
+        "MU",
+        "SNDK",
+        "WDC",
+        "STX"
+      ],
+      "w": 3.2,
+      "m": -19.8,
+      "q": -49.6,
+      "rs_vs_spy_m": -14.8,
+      "rs_vs_spy_q": -44.4,
+      "above50": false,
+      "reddit_mentions_per_1k_posts": null,
+      "reddit_change": null,
+      "google_trends_change": -97.1,
+      "x_volume": null,
+      "news_headlines": 0,
+      "label": "NEUTRAL",
+      "leaders_m": [
+        [
+          "WDC",
+          -2.5
+        ],
+        [
+          "STX",
+          -2.5
+        ],
+        [
+          "MU",
+          -8.6
+        ]
+      ],
+      "laggards_m": [
+        [
+          "MU",
+          -8.6
+        ],
+        [
+          "SNDK",
+          -21.0
+        ]
+      ],
+      "top_posts": []
+    },
+    {
+      "theme": "AI chips",
+      "basket": [
+        "SMH",
+        "SOXX",
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "TSM",
+        "MU",
+        "ARM",
+        "MRVL",
+        "ASML"
+      ],
+      "w": -0.5,
+      "m": -21.9,
+      "q": -42.9,
+      "rs_vs_spy_m": -16.8,
+      "rs_vs_spy_q": -37.7,
+      "above50": false,
+      "reddit_mentions_per_1k_posts": null,
+      "reddit_change": null,
+      "google_trends_change": -2.8,
+      "x_volume": null,
+      "news_headlines": 6,
+      "label": "NEUTRAL",
+      "leaders_m": [
+        [
+          "AVGO",
+          -2.6
+        ],
+        [
+          "MRVL",
+          -4.9
+        ],
+        [
+          "AMD",
+          -7.7
+        ]
+      ],
+      "laggards_m": [
+        [
+          "ARM",
+          -15.9
+        ],
+        [
+          "NVDA",
+          -30.5
+        ]
+      ],
+      "top_posts": []
+    },
+    {
+      "theme": "Crypto",
+      "basket": [
+        "IBIT",
+        "ETHA",
+        "COIN",
+        "MSTR",
+        "HOOD",
+        "MARA",
+        "RIOT"
+      ],
+      "w": -9.6,
+      "m": -25.4,
+      "q": -42.6,
+      "rs_vs_spy_m": -20.4,
+      "rs_vs_spy_q": -37.4,
+      "above50": false,
+      "reddit_mentions_per_1k_posts": null,
+      "reddit_change": null,
+      "google_trends_change": 56.1,
+      "x_volume": null,
+      "news_headlines": 2,
+      "label": "EARLY - talk rising, price not yet (social-arbitrage watch)",
+      "leaders_m": [
+        [
+          "RIOT",
+          21.2
+        ],
+        [
+          "HOOD",
+          -21.0
+        ],
+        [
+          "MARA",
+          -26.1
+        ]
+      ],
+      "laggards_m": [
+        [
+          "COIN",
+          -39.7
+        ],
+        [
+          "MSTR",
+          -54.8
+        ]
+      ],
+      "top_posts": []
+    }
+  ],
+  "reddit_tickers": [
+    {
+      "ticker": "NVDA",
+      "mentions": 520,
+      "m": -30.5,
+      "above50": false
+    },
+    {
+      "ticker": "MSTR",
+      "mentions": 145,
+      "m": -54.8,
+      "above50": false
+    },
+    {
+      "ticker": "SPY",
+      "mentions": 91,
+      "m": -5.1,
+      "above50": false
+    },
+    {
+      "ticker": "QQQ",
+      "mentions": 52,
+      "m": -5.4,
+      "above50": false
+    },
+    {
+      "ticker": "AMD",
+      "mentions": 41,
+      "m": -7.7,
+      "above50": false
+    },
+    {
+      "ticker": "VOO",
+      "mentions": 39
+    },
+    {
+      "ticker": "DTE",
+      "mentions": 35
+    },
+    {
+      "ticker": "ECC",
+      "mentions": 34
+    },
+    {
+      "ticker": "TSLA",
+      "mentions": 27,
+      "m": 6.6,
+      "above50": true
+    },
+    {
+      "ticker": "SMCI",
+      "mentions": 24,
+      "m": -17.1,
+      "above50": false
+    },
+    {
+      "ticker": "IT",
+      "mentions": 24
+    },
+    {
+      "ticker": "MU",
+      "mentions": 23,
+      "m": -8.6,
+      "above50": false
+    },
+    {
+      "ticker": "DJT",
+      "mentions": 19
+    },
+    {
+      "ticker": "ET",
+      "mentions": 18
+    },
+    {
+      "ticker": "VTI",
+      "mentions": 17
+    },
+    {
+      "ticker": "RDDT",
+      "mentions": 16,
+      "m": -4.4,
+      "above50": false
+    },
+    {
+      "ticker": "ORCL",
+      "mentions": 16,
+      "m": -21.2,
+      "above50": false
+    },
+    {
+      "ticker": "DC",
+      "mentions": 15
+    },
+    {
+      "ticker": "SOXL",
+      "mentions": 15
+    },
+    {
+      "ticker": "SPCX",
+      "mentions": 15
+    }
+  ],
+  "rising_tickers": [
+    {
+      "ticker": "ECC",
+      "mentions": 34,
+      "baseline": 0.0,
+      "change": 3400.0
+    },
+    {
+      "ticker": "ARR",
+      "mentions": 14,
+      "baseline": 0.0,
+      "change": 1400.0
+    },
+    {
+      "ticker": "ASIC",
+      "mentions": 12,
+      "baseline": 0.0,
+      "change": 1200.0
+    },
+    {
+      "ticker": "PWC",
+      "mentions": 12,
+      "baseline": 0.0,
+      "change": 1200.0
+    },
+    {
+      "ticker": "MSTR",
+      "mentions": 145,
+      "baseline": 17.5,
+      "change": 689.2,
+      "m": -54.8,
+      "above50": false
+    },
+    {
+      "ticker": "IONQ",
+      "mentions": 6,
+      "baseline": 0.0,
+      "change": 600.0
+    },
+    {
+      "ticker": "MOD",
+      "mentions": 6,
+      "baseline": 0.0,
+      "change": 600.0,
+      "m": 44.7,
+      "above50": false
+    },
+    {
+      "ticker": "CORN",
+      "mentions": 6,
+      "baseline": 0.0,
+      "change": 600.0
+    },
+    {
+      "ticker": "AN",
+      "mentions": 5,
+      "baseline": 0.0,
+      "change": 500.0
+    },
+    {
+      "ticker": "IE",
+      "mentions": 5,
+      "baseline": 0.0,
+      "change": 500.0
+    },
+    {
+      "ticker": "LAES",
+      "mentions": 5,
+      "baseline": 0.0,
+      "change": 500.0
+    },
+    {
+      "ticker": "SMCI",
+      "mentions": 24,
+      "baseline": 4.5,
+      "change": 354.5,
+      "m": -17.1,
+      "above50": false
+    },
+    {
+      "ticker": "GOAT",
+      "mentions": 8,
+      "baseline": 1.0,
+      "change": 350.0
+    },
+    {
+      "ticker": "ORCL",
+      "mentions": 16,
+      "baseline": 4.8,
+      "change": 195.7,
+      "m": -21.2,
+      "above50": false
+    },
+    {
+      "ticker": "OKLO",
+      "mentions": 5,
+      "baseline": 1.5,
+      "change": 140.0,
+      "m": -10.7,
+      "above50": false
+    }
+  ],
+  "narratives": [
+    {
+      "key": "ai_fear",
+      "label": "AI fear / FUD",
+      "reddit_per_1k": null,
+      "reddit_change": null,
+      "news_per_1k": 0.0,
+      "news_change": null,
+      "ground_truth_posts": 0,
+      "examples": [],
+      "accelerating": false
+    },
+    {
+      "key": "ai_efficiency",
+      "label": "AI efficiency evidence",
+      "reddit_per_1k": null,
+      "reddit_change": null,
+      "news_per_1k": 0.0,
+      "news_change": null,
+      "ground_truth_posts": 0,
+      "examples": [],
+      "accelerating": false
+    },
+    {
+      "key": "leverage",
+      "label": "Leverage / forced selling",
+      "reddit_per_1k": null,
+      "reddit_change": null,
+      "news_per_1k": 0.0,
+      "news_change": null,
+      "ground_truth_posts": 0,
+      "examples": [],
+      "accelerating": false
+    }
+  ],
+  "catalysts": [
+    {
+      "name": "GTA 6 launch",
+      "date": "2026-11-19",
+      "days_to_event": -16,
+      "benchmarks": "Street year-1 units ~30-50M; online spend per monthly user ~$20-60; GTA 5 online still ~$0.6B/yr",
+      "tickers": [
+        {
+          "ticker": "TTWO",
+          "side": "main",
+          "w": 0.9,
+          "m": 11.2,
+          "q": 8.2
+        },
+        {
+          "ticker": "DASH",
+          "side": "2nd-order +",
+          "w": 2.1,
+          "m": -13.7,
+          "q": -19.1
+        },
+        {
+          "ticker": "UBER",
+          "side": "2nd-order +",
+          "w": -3.1,
+          "m": -7.6,
+          "q": -14.8
+        },
+        {
+          "ticker": "SONY",
+          "side": "2nd-order +",
+          "w": -6.1,
+          "m": 1.2,
+          "q": 7.0
+        },
+        {
+          "ticker": "MSFT",
+          "side": "2nd-order +",
+          "w": -8.7,
+          "m": -18.9,
+          "q": -9.8
+        },
+        {
+          "ticker": "NFLX",
+          "side": "2nd-order -",
+          "w": -4.8,
+          "m": -12.7,
+          "q": -25.9
+        }
+      ]
+    }
+  ],
+  "big_movers": [
+    {
+      "ticker": "BBW",
+      "w": -32.7,
+      "m": -38.8,
+      "headlines": []
+    },
+    {
+      "ticker": "BE",
+      "w": 32.2,
+      "m": 7.5,
+      "headlines": []
+    },
+    {
+      "ticker": "SG",
+      "w": 21.3,
+      "m": 17.1,
+      "headlines": []
+    },
+    {
+      "ticker": "MSTR",
+      "w": -21.1,
+      "m": -54.8,
+      "headlines": []
+    },
+    {
+      "ticker": "SNDK",
+      "w": 20.0,
+      "m": -21.0,
+      "headlines": []
+    },
+    {
+      "ticker": "COIN",
+      "w": -14.7,
+      "m": -39.7,
+      "headlines": []
+    },
+    {
+      "ticker": "CSCO",
+      "w": 12.8,
+      "m": 5.6,
+      "headlines": []
+    },
+    {
+      "ticker": "PWR",
+      "w": 12.8,
+      "m": 12.8,
+      "headlines": []
+    },
+    {
+      "ticker": "DDOG",
+      "w": 12.5,
+      "m": -1.2,
+      "headlines": []
+    },
+    {
+      "ticker": "BWXT",
+      "w": 12.4,
+      "m": 8.1,
+      "headlines": []
+    },
+    {
+      "ticker": "MU",
+      "w": 12.4,
+      "m": -8.6,
+      "headlines": []
+    },
+    {
+      "ticker": "ANET",
+      "w": 12.2,
+      "m": 9.8,
+      "headlines": []
+    },
+    {
+      "ticker": "DELL",
+      "w": 12.1,
+      "m": -4.6,
+      "headlines": []
+    },
+    {
+      "ticker": "CELH",
+      "w": 12.0,
+      "m": 10.0,
+      "headlines": []
+    },
+    {
+      "ticker": "NNE",
+      "w": -10.2,
+      "m": -21.7,
+      "headlines": []
+    },
+    {
+      "ticker": "ELF",
+      "w": 9.4,
+      "m": 8.8,
+      "headlines": []
+    },
+    {
+      "ticker": "CRM",
+      "w": -9.1,
+      "m": -20.6,
+      "headlines": []
+    },
+    {
+      "ticker": "MARA",
+      "w": -9.1,
+      "m": -26.1,
+      "headlines": []
+    },
+    {
+      "ticker": "NOW",
+      "w": -9.0,
+      "m": -22.4,
+      "headlines": []
+    },
+    {
+      "ticker": "MSFT",
+      "w": -8.7,
+      "m": -18.9,
+      "headlines": []
+    }
+  ],
+  "concentration": {
+    "benchmark": "SMH",
+    "bench_m": -12.6,
+    "bench_q": -22.3,
+    "rows": [
+      {
+        "ticker": "ORCL",
+        "m": -21.2,
+        "q": -38.4,
+        "vs_chips_m": -8.6,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "CRWV",
+        "m": -1.0,
+        "q": -46.4,
+        "vs_chips_m": 11.6,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "NVDA",
+        "m": -30.5,
+        "q": -39.6,
+        "vs_chips_m": -17.9,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "MSFT",
+        "m": -18.9,
+        "q": -9.8,
+        "vs_chips_m": -6.3,
+        "above50": false,
+        "above200": true
+      },
+      {
+        "ticker": "AMZN",
+        "m": -4.3,
+        "q": -1.5,
+        "vs_chips_m": 8.3,
+        "above50": false,
+        "above200": true
+      },
+      {
+        "ticker": "GOOGL",
+        "m": -1.2,
+        "q": -15.7,
+        "vs_chips_m": 11.4,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "ticker": "META",
+        "m": -0.7,
+        "q": 1.5,
+        "vs_chips_m": 11.9,
+        "above50": false,
+        "above200": false
+      }
+    ],
+    "warning_names": [
+      "ORCL",
+      "CRWV",
+      "NVDA",
+      "GOOGL",
+      "META"
+    ],
+    "read": "Stress in the AI chain: ORCL, CRWV, NVDA, GOOGL, META"
+  },
+  "consumer": [
+    {
+      "term": "gta 6",
+      "ticker": "TTWO",
+      "search_change": 1768.2,
+      "at_12m_high": true,
+      "yoy_same_season": 13600.0,
+      "at_5y_high": true,
+      "reddit_mentions": 0,
+      "scare_posts": 0,
+      "scare_examples": [],
+      "yt_views": 5369884,
+      "yt_intent_per_100": 2.2,
+      "yt_scare_per_100": 0.5,
+      "scare_flag": false,
+      "m": 11.2,
+      "q": 8.2,
+      "mcap_b": 43.5,
+      "short_pct": 5.1,
+      "in_headlines": false,
+      "flag": true,
+      "read": "EARLY - search spike, price and news not there yet: verify (stores, reviews, analyst coverage)"
+    },
+    {
+      "term": "uggs",
+      "ticker": "DECK",
+      "search_change": 204.1,
+      "at_12m_high": true,
+      "yoy_same_season": -18.8,
+      "at_5y_high": false,
+      "reddit_mentions": 0,
+      "scare_posts": 0,
+      "scare_examples": [],
+      "yt_views": 1054775,
+      "yt_intent_per_100": 6.0,
+      "yt_scare_per_100": 0.3,
+      "scare_flag": false,
+      "m": -9.9,
+      "q": -6.4,
+      "mcap_b": 10.7,
+      "short_pct": 8.1,
+      "in_headlines": false,
+      "flag": true,
+      "read": "EARLY - search spike, price and news not there yet: verify (stores, reviews, analyst coverage)"
+    },
+    {
+      "term": "build a bear",
+      "ticker": "BBW",
+      "search_change": 51.9,
+      "at_12m_high": false,
+      "yoy_same_season": 17.1,
+      "at_5y_high": false,
+      "reddit_mentions": 0,
+      "scare_posts": 0,
+      "scare_examples": [],
+      "yt_views": 2046362,
+      "yt_intent_per_100": 0.8,
+      "yt_scare_per_100": 0.8,
+      "scare_flag": false,
+      "m": -38.8,
+      "q": -33.9,
+      "mcap_b": 0.2,
+      "short_pct": 25.1,
+      "in_headlines": true,
+      "flag": true,
+      "read": "LATE - price already ran / in the news"
+    },
+    {
+      "term": "birkenstock",
+      "ticker": "BIRK",
+      "search_change": 39.0,
+      "at_12m_high": false,
+      "yoy_same_season": -12.8,
+      "at_5y_high": false,
+      "reddit_mentions": 0,
+      "scare_posts": 0,
+      "scare_examples": [],
+      "yt_views": 251562,
+      "yt_intent_per_100": 0.0,
+      "yt_scare_per_100": 0.0,
+      "scare_flag": false,
+      "m": -10.7,
+      "q": -2.1,
+      "mcap_b": 5.5,
+      "short_pct": 13.7,
+      "in_headlines": false,
+      "flag": false,
+      "read": ""
+    },
+    {
+      "term": "crocs",
+      "ticker": "CROX",
+      "search_change": 33.3,
+      "at_12m_high": true,
+      "yoy_same_season": -14.6,
+      "at_5y_high": false,
+      "reddit_mentions": 0,
+      "scare_posts": 0,
+      "scare_examples": [],
+      "yt_views": 4575989,
+      "yt_intent_per_100": 0.9,
+      "yt_scare_per_100": 0.4,
+      "scare_flag": false,
+      "m": 0.8,
+      "q": 37.1,
+      "mcap_b": 7.4,
+      "short_pct": 10.5,
+      "in_headlines": false,
+      "flag": true,
+      "read": "LATE - price already ran / in the news"
+    },
+    {
+      "term": "hoka",
+      "ticker": "DECK",
+      "search_change": 28.3,
+      "at_12m_high": false,
+      "yoy_same_season": -6.2,
+      "at_5y_high": false,
+      "reddit_mentions": 0,
+      "scare_posts": 0,
+      "scare_examples": [],
+      "yt_views": 35275,
+      "yt_intent_per_100": 11.6,
+      "yt_scare_per_100": 0.0,
+      "scare_flag": false,
+      "m": -9.9,
+      "q": -6.4,
+      "mcap_b": 10.7,
+      "short_pct": 8.1,
+      "in_headlines": false,
+      "flag": false,
+      "read": ""
+    },
+    {
+      "term": "barbie",
+      "ticker": "MAT",
+      "search_change": 23.1,
+      "at_12m_high": false,
+      "yoy_same_season": -20.0,
+      "at_5y_high": false,
+      "reddit_mentions": 0,
+      "scare_posts": 0,
+      "scare_examples": [],
+      "yt_views": 6340949,
+      "yt_intent_per_100": null,
+      "yt_scare_per_100": null,
+      "scare_flag": false,
+      "m": -11.6,
+      "q": -5.3,
+      "mcap_b": 3.9,
+      "short_pct": 15.0,
+      "in_headlines": false,
+      "flag": false,
+      "read": ""
+    },
+    {
+      "term": "starbucks",
+      "ticker": "SBUX",
+      "search_change": 17.6,
+      "at_12m_high": false,
+      "yoy_same_season": 12.3,
+      "at_5y_high": false,
+      "reddit_mentions": 0,
+      "scare_posts": 0,
+      "scare_examples": [],
+      "yt_views": 770588,
+      "yt_intent_per_100": 5.2,
+      "yt_scare_per_100": 1.4,
+      "scare_flag": false,
+      "m": 0.3,
+      "q": 5.3,
+      "mcap_b": 124.7,
+      "short_pct": 5.1,
+      "in_headlines": false,
+      "flag": false,
+      "read": ""
+    },
+    {
+      "term": "on running shoes",
+      "ticker": "ONON",
+      "search_change": 16.6,
+      "at_12m_high": false,
+      "yoy_same_season": -7.2,
+      "at_5y_high": false,
+      "reddit_mentions": 0,
+      "scare_posts": 0,
+      "scare_examples": [],
+      "yt_views": 1299805,
+      "yt_intent_per_100": 9.5,
+      "yt_scare_per_100": 0.0,
+      "scare_flag": false,
+      "m": -19.7,
+      "q": 10.8,
+      "vs": "NKE",
+      "vs_rival_q": 19.3,
+      "mcap_b": 10.4,
+      "short_pct": 9.9,
+      "in_headlines": true,
+      "flag": false,
+      "read": ""
+    },
+    {
+      "term": "dutch bros",
+      "ticker": "BROS",
+      "search_change": 14.3,
+      "at_12m_high": false,
+      "yoy_same_season": 4.6,
+      "at_5y_high": false,
+      "reddit_mentions": 0,
+      "scare_posts": 0,
+      "scare_examples": [],
+      "yt_views": 475644,
+      "yt_intent_per_100": 1.0,
+      "yt_scare_per_100": 0.5,
+      "scare_flag": false,
+      "m": -19.6,
+      "q": -24.1,
+      "vs": "SBUX",
+      "vs_rival_q": -29.4,
+      "mcap_b": 4.9,
+      "short_pct": 36.6,
+      "in_headlines": false,
+      "flag": false,
+      "read": ""
+    },
+    {
+      "term": "pokemon cards",
+      "ticker": "NTDOY",
+      "search_change": 10.7,
+      "at_12m_high": false,
+      "yoy_same_season": 43.5,
+      "at_5y_high": false,
+      "reddit_mentions": 0,
+      "scare_posts": 0,
+      "scare_examples": [],
+      "yt_views": 3104287,
+      "yt_intent_per_100": 3.0,
+      "yt_scare_per_100": 3.0,
+      "scare_flag": false,
+      "m": -2.1,
+      "q": -4.3,
+      "mcap_b": 62.1,
+      "short_pct": null,
+      "in_headlines": false,
+      "flag": false,
+      "read": ""
+    },
+    {
+      "term": "swatch",
+      "ticker": "UHR.SW",
+      "search_change": 9.8,
+      "at_12m_high": false,
+      "yoy_same_season": 25.0,
+      "at_5y_high": false,
+      "reddit_mentions": 0,
+      "scare_posts": 0,
+      "scare_examples": [],
+      "yt_views": 71801,
+      "yt_intent_per_100": 6.2,
+      "yt_scare_per_100": 0.0,
+      "scare_flag": false,
+      "m": 15.2,
+      "q": 16.0,
+      "mcap_b": 11.0,
+      "short_pct": null,
+      "in_headlines": false,
+      "flag": false,
+      "read": ""
+    },
+    {
+      "term": "labubu",
+      "ticker": "9992.HK",
+      "search_change": 9.1,
+      "at_12m_high": false,
+      "yoy_same_season": -89.0,
+      "at_5y_high": false,
+      "reddit_mentions": 0,
+      "scare_posts": 0,
+      "scare_examples": [],
+      "yt_views": 429445,
+      "yt_intent_per_100": 0.0,
+      "yt_scare_per_100": 0.0,
+      "scare_flag": false,
+      "m": -8.5,
+      "q": -14.2,
+      "mcap_b": 173.6,
+      "short_pct": null,
+      "in_headlines": false,
+      "flag": false,
+      "read": ""
+    },
+    {
+      "term": "elf cosmetics",
+      "ticker": "ELF",
+      "search_change": 5.3,
+      "at_12m_high": false,
+      "yoy_same_season": -19.5,
+      "at_5y_high": false,
+      "reddit_mentions": 0,
+      "scare_posts": 0,
+      "scare_examples": [],
+      "yt_views": 4054873,
+      "yt_intent_per_100": 12.6,
+      "yt_scare_per_100": 0.5,
+      "scare_flag": false,
+      "m": 8.8,
+      "q": 12.7,
+      "mcap_b": 7.3,
+      "short_pct": 7.5,
+      "in_headlines": false,
+      "flag": false,
+      "read": ""
+    },
+    {
+      "term": "robinhood",
+      "ticker": "HOOD",
+      "search_change": 3.6,
+      "at_12m_high": false,
+      "yoy_same_season": 1.1,
+      "at_5y_high": false,
+      "reddit_mentions": 0,
+      "scare_posts": 0,
+      "scare_examples": [],
+      "yt_views": 306668,
+      "yt_intent_per_100": 4.5,
+      "yt_scare_per_100": 0.9,
+      "scare_flag": false,
+      "m": -21.0,
+      "q": -43.4,
+      "mcap_b": 62.2,
+      "short_pct": 4.7,
+      "in_headlines": false,
+      "flag": false,
+      "read": ""
+    },
+    {
+      "term": "hims",
+      "ticker": "HIMS",
+      "search_change": 2.8,
+      "at_12m_high": false,
+      "yoy_same_season": -5.0,
+      "at_5y_high": false,
+      "reddit_mentions": 0,
+      "scare_posts": 0,
+      "scare_examples": [],
+      "yt_views": 9987,
+      "yt_intent_per_100": 9.5,
+      "yt_scare_per_100": 0.0,
+      "scare_flag": false,
+      "m": -44.2,
+      "q": -46.3,
+      "mcap_b": 3.5,
+      "short_pct": 26.8,
+      "in_headlines": false,
+      "flag": false,
+      "read": ""
+    },
+    {
+      "term": "ozempic",
+      "ticker": "NVO",
+      "search_change": -6.0,
+      "at_12m_high": false,
+      "yoy_same_season": -37.8,
+      "at_5y_high": false,
+      "reddit_mentions": 0,
+      "scare_posts": 0,
+      "scare_examples": [],
+      "yt_views": 1137712,
+      "yt_intent_per_100": 2.5,
+      "yt_scare_per_100": 0.8,
+      "scare_flag": false,
+      "m": -2.3,
+      "q": -11.5,
+      "mcap_b": 181.6,
+      "short_pct": 1.3,
+      "in_headlines": false,
+      "flag": false,
+      "read": ""
+    },
+    {
+      "term": "cava",
+      "ticker": "CAVA",
+      "search_change": -10.3,
+      "at_12m_high": false,
+      "yoy_same_season": 7.1,
+      "at_5y_high": false,
+      "reddit_mentions": 0,
+      "scare_posts": 0,
+      "scare_examples": [],
+      "yt_views": 313495,
+      "yt_intent_per_100": 0.0,
+      "yt_scare_per_100": 0.0,
+      "scare_flag": false,
+      "m": -3.4,
+      "q": -1.4,
+      "mcap_b": 7.0,
+      "short_pct": 13.4,
+      "in_headlines": false,
+      "flag": false,
+      "read": ""
+    },
+    {
+      "term": "sweetgreen",
+      "ticker": "SG",
+      "search_change": -14.5,
+      "at_12m_high": false,
+      "yoy_same_season": -11.0,
+      "at_5y_high": false,
+      "reddit_mentions": 0,
+      "scare_posts": 0,
+      "scare_examples": [],
+      "yt_views": 18097,
+      "yt_intent_per_100": 0.0,
+      "yt_scare_per_100": 0.0,
+      "scare_flag": false,
+      "m": 17.1,
+      "q": 102.0,
+      "mcap_b": 1.6,
+      "short_pct": 21.8,
+      "in_headlines": false,
+      "flag": false,
+      "read": ""
+    },
+    {
+      "term": "celsius energy drink",
+      "ticker": "CELH",
+      "search_change": -15.1,
+      "at_12m_high": false,
+      "yoy_same_season": -47.9,
+      "at_5y_high": false,
+      "reddit_mentions": 0,
+      "scare_posts": 0,
+      "scare_examples": [],
+      "yt_views": 50199,
+      "yt_intent_per_100": 3.6,
+      "yt_scare_per_100": 3.6,
+      "scare_flag": false,
+      "m": 10.0,
+      "q": 10.4,
+      "mcap_b": 8.5,
+      "short_pct": 11.2,
+      "in_headlines": false,
+      "flag": false,
+      "read": ""
+    },
+    {
+      "term": "coconut water",
+      "ticker": "COCO",
+      "search_change": -21.5,
+      "at_12m_high": false,
+      "yoy_same_season": -6.3,
+      "at_5y_high": false,
+      "reddit_mentions": 0,
+      "scare_posts": 0,
+      "scare_examples": [],
+      "yt_views": 359204,
+      "yt_intent_per_100": 2.6,
+      "yt_scare_per_100": 0.0,
+      "scare_flag": false,
+      "m": -5.6,
+      "q": 12.2,
+      "mcap_b": 3.5,
+      "short_pct": 16.8,
+      "in_headlines": false,
+      "flag": false,
+      "read": ""
+    }
+  ],
+  "discovery": {
+    "reddit": [],
+    "search_rising": {
+      "sold out": [
+        {
+          "query": "noah kahan tickets",
+          "value": 122050
+        },
+        {
+          "query": "noah kahan tickets sold out",
+          "value": 121950
+        },
+        {
+          "query": "noah kahan fenway sold out",
+          "value": 96300
+        },
+        {
+          "query": "are noah kahan tickets sold out",
+          "value": 69800
+        },
+        {
+          "query": "is noah kahan fenway sold out",
+          "value": 57050
+        },
+        {
+          "query": "is noah kahan presale sold out",
+          "value": 34400
+        },
+        {
+          "query": "are noah kahan fenway tickets sold out",
+          "value": 28500
+        },
+        {
+          "query": "burger king snoopy meal sold out",
+          "value": 25550
+        },
+        {
+          "query": "burger king snoopy meal",
+          "value": 25300
+        },
+        {
+          "query": "burger king snoopy beanie sold out",
+          "value": 20950
+        }
+      ],
+      "restock": [
+        {
+          "query": "xbox series x",
+          "value": 42350
+        },
+        {
+          "query": "event restock kit mw4",
+          "value": 20900
+        },
+        {
+          "query": "when will comfrt restock",
+          "value": 18950
+        },
+        {
+          "query": "microsoft xbox series x25 restock",
+          "value": 15600
+        },
+        {
+          "query": "will comfrt restock before christmas",
+          "value": 9400
+        },
+        {
+          "query": "playstation 5 restock updates",
+          "value": 5300
+        },
+        {
+          "query": "zelda switch 2 restock tracker",
+          "value": 4700
+        },
+        {
+          "query": "ps5 console",
+          "value": 900
+        },
+        {
+          "query": "zelda switch 2 nintendo store restock",
+          "value": 850
+        },
+        {
+          "query": "when will ps5 restock",
+          "value": 550
+        }
+      ],
+      "dupe": [
+        {
+          "query": "shark depuffi dupe",
+          "value": 550
+        },
+        {
+          "query": "walmart lola blanket dupe",
+          "value": 400
+        },
+        {
+          "query": "krillion dupe",
+          "value": 350
+        },
+        {
+          "query": "best lola blanket dupe",
+          "value": 190
+        },
+        {
+          "query": "costco lola blanket dupe",
+          "value": 170
+        },
+        {
+          "query": "comfort blanket dupe",
+          "value": 140
+        },
+        {
+          "query": "lattafa nora dupe of",
+          "value": 140
+        },
+        {
+          "query": "lola blankets dupe",
+          "value": 140
+        },
+        {
+          "query": "lola dupe blanket",
+          "value": 140
+        },
+        {
+          "query": "nugget couch dupe",
+          "value": 140
+        }
+      ],
+      "viral": [
+        {
+          "query": "arch manning postgame celebration viral video",
+          "value": 175950
+        },
+        {
+          "query": "morgan presley viral baby names",
+          "value": 172850
+        },
+        {
+          "query": "trader joe mini bags viral",
+          "value": 110900
+        },
+        {
+          "query": "harbor freight viral tool upgrade",
+          "value": 57600
+        },
+        {
+          "query": "ancient manuscript viral dna discovery",
+          "value": 15700
+        },
+        {
+          "query": "viral cranberry candy",
+          "value": 14450
+        },
+        {
+          "query": "ucla cheerleaders viral",
+          "value": 7650
+        },
+        {
+          "query": "nevada pierre viral soccer player",
+          "value": 5900
+        },
+        {
+          "query": "buck flips bobcat viral video",
+          "value": 5400
+        },
+        {
+          "query": "viral cranberry poppers",
+          "value": 3950
+        }
+      ],
+      "new flavor": [
+        {
+          "query": "new coca cola mr pibb flavor",
+          "value": 659800
+        },
+        {
+          "query": "wendy's new holiday frosty flavor",
+          "value": 528650
+        },
+        {
+          "query": "pepsi new cream soda flavor",
+          "value": 115850
+        },
+        {
+          "query": "new mcflurry flavor",
+          "value": 41550
+        },
+        {
+          "query": "brand new cherry flavor season 2",
+          "value": 12100
+        },
+        {
+          "query": "mcdonald's new mcflurry flavor",
+          "value": 4500
+        },
+        {
+          "query": "new coca cola flavor",
+          "value": 3000
+        },
+        {
+          "query": "what is the new alani flavor",
+          "value": 700
+        },
+        {
+          "query": "alani winter wonderland flavor",
+          "value": 400
+        },
+        {
+          "query": "winter wonderland alani",
+          "value": 400
+        }
+      ],
+      "where to buy": [
+        {
+          "query": "where to buy mask gta 6",
+          "value": 23400
+        },
+        {
+          "query": "where to buy jewelry gta 6",
+          "value": 21950
+        },
+        {
+          "query": "where to buy cars in gta 6",
+          "value": 16950
+        },
+        {
+          "query": "where to buy gta6",
+          "value": 15200
+        },
+        {
+          "query": "where to buy zombix gta 6",
+          "value": 13650
+        },
+        {
+          "query": "where to buy a mask in gta 6",
+          "value": 5500
+        },
+        {
+          "query": "where to buy ski mask gta 6",
+          "value": 5450
+        },
+        {
+          "query": "gta 6 where to buy",
+          "value": 5350
+        },
+        {
+          "query": "where to buy sticky bombs gta 6",
+          "value": 5100
+        },
+        {
+          "query": "where to buy gta 6 on pc",
+          "value": 4900
+        }
+      ],
+      "shortage": [
+        {
+          "query": "uncrustable shortage",
+          "value": 578300
+        },
+        {
+          "query": "uncrustables shortage",
+          "value": 299550
+        },
+        {
+          "query": "chg shortage",
+          "value": 124500
+        },
+        {
+          "query": "shortage of uncrustables",
+          "value": 58250
+        },
+        {
+          "query": "chg wipes shortage",
+          "value": 46550
+        },
+        {
+          "query": "is there an uncrustable shortage",
+          "value": 30800
+        },
+        {
+          "query": "john stankey telecommunications labor shortage",
+          "value": 24050
+        },
+        {
+          "query": "is there a shortage of uncrustables",
+          "value": 17400
+        },
+        {
+          "query": "bay area radiologic technologist shortage",
+          "value": 17400
+        },
+        {
+          "query": "why is there a strawberry shortage",
+          "value": 15500
+        }
+      ],
+      "waitlist": [
+        {
+          "query": "noah kahan waitlist tickets",
+          "value": 25550
+        },
+        {
+          "query": "noah kahan fenway waitlist",
+          "value": 22750
+        },
+        {
+          "query": "noah kahan ticket waitlist",
+          "value": 14900
+        },
+        {
+          "query": "olive garden waitlist online",
+          "value": 9950
+        },
+        {
+          "query": "gen korean bbq waitlist",
+          "value": 6800
+        },
+        {
+          "query": "ut austin waitlist",
+          "value": 700
+        },
+        {
+          "query": "noah kahan waitlist",
+          "value": 650
+        },
+        {
+          "query": "ut waitlist",
+          "value": 500
+        },
+        {
+          "query": "coachella waitlist",
+          "value": 500
+        },
+        {
+          "query": "coachella",
+          "value": 400
+        }
+      ]
+    }
+  },
+  "sources": {
+    "reddit": false,
+    "reddit_via_apewisdom": true,
+    "youtube": true,
+    "trends": true,
+    "x": false,
+    "news": true,
+    "crypto_talk": true,
+    "earnings_insiders_options": true,
+    "app_store": true
+  },
+  "extras": {
+    "earnings": [
+      {
+        "ticker": "COST",
+        "date": "2026-12-10",
+        "days": 5,
+        "m": 8.6
+      },
+      {
+        "ticker": "BIRK",
+        "date": "2026-12-10",
+        "days": 5,
+        "m": -10.7
+      },
+      {
+        "ticker": "ORCL",
+        "date": "2026-12-14",
+        "days": 9,
+        "m": -21.2
+      }
+    ],
+    "insiders": [
+      {
+        "ticker": "HOOD",
+        "m": -21.0,
+        "buys": 1,
+        "buy_value": 14996970,
+        "sells": 9,
+        "sell_value": 118139718,
+        "buyers": [
+          "MALKA MEYER (Director)"
+        ]
+      },
+      {
+        "ticker": "UBER",
+        "m": -7.6,
+        "buys": 1,
+        "buy_value": 10005952,
+        "sells": 2,
+        "sell_value": 4491121,
+        "buyers": [
+          "KHOSROWSHAHI DARA (Chief Executive Officer)"
+        ]
+      },
+      {
+        "ticker": "ORCL",
+        "m": -21.2,
+        "buys": 1,
+        "buy_value": 3483800,
+        "sells": 3,
+        "sell_value": 5342124,
+        "buyers": [
+          "RUSCKOWSKI STEPHEN H (Director)"
+        ]
+      },
+      {
+        "ticker": "CELH",
+        "m": 10.0,
+        "buys": 3,
+        "buy_value": 1830043,
+        "sells": 0,
+        "sell_value": 0,
+        "buyers": [
+          "DESANTIS DAMON (Director)",
+          "FIELDLY JOHN ERICK (Chief Executive Officer)",
+          "KRAVITZ HAL (Director)"
+        ]
+      },
+      {
+        "ticker": "CROX",
+        "m": 0.8,
+        "buys": 3,
+        "buy_value": 612571,
+        "sells": 3,
+        "sell_value": 4954568,
+        "buyers": [
+          "KAPLAN BETH JANELL (Director)",
+          "SMACH THOMAS J (Director)"
+        ]
+      },
+      {
+        "ticker": "CAVA",
+        "m": -3.4,
+        "buys": 1,
+        "buy_value": 49960,
+        "sells": 0,
+        "sell_value": 0,
+        "buyers": [
+          "KADOW JOSEPH JOHN (Officer)"
+        ]
+      }
+    ],
+    "options": [
+      {
+        "ticker": "NVDA",
+        "m": -30.5,
+        "call_vol": 727516,
+        "put_vol": 361696,
+        "put_call": 0.5,
+        "vol_vs_oi": 3.45,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-07",
+            "strike": 150.0,
+            "volume": 71843,
+            "oi": 6938
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-07",
+            "strike": 140.0,
+            "volume": 48576,
+            "oi": 332
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-07",
+            "strike": 145.0,
+            "volume": 46268,
+            "oi": 424
+          }
+        ]
+      },
+      {
+        "ticker": "AAPL",
+        "m": -1.0,
+        "call_vol": 91267,
+        "put_vol": 74372,
+        "put_call": 0.81,
+        "vol_vs_oi": 2.48,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-07",
+            "strike": 350.0,
+            "volume": 18975,
+            "oi": 1633
+          },
+          {
+            "side": "put",
+            "exp": "2026-12-07",
+            "strike": 345.0,
+            "volume": 13346,
+            "oi": 1251
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-07",
+            "strike": 352.5,
+            "volume": 10993,
+            "oi": 2906
+          }
+        ]
+      },
+      {
+        "ticker": "ORCL",
+        "m": -21.2,
+        "call_vol": 94870,
+        "put_vol": 92103,
+        "put_call": 0.97,
+        "vol_vs_oi": 0.22,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-11",
+            "strike": 100.0,
+            "volume": 15986,
+            "oi": 526
+          },
+          {
+            "side": "put",
+            "exp": "2026-12-11",
+            "strike": 100.0,
+            "volume": 12175,
+            "oi": 4016
+          },
+          {
+            "side": "put",
+            "exp": "2026-12-11",
+            "strike": 90.0,
+            "volume": 8294,
+            "oi": 1501
+          }
+        ]
+      },
+      {
+        "ticker": "TSLA",
+        "m": 6.6,
+        "call_vol": 152081,
+        "put_vol": 109486,
+        "put_call": 0.72,
+        "vol_vs_oi": 3.02,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-07",
+            "strike": 420.0,
+            "volume": 14510,
+            "oi": 972
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-07",
+            "strike": 415.0,
+            "volume": 13343,
+            "oi": 860
+          },
+          {
+            "side": "put",
+            "exp": "2026-12-07",
+            "strike": 410.0,
+            "volume": 13324,
+            "oi": 1010
+          }
+        ]
+      },
+      {
+        "ticker": "HOOD",
+        "m": -21.0,
+        "call_vol": 54418,
+        "put_vol": 28514,
+        "put_call": 0.52,
+        "vol_vs_oi": 0.23,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-11",
+            "strike": 72.0,
+            "volume": 10320,
+            "oi": 478
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-11",
+            "strike": 76.0,
+            "volume": 5931,
+            "oi": 999
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-18",
+            "strike": 69.0,
+            "volume": 2886,
+            "oi": 166
+          }
+        ]
+      },
+      {
+        "ticker": "AMZN",
+        "m": -4.3,
+        "call_vol": 56920,
+        "put_vol": 41791,
+        "put_call": 0.73,
+        "vol_vs_oi": 2.07,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-07",
+            "strike": 260.0,
+            "volume": 10111,
+            "oi": 3166
+          },
+          {
+            "side": "put",
+            "exp": "2026-12-07",
+            "strike": 250.0,
+            "volume": 9510,
+            "oi": 645
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-07",
+            "strike": 255.0,
+            "volume": 8342,
+            "oi": 560
+          }
+        ]
+      },
+      {
+        "ticker": "META",
+        "m": -0.7,
+        "call_vol": 52389,
+        "put_vol": 25995,
+        "put_call": 0.5,
+        "vol_vs_oi": 2.43,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-07",
+            "strike": 650.0,
+            "volume": 9432,
+            "oi": 1756
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-07",
+            "strike": 640.0,
+            "volume": 3279,
+            "oi": 559
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-07",
+            "strike": 660.0,
+            "volume": 2576,
+            "oi": 533
+          }
+        ]
+      },
+      {
+        "ticker": "GOOGL",
+        "m": -1.2,
+        "call_vol": 45848,
+        "put_vol": 21344,
+        "put_call": 0.47,
+        "vol_vs_oi": 2.39,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-07",
+            "strike": 300.0,
+            "volume": 5837,
+            "oi": 1782
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-07",
+            "strike": 295.0,
+            "volume": 5567,
+            "oi": 1280
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-07",
+            "strike": 292.5,
+            "volume": 5238,
+            "oi": 508
+          }
+        ]
+      },
+      {
+        "ticker": "NVO",
+        "m": -2.3,
+        "call_vol": 5746,
+        "put_vol": 8769,
+        "put_call": 1.53,
+        "vol_vs_oi": 0.06,
+        "unusual": [
+          {
+            "side": "put",
+            "exp": "2026-12-11",
+            "strike": 40.0,
+            "volume": 4404,
+            "oi": 692
+          }
+        ]
+      },
+      {
+        "ticker": "MSFT",
+        "m": -18.9,
+        "call_vol": 37411,
+        "put_vol": 29245,
+        "put_call": 0.78,
+        "vol_vs_oi": 1.85,
+        "unusual": [
+          {
+            "side": "put",
+            "exp": "2026-12-07",
+            "strike": 450.0,
+            "volume": 4137,
+            "oi": 911
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-07",
+            "strike": 455.0,
+            "volume": 3340,
+            "oi": 32
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-07",
+            "strike": 450.0,
+            "volume": 3227,
+            "oi": 2
+          }
+        ]
+      },
+      {
+        "ticker": "CRWV",
+        "m": -1.0,
+        "call_vol": 58826,
+        "put_vol": 56650,
+        "put_call": 0.96,
+        "vol_vs_oi": 0.18,
+        "unusual": [
+          {
+            "side": "put",
+            "exp": "2026-12-11",
+            "strike": 48.5,
+            "volume": 3299,
+            "oi": 229
+          },
+          {
+            "side": "put",
+            "exp": "2026-12-11",
+            "strike": 44.0,
+            "volume": 3094,
+            "oi": 791
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-11",
+            "strike": 52.0,
+            "volume": 2597,
+            "oi": 759
+          }
+        ]
+      },
+      {
+        "ticker": "UBER",
+        "m": -7.6,
+        "call_vol": 20888,
+        "put_vol": 12724,
+        "put_call": 0.61,
+        "vol_vs_oi": 0.1,
+        "unusual": [
+          {
+            "side": "put",
+            "exp": "2026-12-18",
+            "strike": 77.5,
+            "volume": 3139,
+            "oi": 622
+          }
+        ]
+      },
+      {
+        "ticker": "HIMS",
+        "m": -44.2,
+        "call_vol": 17730,
+        "put_vol": 13597,
+        "put_call": 0.77,
+        "vol_vs_oi": 0.21,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-11",
+            "strike": 15.5,
+            "volume": 2752,
+            "oi": 838
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-11",
+            "strike": 16.5,
+            "volume": 1920,
+            "oi": 523
+          },
+          {
+            "side": "put",
+            "exp": "2026-12-18",
+            "strike": 25.0,
+            "volume": 1816,
+            "oi": 575
+          }
+        ]
+      },
+      {
+        "ticker": "TTWO",
+        "m": 11.2,
+        "call_vol": 2845,
+        "put_vol": 6688,
+        "put_call": 2.35,
+        "vol_vs_oi": 0.09,
+        "unusual": [
+          {
+            "side": "put",
+            "exp": "2026-12-11",
+            "strike": 212.5,
+            "volume": 1854,
+            "oi": 15
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-11",
+            "strike": 235.0,
+            "volume": 1169,
+            "oi": 155
+          },
+          {
+            "side": "put",
+            "exp": "2026-12-11",
+            "strike": 222.5,
+            "volume": 993,
+            "oi": 110
+          }
+        ]
+      },
+      {
+        "ticker": "UPS",
+        "m": 5.7,
+        "call_vol": 5725,
+        "put_vol": 2263,
+        "put_call": 0.4,
+        "vol_vs_oi": 0.11,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-11",
+            "strike": 125.0,
+            "volume": 1550,
+            "oi": 45
+          }
+        ]
+      },
+      {
+        "ticker": "SBUX",
+        "m": 0.3,
+        "call_vol": 5496,
+        "put_vol": 2271,
+        "put_call": 0.41,
+        "vol_vs_oi": 0.07,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-18",
+            "strike": 60.0,
+            "volume": 1180,
+            "oi": 14
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-18",
+            "strike": 65.0,
+            "volume": 1180,
+            "oi": 1
+          }
+        ]
+      },
+      {
+        "ticker": "ONON",
+        "m": -19.7,
+        "call_vol": 813,
+        "put_vol": 5164,
+        "put_call": 6.35,
+        "vol_vs_oi": 0.09,
+        "unusual": [
+          {
+            "side": "put",
+            "exp": "2026-12-11",
+            "strike": 31.5,
+            "volume": 934,
+            "oi": 41
+          },
+          {
+            "side": "put",
+            "exp": "2026-12-11",
+            "strike": 32.0,
+            "volume": 924,
+            "oi": 182
+          }
+        ]
+      },
+      {
+        "ticker": "COCO",
+        "m": -5.6,
+        "call_vol": 619,
+        "put_vol": 804,
+        "put_call": 1.3,
+        "vol_vs_oi": 0.2,
+        "unusual": [
+          {
+            "side": "put",
+            "exp": "2026-12-18",
+            "strike": 60.0,
+            "volume": 503,
+            "oi": 26
+          }
+        ]
+      }
+    ],
+    "apps": [
+      {
+        "app": "Spotify",
+        "ticker": "SPOT",
+        "free_rank": 11,
+        "paid_rank": null,
+        "free_rank_last_week": 52,
+        "m": 0.5
+      },
+      {
+        "app": "Temu",
+        "ticker": "PDD",
+        "free_rank": 12,
+        "paid_rank": null,
+        "free_rank_last_week": 17,
+        "m": 2.2
+      },
+      {
+        "app": "Threads",
+        "ticker": "META",
+        "free_rank": 17,
+        "paid_rank": null,
+        "free_rank_last_week": 24,
+        "m": -0.7
+      },
+      {
+        "app": "DoorDash",
+        "ticker": "DASH",
+        "free_rank": 27,
+        "paid_rank": null,
+        "free_rank_last_week": 54,
+        "m": -13.7
+      },
+      {
+        "app": "Walmart",
+        "ticker": "WMT",
+        "free_rank": 28,
+        "paid_rank": null,
+        "free_rank_last_week": 14,
+        "m": -1.9
+      },
+      {
+        "app": "Netflix",
+        "ticker": "NFLX",
+        "free_rank": 29,
+        "paid_rank": null,
+        "free_rank_last_week": 5,
+        "m": -12.7
+      },
+      {
+        "app": "Reddit",
+        "ticker": "RDDT",
+        "free_rank": 32,
+        "paid_rank": null,
+        "free_rank_last_week": 33,
+        "m": -4.4
+      },
+      {
+        "app": "Amazon Shopping",
+        "ticker": "AMZN",
+        "free_rank": 35,
+        "paid_rank": null,
+        "free_rank_last_week": 23,
+        "m": -4.3
+      },
+      {
+        "app": "McDonald",
+        "ticker": "MCD",
+        "free_rank": 37,
+        "paid_rank": null,
+        "free_rank_last_week": 90,
+        "m": 2.3
+      },
+      {
+        "app": "Uber",
+        "ticker": "UBER",
+        "free_rank": 40,
+        "paid_rank": null,
+        "free_rank_last_week": 57,
+        "m": -7.6
+      },
+      {
+        "app": "Cash App",
+        "ticker": "XYZ",
+        "free_rank": 43,
+        "paid_rank": null,
+        "free_rank_last_week": 75,
+        "m": -12.2
+      },
+      {
+        "app": "PayPal",
+        "ticker": "PYPL",
+        "free_rank": 46,
+        "paid_rank": null,
+        "free_rank_last_week": 58,
+        "m": -4.2
+      },
+      {
+        "app": "Pinterest",
+        "ticker": "PINS",
+        "free_rank": 55,
+        "paid_rank": null,
+        "free_rank_last_week": 61,
+        "m": -1.8
+      },
+      {
+        "app": "Target",
+        "ticker": "TGT",
+        "free_rank": 65,
+        "paid_rank": null,
+        "free_rank_last_week": 22,
+        "m": 9.2
+      },
+      {
+        "app": "Snapchat",
+        "ticker": "SNAP",
+        "free_rank": 66,
+        "paid_rank": null,
+        "free_rank_last_week": 63,
+        "m": -9.3
+      },
+      {
+        "app": "Lyft",
+        "ticker": "LYFT",
+        "free_rank": 73,
+        "paid_rank": null,
+        "free_rank_last_week": 95,
+        "m": -10.2
+      },
+      {
+        "app": "Disney+",
+        "ticker": "DIS",
+        "free_rank": 78,
+        "paid_rank": null,
+        "free_rank_last_week": 28,
+        "m": 9.3
+      },
+      {
+        "app": "Duolingo",
+        "ticker": "DUOL",
+        "free_rank": 93,
+        "paid_rank": null,
+        "free_rank_last_week": 91,
+        "m": 0.0
+      }
+    ]
+  },
+  "scorecard": {
+    "total_ideas": 38,
+    "windows": {
+      "1m": {
+        "ideas": 18,
+        "avg_vs_spy": -2.3,
+        "hit_rate": 50.0,
+        "avg_vs_universe": -4.2
+      }
+    }
+  },
+  "setup_scorecard": {
+    "momentum": {
+      "1m": {
+        "ideas": 24,
+        "avg_vs_spy": -13.3,
+        "hit_rate": 25.0,
+        "avg_vs_universe": -14.7
+      }
+    },
+    "rule_b": {},
+    "vwap": {
+      "1m": {
+        "ideas": 3,
+        "avg_vs_spy": -12.6,
+        "hit_rate": 33.3,
+        "avg_vs_universe": -13.9
+      }
+    },
+    "wealth_builder": {
+      "1m": {
+        "ideas": 66,
+        "avg_vs_spy": 3.4,
+        "hit_rate": 66.7,
+        "avg_vs_universe": 1.9
+      }
+    }
+  },
+  "crypto": {
+    "btc_trend": "DOWNTREND (below 50 and 200-day)",
+    "coins": [
+      {
+        "name": "Bitcoin",
+        "ticker": "BTC-USD",
+        "last": 43749.15,
+        "w": -26.3,
+        "m": -42.4,
+        "q": -45.2,
+        "ytd": -50.0,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "name": "Ethereum",
+        "ticker": "ETH-USD",
+        "last": 1341.0,
+        "w": -18.5,
+        "m": -40.0,
+        "q": -45.9,
+        "ytd": -54.8,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "name": "XRP",
+        "ticker": "XRP-USD",
+        "last": 0.7419,
+        "w": -21.0,
+        "m": -38.5,
+        "q": -47.5,
+        "ytd": -59.7,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "name": "Solana",
+        "ticker": "SOL-USD",
+        "last": 57.13,
+        "w": -18.9,
+        "m": -35.9,
+        "q": -44.6,
+        "ytd": -54.1,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "name": "BNB",
+        "ticker": "BNB-USD",
+        "last": 429.71,
+        "w": -22.1,
+        "m": -37.5,
+        "q": -44.0,
+        "ytd": -50.2,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "name": "Dogecoin",
+        "ticker": "DOGE-USD",
+        "last": 0.04484,
+        "w": -20.9,
+        "m": -36.8,
+        "q": -50.0,
+        "ytd": -61.8,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "name": "Cardano",
+        "ticker": "ADA-USD",
+        "last": 0.12232,
+        "w": -16.0,
+        "m": -32.3,
+        "q": -44.0,
+        "ytd": -63.2,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "name": "Chainlink",
+        "ticker": "LINK-USD",
+        "last": 7.38,
+        "w": -18.4,
+        "m": -30.8,
+        "q": -38.8,
+        "ytd": -39.5,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "name": "Avalanche",
+        "ticker": "AVAX-USD",
+        "last": 5.4,
+        "w": -16.5,
+        "m": -33.8,
+        "q": -28.9,
+        "ytd": -56.1,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "name": "Litecoin",
+        "ticker": "LTC-USD",
+        "last": 32.76,
+        "w": -25.1,
+        "m": -36.4,
+        "q": -40.1,
+        "ytd": -57.3,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "name": "Shiba Inu",
+        "ticker": "SHIB-USD",
+        "last": 3e-06,
+        "w": -25.0,
+        "m": -40.0,
+        "q": -40.0,
+        "ytd": -57.1,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "name": "Pepe",
+        "ticker": "PEPE24478-USD",
+        "last": 3e-06,
+        "w": 1.0,
+        "m": -39.4,
+        "q": -24.2,
+        "ytd": -24.2,
+        "above50": false,
+        "above200": false
+      }
+    ],
+    "metals": [
+      {
+        "name": "Gold",
+        "ticker": "GC=F",
+        "last": 3783.3,
+        "w": 3.9,
+        "m": -7.1,
+        "q": -15.5,
+        "ytd": -12.8,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "name": "Silver",
+        "ticker": "SI=F",
+        "last": 45.68,
+        "w": 5.8,
+        "m": -12.4,
+        "q": -30.8,
+        "ytd": -34.9,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "name": "Platinum",
+        "ticker": "PL=F",
+        "last": 1351.1,
+        "w": 2.8,
+        "m": -10.0,
+        "q": -25.8,
+        "ytd": -33.6,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "name": "Palladium",
+        "ticker": "PA=F",
+        "last": 956.3,
+        "w": 8.8,
+        "m": -4.4,
+        "q": -31.2,
+        "ytd": -41.3,
+        "above50": false,
+        "above200": false
+      },
+      {
+        "name": "Copper",
+        "ticker": "HG=F",
+        "last": 5.58,
+        "w": 1.1,
+        "m": -12.9,
+        "q": -15.4,
+        "ytd": -0.9,
+        "above50": false,
+        "above200": false
+      }
+    ],
+    "related": {
+      "Crypto": [
+        {
+          "name": "IBIT",
+          "ticker": "IBIT",
+          "last": 27.55,
+          "w": -18.6,
+          "m": -39.2,
+          "q": -39.1,
+          "ytd": -44.5,
+          "above50": false,
+          "above200": false
+        },
+        {
+          "name": "ETHA",
+          "ticker": "ETHA",
+          "last": 34.71,
+          "w": -8.1,
+          "m": -36.6,
+          "q": -37.5,
+          "ytd": -48.4,
+          "above50": false,
+          "above200": false
+        },
+        {
+          "name": "COIN",
+          "ticker": "COIN",
+          "last": 91.32,
+          "w": -14.7,
+          "m": -39.7,
+          "q": -50.5,
+          "ytd": -59.6,
+          "above50": false,
+          "above200": false
+        },
+        {
+          "name": "MSTR",
+          "ticker": "MSTR",
+          "last": 64.4,
+          "w": -21.1,
+          "m": -54.8,
+          "q": -54.9,
+          "ytd": -57.6,
+          "above50": false,
+          "above200": false
+        },
+        {
+          "name": "HOOD",
+          "ticker": "HOOD",
+          "last": 69.06,
+          "w": 1.7,
+          "m": -21.0,
+          "q": -43.4,
+          "ytd": -38.9,
+          "above50": false,
+          "above200": false
+        },
+        {
+          "name": "MARA",
+          "ticker": "MARA",
+          "last": 5.08,
+          "w": -9.1,
+          "m": -26.1,
+          "q": -55.1,
+          "ytd": -43.4,
+          "above50": false,
+          "above200": false
+        },
+        {
+          "name": "RIOT",
+          "ticker": "RIOT",
+          "last": 18.63,
+          "w": 5.6,
+          "m": 21.2,
+          "q": -14.5,
+          "ytd": 47.0,
+          "above50": true,
+          "above200": false
+        }
+      ],
+      "Metals": [
+        {
+          "name": "GLD",
+          "ticker": "GLD",
+          "last": 346.91,
+          "w": 3.7,
+          "m": -6.9,
+          "q": -14.7,
+          "ytd": -12.5,
+          "above50": false,
+          "above200": false
+        },
+        {
+          "name": "SLV",
+          "ticker": "SLV",
+          "last": 41.72,
+          "w": 5.9,
+          "m": -11.5,
+          "q": -30.3,
+          "ytd": -35.2,
+          "above50": false,
+          "above200": false
+        },
+        {
+          "name": "GDX",
+          "ticker": "GDX",
+          "last": 82.86,
+          "w": 4.6,
+          "m": -2.0,
+          "q": -16.5,
+          "ytd": -3.4,
+          "above50": true,
+          "above200": false
+        },
+        {
+          "name": "GDXJ",
+          "ticker": "GDXJ",
+          "last": 99.52,
+          "w": 5.0,
+          "m": -4.5,
+          "q": -22.9,
+          "ytd": -12.5,
+          "above50": false,
+          "above200": false
+        },
+        {
+          "name": "NEM",
+          "ticker": "NEM",
+          "last": 114.43,
+          "w": 7.1,
+          "m": -2.9,
+          "q": -10.4,
+          "ytd": 15.6,
+          "above50": true,
+          "above200": true
+        },
+        {
+          "name": "AEM",
+          "ticker": "AEM",
+          "last": 182.71,
+          "w": 5.7,
+          "m": -0.1,
+          "q": -10.5,
+          "ytd": 8.8,
+          "above50": true,
+          "above200": false
+        },
+        {
+          "name": "WPM",
+          "ticker": "WPM",
+          "last": 139.29,
+          "w": 6.3,
+          "m": 6.1,
+          "q": -10.0,
+          "ytd": 19.2,
+          "above50": true,
+          "above200": true
+        },
+        {
+          "name": "PSLV",
+          "ticker": "PSLV",
+          "last": 15.12,
+          "w": 6.9,
+          "m": -11.0,
+          "q": -30.3,
+          "ytd": -36.1,
+          "above50": false,
+          "above200": false
+        }
+      ]
+    },
+    "gold_silver_ratio": {
+      "now": 82.8,
+      "avg_1y": 66.2
+    },
+    "fear_greed": {
+      "now": 9,
+      "label": "Extreme Fear",
+      "week_ago": 10,
+      "month_ago": 50
+    },
+    "trending": [
+      {
+        "name": "Bitcoin",
+        "symbol": "BTC",
+        "mcap_rank": 1,
+        "chg_24h": -9.327821771471873
+      },
+      {
+        "name": "Algorand",
+        "symbol": "ALGO",
+        "mcap_rank": 53,
+        "chg_24h": 40.540097732643815
+      },
+      {
+        "name": "Hyperliquid",
+        "symbol": "HYPE",
+        "mcap_rank": 11,
+        "chg_24h": -3.9750896723787674
+      },
+      {
+        "name": "Quantus",
+        "symbol": "QTC",
+        "mcap_rank": 581,
+        "chg_24h": 30.60097402256951
+      },
+      {
+        "name": "Solana",
+        "symbol": "SOL",
+        "mcap_rank": 7,
+        "chg_24h": -7.119417896608035
+      },
+      {
+        "name": "Starknet",
+        "symbol": "STRK",
+        "mcap_rank": 100,
+        "chg_24h": 57.08203333020677
+      },
+      {
+        "name": "Quantum Resistant Ledger",
+        "symbol": "QRL",
+        "mcap_rank": 179,
+        "chg_24h": 10.254031946614901
+      },
+      {
+        "name": "Zcash",
+        "symbol": "ZEC",
+        "mcap_rank": 10,
+        "chg_24h": -10.997754087188424
+      },
+      {
+        "name": "Nervos Network",
+        "symbol": "CKB",
+        "mcap_rank": 228,
+        "chg_24h": 82.9411406700286
+      },
+      {
+        "name": "Sui",
+        "symbol": "SUI",
+        "mcap_rank": 32,
+        "chg_24h": -6.972879742654219
+      },
+      {
+        "name": "Venice Token",
+        "symbol": "VVV",
+        "mcap_rank": 55,
+        "chg_24h": 6.511784722148602
+      },
+      {
+        "name": "Pudgy Penguins",
+        "symbol": "PENGU",
+        "mcap_rank": 137,
+        "chg_24h": -9.520594009359835
+      },
+      {
+        "name": "XRP",
+        "symbol": "XRP",
+        "mcap_rank": 6,
+        "chg_24h": -4.199319345713555
+      },
+      {
+        "name": "Bittensor",
+        "symbol": "TAO",
+        "mcap_rank": 41,
+        "chg_24h": -9.607540521555528
+      },
+      {
+        "name": "Pearl",
+        "symbol": "PEARL",
+        "mcap_rank": 85,
+        "chg_24h": 5.597650029272034
+      }
+    ],
+    "memes": [
+      {
+        "name": "Dogecoin",
+        "symbol": "DOGE",
+        "mcap_b": 7.03,
+        "vol_b": 1.64,
+        "chg_24h": -15.50319,
+        "chg_7d": -21.8186,
+        "chg_30d": -39.266
+      },
+      {
+        "name": "Pepe",
+        "symbol": "PEPE",
+        "mcap_b": 1.27,
+        "vol_b": 0.9,
+        "chg_24h": -3.10628,
+        "chg_7d": -11.0038,
+        "chg_30d": -37.6991
+      },
+      {
+        "name": "Official Trump",
+        "symbol": "TRUMP",
+        "mcap_b": 0.22,
+        "vol_b": 0.19,
+        "chg_24h": -1.97661,
+        "chg_7d": -2.4115,
+        "chg_30d": -38.7124
+      },
+      {
+        "name": "Shiba Inu",
+        "symbol": "SHIB",
+        "mcap_b": 1.76,
+        "vol_b": 0.11,
+        "chg_24h": -8.48907,
+        "chg_7d": -17.0586,
+        "chg_30d": -35.5273
+      },
+      {
+        "name": "Pudgy Penguins",
+        "symbol": "PENGU",
+        "mcap_b": 0.22,
+        "vol_b": 0.08,
+        "chg_24h": -9.298,
+        "chg_7d": -21.3628,
+        "chg_30d": -48.8505
+      },
+      {
+        "name": "Memecoin",
+        "symbol": "MEME",
+        "mcap_b": 0.03,
+        "vol_b": 0.08,
+        "chg_24h": 10.32558,
+        "chg_7d": 50.045,
+        "chg_30d": 5.5472
+      },
+      {
+        "name": "dogwifhat",
+        "symbol": "WIF",
+        "mcap_b": 0.12,
+        "vol_b": 0.07,
+        "chg_24h": -11.1786,
+        "chg_7d": -15.769,
+        "chg_30d": -29.8901
+      },
+      {
+        "name": "Bonk",
+        "symbol": "BONK",
+        "mcap_b": 0.15,
+        "vol_b": 0.04,
+        "chg_24h": -8.77133,
+        "chg_7d": -16.096,
+        "chg_30d": -39.3489
+      },
+      {
+        "name": "Act I The AI Prophecy",
+        "symbol": "ACT",
+        "mcap_b": 0.01,
+        "vol_b": 0.03,
+        "chg_24h": 16.82224,
+        "chg_7d": 2.5785,
+        "chg_30d": 3.2295
+      },
+      {
+        "name": "Fartcoin",
+        "symbol": "FARTCOIN",
+        "mcap_b": 0.05,
+        "vol_b": 0.03,
+        "chg_24h": -21.71904,
+        "chg_7d": -31.1721,
+        "chg_30d": -54.6337
+      },
+      {
+        "name": "ORDI",
+        "symbol": "ORDI",
+        "mcap_b": 0.04,
+        "vol_b": 0.02,
+        "chg_24h": -11.29508,
+        "chg_7d": -18.7807,
+        "chg_30d": -36.3442
+      },
+      {
+        "name": "FLOKI",
+        "symbol": "FLOKI",
+        "mcap_b": 0.13,
+        "vol_b": 0.02,
+        "chg_24h": -5.77897,
+        "chg_7d": -15.8133,
+        "chg_30d": -37.3979
+      },
+      {
+        "name": "BOOK OF MEME",
+        "symbol": "BOME",
+        "mcap_b": 0.03,
+        "vol_b": 0.02,
+        "chg_24h": -14.86615,
+        "chg_7d": -18.0881,
+        "chg_30d": -40.8583
+      },
+      {
+        "name": "Peanut the Squirrel",
+        "symbol": "PNUT",
+        "mcap_b": 0.02,
+        "vol_b": 0.02,
+        "chg_24h": -15.94182,
+        "chg_7d": -17.547,
+        "chg_30d": -39.7811
+      },
+      {
+        "name": "Zerebro",
+        "symbol": "ZEREBRO",
+        "mcap_b": 0.02,
+        "vol_b": 0.02,
+        "chg_24h": 22.47626,
+        "chg_7d": 20.8297,
+        "chg_30d": -2.2832
+      }
+    ],
+    "reddit": [
+      {
+        "ticker": "BTC.X",
+        "name": "Bitcoin",
+        "mentions": 1511,
+        "mentions_24h_ago": 25
+      },
+      {
+        "ticker": "ETH.X",
+        "name": "Ethereum",
+        "mentions": 124,
+        "mentions_24h_ago": 36
+      },
+      {
+        "ticker": "ECC.X",
+        "name": "ECC",
+        "mentions": 86,
+        "mentions_24h_ago": 3
+      },
+      {
+        "ticker": "SHA.X",
+        "name": "Safe Haven",
+        "mentions": 71,
+        "mentions_24h_ago": 0
+      },
+      {
+        "ticker": "MSTR.X",
+        "name": "MicroStrategy tokenized stock FTX",
+        "mentions": 58,
+        "mentions_24h_ago": 1
+      },
+      {
+        "ticker": "FTX.X",
+        "name": "FintruX Network",
+        "mentions": 40,
+        "mentions_24h_ago": 1
+      },
+      {
+        "ticker": "OG.X",
+        "name": "OG Fan Token",
+        "mentions": 32,
+        "mentions_24h_ago": 1
+      },
+      {
+        "ticker": "QC.X",
+        "name": "Qcash",
+        "mentions": 30,
+        "mentions_24h_ago": 1
+      },
+      {
+        "ticker": "IT.X",
+        "name": "IDCM Token",
+        "mentions": 21,
+        "mentions_24h_ago": 1
+      },
+      {
+        "ticker": "GME.X",
+        "name": "GameStop tokenized stock FTX",
+        "mentions": 17,
+        "mentions_24h_ago": 0
+      },
+      {
+        "ticker": "YOU.X",
+        "name": "YOU COIN",
+        "mentions": 15,
+        "mentions_24h_ago": 1
+      },
+      {
+        "ticker": "IQ.X",
+        "name": "Everipedia",
+        "mentions": 15,
+        "mentions_24h_ago": 1
+      },
+      {
+        "ticker": "ANT.X",
+        "name": "Aragon",
+        "mentions": 15,
+        "mentions_24h_ago": 0
+      },
+      {
+        "ticker": "GPT.X",
+        "name": "GoPower",
+        "mentions": 12,
+        "mentions_24h_ago": 0
+      },
+      {
+        "ticker": "BC.X",
+        "name": "Bitcoin Confidential",
+        "mentions": 11,
+        "mentions_24h_ago": 0
+      }
+    ],
+    "reddit_rising": [
+      {
+        "ticker": "BTC.X",
+        "mentions": 1511,
+        "usual": 134.5
+      },
+      {
+        "ticker": "ETH.X",
+        "mentions": 124,
+        "usual": 38.5
+      },
+      {
+        "ticker": "IT.X",
+        "mentions": 21,
+        "usual": 0.8
+      },
+      {
+        "ticker": "MSTR.X",
+        "mentions": 58,
+        "usual": 2.5
+      },
+      {
+        "ticker": "FTX.X",
+        "mentions": 40,
+        "usual": 1.0
+      },
+      {
+        "ticker": "ECC.X",
+        "mentions": 86,
+        "usual": 2.5
+      },
+      {
+        "ticker": "GPT.X",
+        "mentions": 12,
+        "usual": 0.5
+      },
+      {
+        "ticker": "YOU.X",
+        "mentions": 15,
+        "usual": 0.8
+      },
+      {
+        "ticker": "OG.X",
+        "mentions": 32,
+        "usual": 1.8
+      },
+      {
+        "ticker": "IQ.X",
+        "mentions": 15,
+        "usual": 0.5
+      },
+      {
+        "ticker": "GME.X",
+        "mentions": 17,
+        "usual": 0.2
+      },
+      {
+        "ticker": "ANT.X",
+        "mentions": 15,
+        "usual": 0.0
+      },
+      {
+        "ticker": "NOW.X",
+        "mentions": 10,
+        "usual": 0.5
+      },
+      {
+        "ticker": "SHA.X",
+        "mentions": 71,
+        "usual": 2.2
+      },
+      {
+        "ticker": "QC.X",
+        "mentions": 30,
+        "usual": 0.5
+      },
+      {
+        "ticker": "BC.X",
+        "mentions": 11,
+        "usual": 0.0
+      }
+    ],
+    "errors": []
+  },
+  "setups": {
+    "rules": {
+      "band": 0.02,
+      "side": "any",
+      "monthly_sma": 20,
+      "weekly_sma": 200
+    },
+    "all_three": [
+      {
+        "ticker": "SYK",
+        "price": 316.29,
+        "yearly_vwap": 319.55,
+        "vs_vwap": -1.0,
+        "on_vwap": true,
+        "monthly_sma": 342.0,
+        "vs_monthly_sma": -7.5,
+        "under_monthly": true,
+        "weekly_sma": 328.44,
+        "vs_weekly_sma": -3.7,
+        "under_weekly": true,
+        "hits": 3,
+        "m": -6.9
+      },
+      {
+        "ticker": "CI",
+        "price": 273.82,
+        "yearly_vwap": 277.64,
+        "vs_vwap": -1.4,
+        "on_vwap": true,
+        "monthly_sma": 276.72,
+        "vs_monthly_sma": -1.0,
+        "under_monthly": true,
+        "weekly_sma": 287.13,
+        "vs_weekly_sma": -4.6,
+        "under_weekly": true,
+        "hits": 3,
+        "m": -9.8
+      },
+      {
+        "ticker": "AZO",
+        "price": 3145.99,
+        "yearly_vwap": 3198.19,
+        "vs_vwap": -1.6,
+        "on_vwap": true,
+        "monthly_sma": 3490.75,
+        "vs_monthly_sma": -9.9,
+        "under_monthly": true,
+        "weekly_sma": 3149.07,
+        "vs_weekly_sma": -0.1,
+        "under_weekly": true,
+        "hits": 3,
+        "m": -5.4
+      },
+      {
+        "ticker": "CELH",
+        "price": 33.84,
+        "yearly_vwap": 33.3,
+        "vs_vwap": 1.6,
+        "on_vwap": true,
+        "monthly_sma": 40.89,
+        "vs_monthly_sma": -17.2,
+        "under_monthly": true,
+        "weekly_sma": 44.6,
+        "vs_weekly_sma": -24.1,
+        "under_weekly": true,
+        "hits": 3,
+        "m": 10.0
+      },
+      {
+        "ticker": "BX",
+        "price": 121.88,
+        "yearly_vwap": 119.78,
+        "vs_vwap": 1.8,
+        "on_vwap": true,
+        "monthly_sma": 132.02,
+        "vs_monthly_sma": -7.7,
+        "under_monthly": true,
+        "weekly_sma": 122.78,
+        "vs_weekly_sma": -0.7,
+        "under_weekly": true,
+        "hits": 3,
+        "m": -2.9
+      },
+      {
+        "ticker": "PEP",
+        "price": 138.17,
+        "yearly_vwap": 140.88,
+        "vs_vwap": -1.9,
+        "on_vwap": true,
+        "monthly_sma": 138.46,
+        "vs_monthly_sma": -0.2,
+        "under_monthly": true,
+        "weekly_sma": 146.51,
+        "vs_weekly_sma": -5.7,
+        "under_weekly": true,
+        "hits": 3,
+        "m": -1.9
+      }
+    ],
+    "two_of_three": [
+      {
+        "ticker": "PEG",
+        "price": 76.26,
+        "yearly_vwap": 76.39,
+        "vs_vwap": -0.2,
+        "on_vwap": true,
+        "monthly_sma": 78.17,
+        "vs_monthly_sma": -2.4,
+        "under_monthly": true,
+        "weekly_sma": 70.58,
+        "vs_weekly_sma": 8.0,
+        "under_weekly": false,
+        "hits": 2,
+        "m": 4.2
+      },
+      {
+        "ticker": "ORLY",
+        "price": 91.07,
+        "yearly_vwap": 90.53,
+        "vs_vwap": 0.6,
+        "on_vwap": true,
+        "monthly_sma": 93.94,
+        "vs_monthly_sma": -3.1,
+        "under_monthly": true,
+        "weekly_sma": 80.17,
+        "vs_weekly_sma": 13.6,
+        "under_weekly": false,
+        "hits": 2,
+        "m": -1.4
+      },
+      {
+        "ticker": "MLM",
+        "price": 555.99,
+        "yearly_vwap": 561.79,
+        "vs_vwap": -1.0,
+        "on_vwap": true,
+        "monthly_sma": 578.77,
+        "vs_monthly_sma": -3.9,
+        "under_monthly": true,
+        "weekly_sma": 525.4,
+        "vs_weekly_sma": 5.8,
+        "under_weekly": false,
+        "hits": 2,
+        "m": 0.1
+      },
+      {
+        "ticker": "META",
+        "price": 625.7,
+        "yearly_vwap": 632.35,
+        "vs_vwap": -1.1,
+        "on_vwap": true,
+        "monthly_sma": 651.63,
+        "vs_monthly_sma": -4.0,
+        "under_monthly": true,
+        "weekly_sma": 521.69,
+        "vs_weekly_sma": 19.9,
+        "under_weekly": false,
+        "hits": 2,
+        "m": -0.7
+      },
+      {
+        "ticker": "ISRG",
+        "price": 421.63,
+        "yearly_vwap": 430.55,
+        "vs_vwap": -2.1,
+        "on_vwap": false,
+        "monthly_sma": 466.97,
+        "vs_monthly_sma": -9.7,
+        "under_monthly": true,
+        "weekly_sma": 427.38,
+        "vs_weekly_sma": -1.3,
+        "under_weekly": true,
+        "hits": 2,
+        "m": -12.5
+      },
+      {
+        "ticker": "ABT",
+        "price": 103.81,
+        "yearly_vwap": 100.49,
+        "vs_vwap": 3.3,
+        "on_vwap": false,
+        "monthly_sma": 111.29,
+        "vs_monthly_sma": -6.7,
+        "under_monthly": true,
+        "weekly_sma": 107.88,
+        "vs_weekly_sma": -3.8,
+        "under_weekly": true,
+        "hits": 2,
+        "m": -10.1
+      },
+      {
+        "ticker": "CMCSA",
+        "price": 24.45,
+        "yearly_vwap": 25.34,
+        "vs_vwap": -3.5,
+        "on_vwap": false,
+        "monthly_sma": 26.39,
+        "vs_monthly_sma": -7.4,
+        "under_monthly": true,
+        "weekly_sma": 30.83,
+        "vs_weekly_sma": -20.7,
+        "under_weekly": true,
+        "hits": 2,
+        "m": -1.6
+      },
+      {
+        "ticker": "CHTR",
+        "price": 150.29,
+        "yearly_vwap": 155.94,
+        "vs_vwap": -3.6,
+        "on_vwap": false,
+        "monthly_sma": 209.31,
+        "vs_monthly_sma": -28.2,
+        "under_monthly": true,
+        "weekly_sma": 296.61,
+        "vs_weekly_sma": -49.3,
+        "under_weekly": true,
+        "hits": 2,
+        "m": 25.0
+      },
+      {
+        "ticker": "KKR",
+        "price": 94.77,
+        "yearly_vwap": 98.36,
+        "vs_vwap": -3.6,
+        "on_vwap": false,
+        "monthly_sma": 109.95,
+        "vs_monthly_sma": -13.8,
+        "under_monthly": true,
+        "weekly_sma": 101.0,
+        "vs_weekly_sma": -6.2,
+        "under_weekly": true,
+        "hits": 2,
+        "m": -6.3
+      },
+      {
+        "ticker": "NTDOY",
+        "price": 13.47,
+        "yearly_vwap": 12.94,
+        "vs_vwap": 4.1,
+        "on_vwap": false,
+        "monthly_sma": 16.25,
+        "vs_monthly_sma": -17.1,
+        "under_monthly": true,
+        "weekly_sma": 14.37,
+        "vs_weekly_sma": -6.3,
+        "under_weekly": true,
+        "hits": 2,
+        "m": -2.1
+      },
+      {
+        "ticker": "VICI",
+        "price": 24.68,
+        "yearly_vwap": 26.0,
+        "vs_vwap": -5.1,
+        "on_vwap": false,
+        "monthly_sma": 27.15,
+        "vs_monthly_sma": -9.1,
+        "under_monthly": true,
+        "weekly_sma": 26.78,
+        "vs_weekly_sma": -7.9,
+        "under_weekly": true,
+        "hits": 2,
+        "m": -2.3
+      },
+      {
+        "ticker": "NVO",
+        "price": 41.23,
+        "yearly_vwap": 43.51,
+        "vs_vwap": -5.2,
+        "on_vwap": false,
+        "monthly_sma": 47.03,
+        "vs_monthly_sma": -12.3,
+        "under_monthly": true,
+        "weekly_sma": 74.86,
+        "vs_weekly_sma": -44.9,
+        "under_weekly": true,
+        "hits": 2,
+        "m": -2.3
+      },
+      {
+        "ticker": "PCG",
+        "price": 14.57,
+        "yearly_vwap": 15.44,
+        "vs_vwap": -5.6,
+        "on_vwap": false,
+        "monthly_sma": 15.38,
+        "vs_monthly_sma": -5.2,
+        "under_monthly": true,
+        "weekly_sma": 16.52,
+        "vs_weekly_sma": -11.8,
+        "under_weekly": true,
+        "hits": 2,
+        "m": 8.7
+      },
+      {
+        "ticker": "CARR",
+        "price": 56.04,
+        "yearly_vwap": 59.97,
+        "vs_vwap": -6.6,
+        "on_vwap": false,
+        "monthly_sma": 60.73,
+        "vs_monthly_sma": -7.7,
+        "under_monthly": true,
+        "weekly_sma": 58.92,
+        "vs_weekly_sma": -4.9,
+        "under_weekly": true,
+        "hits": 2,
+        "m": 0.7
+      },
+      {
+        "ticker": "GIS",
+        "price": 33.51,
+        "yearly_vwap": 36.04,
+        "vs_vwap": -7.0,
+        "on_vwap": false,
+        "monthly_sma": 39.86,
+        "vs_monthly_sma": -15.9,
+        "under_monthly": true,
+        "weekly_sma": 52.09,
+        "vs_weekly_sma": -35.7,
+        "under_weekly": true,
+        "hits": 2,
+        "m": -6.5
+      }
+    ],
+    "scanned": 291
+  },
+  "wealth_builder": {
+    "full": [
+      {
+        "ticker": "SYK",
+        "name": "Stryker Corporation",
+        "price": 316.29,
+        "under_monthly": true,
+        "vs_monthly": -7.5,
+        "under_weekly": true,
+        "vs_weekly": -3.7,
+        "daily_20_rising_above_200": true,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 120,
+        "cash_b": 3.3,
+        "debt_b": 15.4,
+        "fcf_b": 3.7,
+        "rev_growth": 7.6,
+        "analyst": 1.86667,
+        "on_watch": false,
+        "m": -6.9
+      },
+      {
+        "ticker": "ISRG",
+        "name": "Intuitive Surgical, Inc.",
+        "price": 421.63,
+        "under_monthly": true,
+        "vs_monthly": -9.7,
+        "under_weekly": true,
+        "vs_weekly": -1.3,
+        "daily_20_rising_above_200": false,
+        "money_score": 6,
+        "missing": [],
+        "mcap_b": 146,
+        "cash_b": 4.0,
+        "debt_b": 0.0,
+        "fcf_b": 3.4,
+        "rev_growth": 21.7,
+        "analyst": 1.71429,
+        "on_watch": false,
+        "m": -12.5
+      },
+      {
+        "ticker": "ONON",
+        "name": "On Holding AG",
+        "price": 31.01,
+        "under_monthly": true,
+        "vs_monthly": -22.7,
+        "under_weekly": true,
+        "vs_weekly": -20.5,
+        "daily_20_rising_above_200": false,
+        "money_score": 6,
+        "missing": [],
+        "mcap_b": 10,
+        "cash_b": 1.3,
+        "debt_b": 0.7,
+        "fcf_b": 0.1,
+        "rev_growth": 17.2,
+        "analyst": 1.6875,
+        "on_watch": false,
+        "m": -19.7
+      },
+      {
+        "ticker": "PINS",
+        "name": "Pinterest, Inc.",
+        "price": 20.84,
+        "under_monthly": true,
+        "vs_monthly": -17.1,
+        "under_weekly": true,
+        "vs_weekly": -28.3,
+        "daily_20_rising_above_200": false,
+        "money_score": 6,
+        "missing": [],
+        "mcap_b": 12,
+        "cash_b": 1.5,
+        "debt_b": 1.2,
+        "fcf_b": 1.2,
+        "rev_growth": 11.9,
+        "analyst": 2.05263,
+        "on_watch": false,
+        "m": -1.8
+      },
+      {
+        "ticker": "SYM",
+        "name": "Symbotic Inc.",
+        "price": 39.3,
+        "under_monthly": true,
+        "vs_monthly": -21.5,
+        "under_weekly": true,
+        "vs_weekly": -1.7,
+        "daily_20_rising_above_200": false,
+        "money_score": 6,
+        "missing": [],
+        "mcap_b": 24,
+        "cash_b": 2.0,
+        "debt_b": 0.0,
+        "fcf_b": 0.4,
+        "rev_growth": 25.7,
+        "analyst": 2.27778,
+        "on_watch": false,
+        "m": 4.8
+      },
+      {
+        "ticker": "NFLX",
+        "name": "Netflix, Inc.",
+        "price": 57.98,
+        "under_monthly": true,
+        "vs_monthly": -37.5,
+        "under_weekly": true,
+        "vs_weekly": -22.5,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 238,
+        "cash_b": 8.2,
+        "debt_b": 17.5,
+        "fcf_b": 25.5,
+        "rev_growth": 11.8,
+        "analyst": 1.92157,
+        "on_watch": true,
+        "m": -12.7
+      },
+      {
+        "ticker": "CRM",
+        "name": "Salesforce, Inc.",
+        "price": 180.23,
+        "under_monthly": true,
+        "vs_monthly": -18.3,
+        "under_weekly": true,
+        "vs_weekly": -24.7,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 143,
+        "cash_b": 7.3,
+        "debt_b": 42.3,
+        "fcf_b": 17.2,
+        "rev_growth": 13.4,
+        "analyst": 1.69091,
+        "on_watch": true,
+        "m": -20.6
+      },
+      {
+        "ticker": "UBER",
+        "name": "Uber Technologies, Inc.",
+        "price": 64.56,
+        "under_monthly": true,
+        "vs_monthly": -18.1,
+        "under_weekly": true,
+        "vs_weekly": -5.6,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 132,
+        "cash_b": 10.1,
+        "debt_b": 17.7,
+        "fcf_b": 7.4,
+        "rev_growth": 9.6,
+        "analyst": 1.58,
+        "on_watch": true,
+        "m": -7.6
+      },
+      {
+        "ticker": "COIN",
+        "name": "Coinbase Global, Inc.",
+        "price": 91.32,
+        "under_monthly": true,
+        "vs_monthly": -58.4,
+        "under_weekly": true,
+        "vs_weekly": -52.1,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "revenue growing"
+        ],
+        "mcap_b": 24,
+        "cash_b": 8.8,
+        "debt_b": 6.9,
+        "fcf_b": 3.7,
+        "rev_growth": -34.2,
+        "analyst": 1.87179,
+        "on_watch": true,
+        "m": -39.7
+      },
+      {
+        "ticker": "ABT",
+        "name": "Abbott Laboratories",
+        "price": 103.81,
+        "under_monthly": true,
+        "vs_monthly": -6.7,
+        "under_weekly": true,
+        "vs_weekly": -3.8,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 180,
+        "cash_b": 4.3,
+        "debt_b": 31.4,
+        "fcf_b": 6.1,
+        "rev_growth": 14.5,
+        "analyst": 1.53571,
+        "on_watch": false,
+        "m": -10.1
+      },
+      {
+        "ticker": "AZO",
+        "name": "AutoZone, Inc.",
+        "price": 3145.99,
+        "under_monthly": true,
+        "vs_monthly": -9.9,
+        "under_weekly": true,
+        "vs_weekly": -0.1,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 51,
+        "cash_b": 0.3,
+        "debt_b": 13.2,
+        "fcf_b": 1.2,
+        "rev_growth": 5.6,
+        "analyst": 1.53571,
+        "on_watch": false,
+        "m": -5.4
+      },
+      {
+        "ticker": "BA",
+        "name": "Boeing Company (The)",
+        "price": 169.49,
+        "under_monthly": true,
+        "vs_monthly": -18.4,
+        "under_weekly": true,
+        "vs_weekly": -15.2,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 134,
+        "cash_b": 20.7,
+        "debt_b": 48.5,
+        "fcf_b": 4.7,
+        "rev_growth": 3.9,
+        "analyst": 1.39286,
+        "on_watch": false,
+        "m": -4.2
+      },
+      {
+        "ticker": "BSX",
+        "name": "Boston Scientific Corporation",
+        "price": 44.97,
+        "under_monthly": true,
+        "vs_monthly": -38.8,
+        "under_weekly": true,
+        "vs_weekly": -37.7,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 65,
+        "cash_b": 0.6,
+        "debt_b": 12.0,
+        "fcf_b": 2.5,
+        "rev_growth": 1.4,
+        "analyst": 1.90323,
+        "on_watch": false,
+        "m": -1.9
+      },
+      {
+        "ticker": "CARR",
+        "name": "Carrier Global Corporation",
+        "price": 56.04,
+        "under_monthly": true,
+        "vs_monthly": -7.7,
+        "under_weekly": true,
+        "vs_weekly": -4.9,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 46,
+        "cash_b": 1.4,
+        "debt_b": 11.9,
+        "fcf_b": 1.9,
+        "rev_growth": 12.3,
+        "analyst": 2.03846,
+        "on_watch": false,
+        "m": 0.7
+      },
+      {
+        "ticker": "CI",
+        "name": "The Cigna Group",
+        "price": 273.82,
+        "under_monthly": true,
+        "vs_monthly": -1.0,
+        "under_weekly": true,
+        "vs_weekly": -4.6,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 72,
+        "cash_b": 7.3,
+        "debt_b": 31.1,
+        "fcf_b": 8.2,
+        "rev_growth": 5.6,
+        "analyst": 1.75,
+        "on_watch": false,
+        "m": -9.8
+      },
+      {
+        "ticker": "DECK",
+        "name": "Deckers Outdoor Corporation",
+        "price": 80.31,
+        "under_monthly": true,
+        "vs_monthly": -18.4,
+        "under_weekly": true,
+        "vs_weekly": -30.9,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "analysts like it"
+        ],
+        "mcap_b": 11,
+        "cash_b": 1.2,
+        "debt_b": 0.5,
+        "fcf_b": 0.8,
+        "rev_growth": 3.5,
+        "analyst": null,
+        "on_watch": false,
+        "m": -9.9
+      },
+      {
+        "ticker": "INTU",
+        "name": "Intuit Inc.",
+        "price": 276.65,
+        "under_monthly": true,
+        "vs_monthly": -42.9,
+        "under_weekly": true,
+        "vs_weekly": -48.0,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 73,
+        "cash_b": 5.3,
+        "debt_b": 7.7,
+        "fcf_b": 6.9,
+        "rev_growth": 12.1,
+        "analyst": 2.14286,
+        "on_watch": false,
+        "m": -22.4
+      },
+      {
+        "ticker": "NOW",
+        "name": "ServiceNow, Inc.",
+        "price": 84.46,
+        "under_monthly": true,
+        "vs_monthly": -39.2,
+        "under_weekly": true,
+        "vs_weekly": -41.7,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 88,
+        "cash_b": 4.6,
+        "debt_b": 8.4,
+        "fcf_b": 5.8,
+        "rev_growth": 20.5,
+        "analyst": 1.44898,
+        "on_watch": false,
+        "m": -22.4
+      },
+      {
+        "ticker": "PDD",
+        "name": "PDD Holdings Inc.",
+        "price": 83.94,
+        "under_monthly": true,
+        "vs_monthly": -16.1,
+        "under_weekly": true,
+        "vs_weekly": -21.4,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "big institutions own it"
+        ],
+        "mcap_b": 119,
+        "cash_b": 455.4,
+        "debt_b": 4.8,
+        "fcf_b": 55.1,
+        "rev_growth": 0.1,
+        "analyst": 1.73529,
+        "on_watch": false,
+        "m": 2.2
+      },
+      {
+        "ticker": "VICI",
+        "name": "VICI Properties Inc.",
+        "price": 24.68,
+        "under_monthly": true,
+        "vs_monthly": -9.1,
+        "under_weekly": true,
+        "vs_weekly": -7.9,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 27,
+        "cash_b": 0.3,
+        "debt_b": 17.8,
+        "fcf_b": 0.4,
+        "rev_growth": 5.8,
+        "analyst": 1.88,
+        "on_watch": false,
+        "m": -2.3
+      },
+      {
+        "ticker": "ADBE",
+        "name": "Adobe Inc.",
+        "price": 218.6,
+        "under_monthly": true,
+        "vs_monthly": -25.5,
+        "under_weekly": true,
+        "vs_weekly": -46.5,
+        "daily_20_rising_above_200": false,
+        "money_score": 4,
+        "missing": [
+          "net cash or little debt",
+          "analysts like it"
+        ],
+        "mcap_b": 85,
+        "cash_b": 5.6,
+        "debt_b": 6.8,
+        "fcf_b": 9.3,
+        "rev_growth": 12.9,
+        "analyst": 2.97436,
+        "on_watch": true,
+        "m": -12.0
+      },
+      {
+        "ticker": "BKNG",
+        "name": "Booking Holdings Inc. Common St",
+        "price": 150.5,
+        "under_monthly": true,
+        "vs_monthly": -19.9,
+        "under_weekly": true,
+        "vs_weekly": -7.6,
+        "daily_20_rising_above_200": false,
+        "money_score": 4,
+        "missing": [
+          "net cash or little debt",
+          "revenue growing"
+        ],
+        "mcap_b": 112,
+        "cash_b": 15.8,
+        "debt_b": 20.8,
+        "fcf_b": 7.6,
+        "rev_growth": -1.3,
+        "analyst": 1.55556,
+        "on_watch": false,
+        "m": -12.0
+      },
+      {
+        "ticker": "CHTR",
+        "name": "Charter Communications, Inc.",
+        "price": 150.29,
+        "under_monthly": true,
+        "vs_monthly": -28.2,
+        "under_weekly": true,
+        "vs_weekly": -49.3,
+        "daily_20_rising_above_200": false,
+        "money_score": 4,
+        "missing": [
+          "net cash or little debt",
+          "analysts like it"
+        ],
+        "mcap_b": 27,
+        "cash_b": 0.6,
+        "debt_b": 109.9,
+        "fcf_b": 3.2,
+        "rev_growth": 9.1,
+        "analyst": 3.04762,
+        "on_watch": false,
+        "m": 25.0
+      },
+      {
+        "ticker": "PEP",
+        "name": "Pepsico, Inc.",
+        "price": 138.17,
+        "under_monthly": true,
+        "vs_monthly": -0.2,
+        "under_weekly": true,
+        "vs_weekly": -5.7,
+        "daily_20_rising_above_200": false,
+        "money_score": 4,
+        "missing": [
+          "net cash or little debt",
+          "analysts like it"
+        ],
+        "mcap_b": 188,
+        "cash_b": 11.2,
+        "debt_b": 51.9,
+        "fcf_b": 9.0,
+        "rev_growth": 5.6,
+        "analyst": 2.76,
+        "on_watch": false,
+        "m": -1.9
+      },
+      {
+        "ticker": "TMUS",
+        "name": "T-Mobile US, Inc.",
+        "price": 168.17,
+        "under_monthly": true,
+        "vs_monthly": -14.6,
+        "under_weekly": true,
+        "vs_weekly": -7.8,
+        "daily_20_rising_above_200": false,
+        "money_score": 4,
+        "missing": [
+          "net cash or little debt",
+          "big institutions own it"
+        ],
+        "mcap_b": 178,
+        "cash_b": 5.6,
+        "debt_b": 119.0,
+        "fcf_b": 16.4,
+        "rev_growth": 7.4,
+        "analyst": 1.67857,
+        "on_watch": false,
+        "m": 6.4
+      },
+      {
+        "ticker": "XYL",
+        "name": "Xylem Inc.",
+        "price": 100.37,
+        "under_monthly": true,
+        "vs_monthly": -17.6,
+        "under_weekly": true,
+        "vs_weekly": -14.5,
+        "daily_20_rising_above_200": false,
+        "money_score": 4,
+        "missing": [
+          "net cash or little debt",
+          "revenue growing"
+        ],
+        "mcap_b": 23,
+        "cash_b": 0.7,
+        "debt_b": 3.0,
+        "fcf_b": 1.2,
+        "rev_growth": -3.0,
+        "analyst": 2.04762,
+        "on_watch": false,
+        "m": -0.2
+      }
+    ],
+    "one_timeframe": [
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA Corporation",
+        "price": 138.81,
+        "under_monthly": true,
+        "vs_monthly": -24.7,
+        "under_weekly": false,
+        "vs_weekly": 11.1,
+        "daily_20_rising_above_200": false,
+        "money_score": 6,
+        "missing": [],
+        "mcap_b": 3352,
+        "cash_b": 97.7,
+        "debt_b": 38.1,
+        "fcf_b": 99.2,
+        "rev_growth": 103.2,
+        "analyst": 1.66667,
+        "on_watch": true,
+        "m": -30.5
+      },
+      {
+        "ticker": "AMAT",
+        "name": "Applied Materials, Inc.",
+        "price": 321.6,
+        "under_monthly": true,
+        "vs_monthly": -4.4,
+        "under_weekly": false,
+        "vs_weekly": 38.3,
+        "daily_20_rising_above_200": false,
+        "money_score": 6,
+        "missing": [],
+        "mcap_b": 255,
+        "cash_b": 9.3,
+        "debt_b": 6.5,
+        "fcf_b": 2.5,
+        "rev_growth": 53.1,
+        "analyst": 1.45,
+        "on_watch": false,
+        "m": -12.8
+      },
+      {
+        "ticker": "LRCX",
+        "name": "Lam Research Corporation",
+        "price": 196.5,
+        "under_monthly": true,
+        "vs_monthly": -6.9,
+        "under_weekly": false,
+        "vs_weekly": 52.2,
+        "daily_20_rising_above_200": false,
+        "money_score": 6,
+        "missing": [],
+        "mcap_b": 245,
+        "cash_b": 7.4,
+        "debt_b": 3.7,
+        "fcf_b": 4.5,
+        "rev_growth": 54.4,
+        "analyst": 1.38235,
+        "on_watch": false,
+        "m": -11.1
+      },
+      {
+        "ticker": "RBLX",
+        "name": "Roblox Corporation",
+        "price": 59.74,
+        "under_monthly": true,
+        "vs_monthly": -20.8,
+        "under_weekly": false,
+        "vs_weekly": 5.1,
+        "daily_20_rising_above_200": true,
+        "money_score": 6,
+        "missing": [],
+        "mcap_b": 43,
+        "cash_b": 3.2,
+        "debt_b": 1.9,
+        "fcf_b": 1.7,
+        "rev_growth": 15.6,
+        "analyst": 2.34286,
+        "on_watch": false,
+        "m": 21.2
+      },
+      {
+        "ticker": "RDDT",
+        "name": "Reddit, Inc.",
+        "price": 97.39,
+        "under_monthly": true,
+        "vs_monthly": -39.3,
+        "under_weekly": false,
+        "vs_weekly": null,
+        "daily_20_rising_above_200": false,
+        "money_score": 6,
+        "missing": [],
+        "mcap_b": 19,
+        "cash_b": 3.0,
+        "debt_b": 0.0,
+        "fcf_b": 0.8,
+        "rev_growth": 53.0,
+        "analyst": 2.21875,
+        "on_watch": false,
+        "m": -4.4
+      },
+      {
+        "ticker": "TER",
+        "name": "Teradyne, Inc.",
+        "price": 235.6,
+        "under_monthly": true,
+        "vs_monthly": -5.9,
+        "under_weekly": false,
+        "vs_weekly": 42.2,
+        "daily_20_rising_above_200": false,
+        "money_score": 6,
+        "missing": [],
+        "mcap_b": 37,
+        "cash_b": 0.5,
+        "debt_b": 0.1,
+        "fcf_b": 0.6,
+        "rev_growth": 69.8,
+        "analyst": 1.55556,
+        "on_watch": false,
+        "m": -6.1
+      },
+      {
+        "ticker": "VRT",
+        "name": "Vertiv Holdings, LLC",
+        "price": 191.54,
+        "under_monthly": true,
+        "vs_monthly": -9.1,
+        "under_weekly": false,
+        "vs_weekly": 52.3,
+        "daily_20_rising_above_200": false,
+        "money_score": 6,
+        "missing": [],
+        "mcap_b": 74,
+        "cash_b": 3.7,
+        "debt_b": 3.4,
+        "fcf_b": 3.0,
+        "rev_growth": 61.2,
+        "analyst": 1.4375,
+        "on_watch": false,
+        "m": -6.8
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet Inc.",
+        "price": 285.39,
+        "under_monthly": true,
+        "vs_monthly": -2.6,
+        "under_weekly": false,
+        "vs_weekly": 38.3,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "free cash flow positive"
+        ],
+        "mcap_b": 3509,
+        "cash_b": 265.1,
+        "debt_b": 150.3,
+        "fcf_b": -1.2,
+        "rev_growth": 24.7,
+        "analyst": 1.38983,
+        "on_watch": true,
+        "m": -1.2
+      },
+      {
+        "ticker": "META",
+        "name": "Meta Platforms, Inc.",
+        "price": 625.7,
+        "under_monthly": true,
+        "vs_monthly": -4.0,
+        "under_weekly": false,
+        "vs_weekly": 19.9,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 1599,
+        "cash_b": 82.4,
+        "debt_b": 114.8,
+        "fcf_b": 16.8,
+        "rev_growth": 26.1,
+        "analyst": 1.40323,
+        "on_watch": true,
+        "m": -0.7
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft Corporation",
+        "price": 450.0,
+        "under_monthly": true,
+        "vs_monthly": -3.4,
+        "under_weekly": false,
+        "vs_weekly": 10.0,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 3342,
+        "cash_b": 64.5,
+        "debt_b": 133.9,
+        "fcf_b": 3.0,
+        "rev_growth": 18.8,
+        "analyst": 1.34483,
+        "on_watch": true,
+        "m": -18.9
+      },
+      {
+        "ticker": "HOOD",
+        "name": "Robinhood Markets, Inc.",
+        "price": 69.06,
+        "under_monthly": true,
+        "vs_monthly": -28.7,
+        "under_weekly": false,
+        "vs_weekly": 30.6,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "free cash flow positive"
+        ],
+        "mcap_b": 62,
+        "cash_b": 24.8,
+        "debt_b": 22.6,
+        "fcf_b": 0.0,
+        "rev_growth": 11.8,
+        "analyst": 1.66667,
+        "on_watch": true,
+        "m": -21.0
+      },
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom Inc.",
+        "price": 317.18,
+        "under_monthly": true,
+        "vs_monthly": -6.8,
+        "under_weekly": false,
+        "vs_weekly": 47.2,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 1514,
+        "cash_b": 24.0,
+        "debt_b": 59.4,
+        "fcf_b": 30.6,
+        "rev_growth": 85.5,
+        "analyst": 1.28,
+        "on_watch": true,
+        "m": -2.6
+      },
+      {
+        "ticker": "ACN",
+        "name": "Accenture plc",
+        "price": 256.63,
+        "under_monthly": false,
+        "vs_monthly": 13.7,
+        "under_weekly": true,
+        "vs_weekly": -6.0,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 152,
+        "cash_b": 12.8,
+        "debt_b": 13.4,
+        "fcf_b": 10.7,
+        "rev_growth": 6.2,
+        "analyst": 2.28571,
+        "on_watch": false,
+        "m": -2.9
+      },
+      {
+        "ticker": "ARM",
+        "name": "Arm Holdings plc",
+        "price": 161.39,
+        "under_monthly": true,
+        "vs_monthly": -13.6,
+        "under_weekly": false,
+        "vs_weekly": null,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "analysts like it"
+        ],
+        "mcap_b": 173,
+        "cash_b": 3.6,
+        "debt_b": 0.5,
+        "fcf_b": 1.1,
+        "rev_growth": 27.1,
+        "analyst": null,
+        "on_watch": false,
+        "m": -15.9
+      },
+      {
+        "ticker": "BAC",
+        "name": "Bank of America Corporation",
+        "price": 46.8,
+        "under_monthly": true,
+        "vs_monthly": -8.3,
+        "under_weekly": false,
+        "vs_weekly": 14.3,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "free cash flow positive"
+        ],
+        "mcap_b": 323,
+        "cash_b": 820.7,
+        "debt_b": 759.2,
+        "fcf_b": 0.0,
+        "rev_growth": 3.4,
+        "analyst": 1.57692,
+        "on_watch": false,
+        "m": -8.7
+      }
+    ],
+    "watch_status": [
+      {
+        "ticker": "AAPL",
+        "name": "Apple Inc.",
+        "price": 345.87,
+        "under_monthly": false,
+        "vs_monthly": 24.4,
+        "under_weekly": false,
+        "vs_weekly": 51.9,
+        "daily_20_rising_above_200": true,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 5026,
+        "cash_b": 56.7,
+        "debt_b": 94.5,
+        "fcf_b": 105.7,
+        "rev_growth": 11.7,
+        "analyst": 2.15909,
+        "on_watch": true,
+        "m": -1.0
+      },
+      {
+        "ticker": "ABNB",
+        "name": "Airbnb, Inc.",
+        "price": 180.46,
+        "under_monthly": false,
+        "vs_monthly": 26.6,
+        "under_weekly": false,
+        "vs_weekly": 31.9,
+        "daily_20_rising_above_200": true,
+        "money_score": 6,
+        "missing": [],
+        "mcap_b": 108,
+        "cash_b": 12.6,
+        "debt_b": 2.5,
+        "fcf_b": 3.2,
+        "rev_growth": 18.9,
+        "analyst": 1.88372,
+        "on_watch": true,
+        "m": 2.3
+      },
+      {
+        "ticker": "ADBE",
+        "name": "Adobe Inc.",
+        "price": 218.6,
+        "under_monthly": true,
+        "vs_monthly": -25.5,
+        "under_weekly": true,
+        "vs_weekly": -46.5,
+        "daily_20_rising_above_200": false,
+        "money_score": 4,
+        "missing": [
+          "net cash or little debt",
+          "analysts like it"
+        ],
+        "mcap_b": 85,
+        "cash_b": 5.6,
+        "debt_b": 6.8,
+        "fcf_b": 9.3,
+        "rev_growth": 12.9,
+        "analyst": 2.97436,
+        "on_watch": true,
+        "m": -12.0
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "price": 451.14,
+        "under_monthly": false,
+        "vs_monthly": 39.3,
+        "under_weekly": false,
+        "vs_weekly": 120.4,
+        "daily_20_rising_above_200": false,
+        "money_score": 6,
+        "missing": [],
+        "mcap_b": 747,
+        "cash_b": 15.8,
+        "debt_b": 9.2,
+        "fcf_b": 7.4,
+        "rev_growth": 44.7,
+        "analyst": 1.33333,
+        "on_watch": true,
+        "m": -7.7
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon.com, Inc.",
+        "price": 254.52,
+        "under_monthly": false,
+        "vs_monthly": 6.5,
+        "under_weekly": false,
+        "vs_weekly": 31.4,
+        "daily_20_rising_above_200": true,
+        "money_score": 4,
+        "missing": [
+          "net cash or little debt",
+          "free cash flow positive"
+        ],
+        "mcap_b": 2752,
+        "cash_b": 114.2,
+        "debt_b": 304.8,
+        "fcf_b": -34.7,
+        "rev_growth": 12.1,
+        "analyst": 1.32258,
+        "on_watch": true,
+        "m": -4.3
+      },
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom Inc.",
+        "price": 317.18,
+        "under_monthly": true,
+        "vs_monthly": -6.8,
+        "under_weekly": false,
+        "vs_weekly": 47.2,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 1514,
+        "cash_b": 24.0,
+        "debt_b": 59.4,
+        "fcf_b": 30.6,
+        "rev_growth": 85.5,
+        "analyst": 1.28,
+        "on_watch": true,
+        "m": -2.6
+      },
+      {
+        "ticker": "COIN",
+        "name": "Coinbase Global, Inc.",
+        "price": 91.32,
+        "under_monthly": true,
+        "vs_monthly": -58.4,
+        "under_weekly": true,
+        "vs_weekly": -52.1,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "revenue growing"
+        ],
+        "mcap_b": 24,
+        "cash_b": 8.8,
+        "debt_b": 6.9,
+        "fcf_b": 3.7,
+        "rev_growth": -34.2,
+        "analyst": 1.87179,
+        "on_watch": true,
+        "m": -39.7
+      },
+      {
+        "ticker": "CRM",
+        "name": "Salesforce, Inc.",
+        "price": 180.23,
+        "under_monthly": true,
+        "vs_monthly": -18.3,
+        "under_weekly": true,
+        "vs_weekly": -24.7,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 143,
+        "cash_b": 7.3,
+        "debt_b": 42.3,
+        "fcf_b": 17.2,
+        "rev_growth": 13.4,
+        "analyst": 1.69091,
+        "on_watch": true,
+        "m": -20.6
+      },
+      {
+        "ticker": "DIS",
+        "name": "Walt Disney Company (The)",
+        "price": 130.03,
+        "under_monthly": false,
+        "vs_monthly": 18.3,
+        "under_weekly": false,
+        "vs_weekly": 29.2,
+        "daily_20_rising_above_200": true,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 222,
+        "cash_b": 6.7,
+        "debt_b": 47.9,
+        "fcf_b": 7.5,
+        "rev_growth": 15.5,
+        "analyst": 1.5625,
+        "on_watch": true,
+        "m": 9.3
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet Inc.",
+        "price": 285.39,
+        "under_monthly": true,
+        "vs_monthly": -2.6,
+        "under_weekly": false,
+        "vs_weekly": 38.3,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "free cash flow positive"
+        ],
+        "mcap_b": 3509,
+        "cash_b": 265.1,
+        "debt_b": 150.3,
+        "fcf_b": -1.2,
+        "rev_growth": 24.7,
+        "analyst": 1.38983,
+        "on_watch": true,
+        "m": -1.2
+      },
+      {
+        "ticker": "HOOD",
+        "name": "Robinhood Markets, Inc.",
+        "price": 69.06,
+        "under_monthly": true,
+        "vs_monthly": -28.7,
+        "under_weekly": false,
+        "vs_weekly": 30.6,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "free cash flow positive"
+        ],
+        "mcap_b": 62,
+        "cash_b": 24.8,
+        "debt_b": 22.6,
+        "fcf_b": 0.0,
+        "rev_growth": 11.8,
+        "analyst": 1.66667,
+        "on_watch": true,
+        "m": -21.0
+      },
+      {
+        "ticker": "LLY",
+        "name": "Eli Lilly and Company",
+        "price": 1424.07,
+        "under_monthly": false,
+        "vs_monthly": 38.1,
+        "under_weekly": false,
+        "vs_weekly": 77.0,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 1268,
+        "cash_b": 4.9,
+        "debt_b": 49.5,
+        "fcf_b": 9.3,
+        "rev_growth": 38.6,
+        "analyst": 1.64516,
+        "on_watch": true,
+        "m": 0.6
+      },
+      {
+        "ticker": "META",
+        "name": "Meta Platforms, Inc.",
+        "price": 625.7,
+        "under_monthly": true,
+        "vs_monthly": -4.0,
+        "under_weekly": false,
+        "vs_weekly": 19.9,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 1599,
+        "cash_b": 82.4,
+        "debt_b": 114.8,
+        "fcf_b": 16.8,
+        "rev_growth": 26.1,
+        "analyst": 1.40323,
+        "on_watch": true,
+        "m": -0.7
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft Corporation",
+        "price": 450.0,
+        "under_monthly": true,
+        "vs_monthly": -3.4,
+        "under_weekly": false,
+        "vs_weekly": 10.0,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 3342,
+        "cash_b": 64.5,
+        "debt_b": 133.9,
+        "fcf_b": 3.0,
+        "rev_growth": 18.8,
+        "analyst": 1.34483,
+        "on_watch": true,
+        "m": -18.9
+      },
+      {
+        "ticker": "NFLX",
+        "name": "Netflix, Inc.",
+        "price": 57.98,
+        "under_monthly": true,
+        "vs_monthly": -37.5,
+        "under_weekly": true,
+        "vs_weekly": -22.5,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 238,
+        "cash_b": 8.2,
+        "debt_b": 17.5,
+        "fcf_b": 25.5,
+        "rev_growth": 11.8,
+        "analyst": 1.92157,
+        "on_watch": true,
+        "m": -12.7
+      },
+      {
+        "ticker": "NKE",
+        "name": "Nike, Inc.",
+        "price": 34.74,
+        "under_monthly": true,
+        "vs_monthly": -33.4,
+        "under_weekly": true,
+        "vs_weekly": -52.4,
+        "daily_20_rising_above_200": false,
+        "money_score": 3,
+        "missing": [
+          "net cash or little debt",
+          "revenue growing",
+          "analysts like it"
+        ],
+        "mcap_b": 52,
+        "cash_b": 8.4,
+        "debt_b": 11.1,
+        "fcf_b": 1.8,
+        "rev_growth": -4.3,
+        "analyst": 2.93182,
+        "on_watch": true,
+        "m": -13.2
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA Corporation",
+        "price": 138.81,
+        "under_monthly": true,
+        "vs_monthly": -24.7,
+        "under_weekly": false,
+        "vs_weekly": 11.1,
+        "daily_20_rising_above_200": false,
+        "money_score": 6,
+        "missing": [],
+        "mcap_b": 3352,
+        "cash_b": 97.7,
+        "debt_b": 38.1,
+        "fcf_b": 99.2,
+        "rev_growth": 103.2,
+        "analyst": 1.66667,
+        "on_watch": true,
+        "m": -30.5
+      },
+      {
+        "ticker": "NVO",
+        "name": "Novo Nordisk A/S",
+        "price": 41.23,
+        "under_monthly": true,
+        "vs_monthly": -12.3,
+        "under_weekly": true,
+        "vs_weekly": -44.9,
+        "daily_20_rising_above_200": false,
+        "money_score": 3,
+        "missing": [
+          "net cash or little debt",
+          "analysts like it",
+          "big institutions own it"
+        ],
+        "mcap_b": 182,
+        "cash_b": 46.4,
+        "debt_b": 134.5,
+        "fcf_b": 32.7,
+        "rev_growth": 5.6,
+        "analyst": 2.85714,
+        "on_watch": true,
+        "m": -2.3
+      },
+      {
+        "ticker": "PLTR",
+        "name": "Palantir Technologies Inc.",
+        "price": 177.92,
+        "under_monthly": false,
+        "vs_monthly": 11.8,
+        "under_weekly": false,
+        "vs_weekly": 107.9,
+        "daily_20_rising_above_200": true,
+        "money_score": 6,
+        "missing": [],
+        "mcap_b": 429,
+        "cash_b": 10.6,
+        "debt_b": 0.2,
+        "fcf_b": 2.7,
+        "rev_growth": 95.9,
+        "analyst": 1.72222,
+        "on_watch": true,
+        "m": 3.6
+      },
+      {
+        "ticker": "PYPL",
+        "name": "PayPal Holdings, Inc.",
+        "price": 57.51,
+        "under_monthly": false,
+        "vs_monthly": 0.1,
+        "under_weekly": true,
+        "vs_weekly": -9.2,
+        "daily_20_rising_above_200": true,
+        "money_score": 4,
+        "missing": [
+          "net cash or little debt",
+          "analysts like it"
+        ],
+        "mcap_b": 48,
+        "cash_b": 10.3,
+        "debt_b": 14.3,
+        "fcf_b": 4.5,
+        "rev_growth": 2.0,
+        "analyst": 3.02222,
+        "on_watch": true,
+        "m": -4.2
+      },
+      {
+        "ticker": "SBUX",
+        "name": "Starbucks Corporation",
+        "price": 109.37,
+        "under_monthly": false,
+        "vs_monthly": 17.0,
+        "under_weekly": false,
+        "vs_weekly": 21.0,
+        "daily_20_rising_above_200": true,
+        "money_score": 4,
+        "missing": [
+          "net cash or little debt",
+          "revenue growing"
+        ],
+        "mcap_b": 125,
+        "cash_b": 3.9,
+        "debt_b": 22.4,
+        "fcf_b": 3.2,
+        "rev_growth": -4.5,
+        "analyst": 2.32432,
+        "on_watch": true,
+        "m": 0.3
+      },
+      {
+        "ticker": "SHOP",
+        "name": "Shopify Inc.",
+        "price": 141.67,
+        "under_monthly": false,
+        "vs_monthly": 4.9,
+        "under_weekly": false,
+        "vs_weekly": 43.1,
+        "daily_20_rising_above_200": false,
+        "money_score": 6,
+        "missing": [],
+        "mcap_b": 182,
+        "cash_b": 4.7,
+        "debt_b": 0.2,
+        "fcf_b": 1.6,
+        "rev_growth": 31.6,
+        "analyst": 1.69091,
+        "on_watch": true,
+        "m": -7.4
+      },
+      {
+        "ticker": "SOFI",
+        "name": "SoFi Technologies, Inc.",
+        "price": 12.94,
+        "under_monthly": true,
+        "vs_monthly": -34.2,
+        "under_weekly": true,
+        "vs_weekly": -4.5,
+        "daily_20_rising_above_200": false,
+        "money_score": 2,
+        "missing": [
+          "net cash or little debt",
+          "free cash flow positive",
+          "analysts like it",
+          "big institutions own it"
+        ],
+        "mcap_b": 17,
+        "cash_b": 2.8,
+        "debt_b": 4.0,
+        "fcf_b": 0.0,
+        "rev_growth": 43.9,
+        "analyst": 2.54167,
+        "on_watch": true,
+        "m": -25.5
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla, Inc.",
+        "price": 410.65,
+        "under_monthly": false,
+        "vs_monthly": 5.5,
+        "under_weekly": false,
+        "vs_weekly": 36.8,
+        "daily_20_rising_above_200": true,
+        "money_score": 4,
+        "missing": [
+          "revenue growing",
+          "big institutions own it"
+        ],
+        "mcap_b": 1623,
+        "cash_b": 45.4,
+        "debt_b": 16.4,
+        "fcf_b": 5.2,
+        "rev_growth": -0.2,
+        "analyst": 2.2,
+        "on_watch": true,
+        "m": 6.6
+      },
+      {
+        "ticker": "UBER",
+        "name": "Uber Technologies, Inc.",
+        "price": 64.56,
+        "under_monthly": true,
+        "vs_monthly": -18.1,
+        "under_weekly": true,
+        "vs_weekly": -5.6,
+        "daily_20_rising_above_200": false,
+        "money_score": 5,
+        "missing": [
+          "net cash or little debt"
+        ],
+        "mcap_b": 132,
+        "cash_b": 10.1,
+        "debt_b": 17.7,
+        "fcf_b": 7.4,
+        "rev_growth": 9.6,
+        "analyst": 1.58,
+        "on_watch": true,
+        "m": -7.6
+      },
+      {
+        "ticker": "UNH",
+        "name": "UnitedHealth Group Incorporated",
+        "price": 362.16,
+        "under_monthly": false,
+        "vs_monthly": 7.6,
+        "under_weekly": true,
+        "vs_weekly": -14.9,
+        "daily_20_rising_above_200": false,
+        "money_score": 4,
+        "missing": [
+          "net cash or little debt",
+          "revenue growing"
+        ],
+        "mcap_b": 325,
+        "cash_b": 28.5,
+        "debt_b": 74.3,
+        "fcf_b": 26.5,
+        "rev_growth": -0.4,
+        "analyst": 1.51852,
+        "on_watch": true,
+        "m": -11.5
+      },
+      {
+        "ticker": "XYZ",
+        "name": "Block, Inc.",
+        "price": 76.94,
+        "under_monthly": false,
+        "vs_monthly": 6.8,
+        "under_weekly": false,
+        "vs_weekly": 11.5,
+        "daily_20_rising_above_200": false,
+        "money_score": 6,
+        "missing": [],
+        "mcap_b": 47,
+        "cash_b": 8.2,
+        "debt_b": 7.5,
+        "fcf_b": 0.8,
+        "rev_growth": 9.9,
+        "analyst": 1.6,
+        "on_watch": true,
+        "m": -12.2
+      }
+    ]
+  },
+  "entry_scans": {
+    "spy_above_200d": false,
+    "rule_b": {
+      "active": true,
+      "rows": [
+        {
+          "ticker": "SMR",
+          "price": 3.56,
+          "off_high": -84.4,
+          "high_252d": 22.85,
+          "dollar_vol_m": 133,
+          "buy_levels": [
+            3.56,
+            3.2,
+            2.85
+          ],
+          "m": -30.6
+        },
+        {
+          "ticker": "OKLO",
+          "price": 19.76,
+          "off_high": -82.3,
+          "high_252d": 111.65,
+          "dollar_vol_m": 220,
+          "buy_levels": [
+            19.76,
+            17.78,
+            15.81
+          ],
+          "m": -10.7
+        },
+        {
+          "ticker": "NNE",
+          "price": 8.57,
+          "off_high": -77.9,
+          "high_252d": 38.86,
+          "dollar_vol_m": 22,
+          "buy_levels": [
+            8.57,
+            7.71,
+            6.86
+          ],
+          "m": -21.7
+        },
+        {
+          "ticker": "LEU",
+          "price": 83.5,
+          "off_high": -75.3,
+          "high_252d": 337.76,
+          "dollar_vol_m": 69,
+          "buy_levels": [
+            83.5,
+            75.15,
+            66.8
+          ],
+          "m": -9.8
+        },
+        {
+          "ticker": "COIN",
+          "price": 91.32,
+          "off_high": -67.1,
+          "high_252d": 277.36,
+          "dollar_vol_m": 1072,
+          "buy_levels": [
+            91.32,
+            82.19,
+            73.06
+          ],
+          "m": -39.7
+        },
+        {
+          "ticker": "MSTR",
+          "price": 64.4,
+          "off_high": -67.1,
+          "high_252d": 195.94,
+          "dollar_vol_m": 2475,
+          "buy_levels": [
+            64.4,
+            57.96,
+            51.52
+          ],
+          "m": -54.8
+        },
+        {
+          "ticker": "MARA",
+          "price": 5.08,
+          "off_high": -65.8,
+          "high_252d": 14.85,
+          "dollar_vol_m": 253,
+          "buy_levels": [
+            5.08,
+            4.57,
+            4.06
+          ],
+          "m": -26.1
+        },
+        {
+          "ticker": "CRWV",
+          "price": 47.94,
+          "off_high": -65.3,
+          "high_252d": 137.98,
+          "dollar_vol_m": 3545,
+          "buy_levels": [
+            47.94,
+            43.15,
+            38.35
+          ],
+          "m": -1.0
+        },
+        {
+          "ticker": "SNDK",
+          "price": 102.46,
+          "off_high": -64.9,
+          "high_252d": 291.88,
+          "dollar_vol_m": 11794,
+          "buy_levels": [
+            102.46,
+            92.21,
+            81.97
+          ],
+          "m": -21.0
+        },
+        {
+          "ticker": "ARM",
+          "price": 161.39,
+          "off_high": -63.3,
+          "high_252d": 439.46,
+          "dollar_vol_m": 1054,
+          "buy_levels": [
+            161.39,
+            145.25,
+            129.11
+          ],
+          "m": -15.9
+        },
+        {
+          "ticker": "HIMS",
+          "price": 14.87,
+          "off_high": -62.8,
+          "high_252d": 40.02,
+          "dollar_vol_m": 299,
+          "buy_levels": [
+            14.87,
+            13.38,
+            11.9
+          ],
+          "m": -44.2
+        },
+        {
+          "ticker": "ORCL",
+          "price": 97.52,
+          "off_high": -60.4,
+          "high_252d": 246.38,
+          "dollar_vol_m": 3390,
+          "buy_levels": [
+            97.52,
+            87.77,
+            78.02
+          ],
+          "m": -21.2
+        },
+        {
+          "ticker": "INTU",
+          "price": 276.65,
+          "off_high": -58.5,
+          "high_252d": 667.14,
+          "dollar_vol_m": 1042,
+          "buy_levels": [
+            276.65,
+            248.98,
+            221.32
+          ],
+          "m": -22.4
+        },
+        {
+          "ticker": "PSLV",
+          "price": 15.12,
+          "off_high": -58.4,
+          "high_252d": 36.36,
+          "dollar_vol_m": 114,
+          "buy_levels": [
+            15.12,
+            13.61,
+            12.1
+          ],
+          "m": -11.0
+        },
+        {
+          "ticker": "WDC",
+          "price": 315.64,
+          "off_high": -57.7,
+          "high_252d": 745.59,
+          "dollar_vol_m": 2155,
+          "buy_levels": [
+            315.64,
+            284.08,
+            252.51
+          ],
+          "m": -2.5
+        },
+        {
+          "ticker": "AMAT",
+          "price": 321.6,
+          "off_high": -55.4,
+          "high_252d": 721.14,
+          "dollar_vol_m": 2943,
+          "buy_levels": [
+            321.6,
+            289.44,
+            257.28
+          ],
+          "m": -12.8
+        },
+        {
+          "ticker": "LRCX",
+          "price": 196.5,
+          "off_high": -54.5,
+          "high_252d": 432.18,
+          "dollar_vol_m": 2752,
+          "buy_levels": [
+            196.5,
+            176.85,
+            157.2
+          ],
+          "m": -11.1
+        },
+        {
+          "ticker": "BSX",
+          "price": 44.97,
+          "off_high": -54.4,
+          "high_252d": 98.65,
+          "dollar_vol_m": 618,
+          "buy_levels": [
+            44.97,
+            40.47,
+            35.98
+          ],
+          "m": -1.9
+        },
+        {
+          "ticker": "MOD",
+          "price": 142.59,
+          "off_high": -53.5,
+          "high_252d": 306.89,
+          "dollar_vol_m": 306,
+          "buy_levels": [
+            142.59,
+            128.33,
+            114.07
+          ],
+          "m": 44.7
+        },
+        {
+          "ticker": "MRVL",
+          "price": 151.91,
+          "off_high": -52.0,
+          "high_252d": 316.28,
+          "dollar_vol_m": 4629,
+          "buy_levels": [
+            151.91,
+            136.72,
+            121.53
+          ],
+          "m": -4.9
+        },
+        {
+          "ticker": "BROS",
+          "price": 35.36,
+          "off_high": -51.8,
+          "high_252d": 73.31,
+          "dollar_vol_m": 142,
+          "buy_levels": [
+            35.36,
+            31.82,
+            28.29
+          ],
+          "m": -19.6
+        },
+        {
+          "ticker": "KLAC",
+          "price": 145.65,
+          "off_high": -51.6,
+          "high_252d": 300.91,
+          "dollar_vol_m": 1956,
+          "buy_levels": [
+            145.65,
+            131.08,
+            116.52
+          ],
+          "m": -2.6
+        },
+        {
+          "ticker": "NOW",
+          "price": 84.46,
+          "off_high": -51.3,
+          "high_252d": 173.5,
+          "dollar_vol_m": 1533,
+          "buy_levels": [
+            84.46,
+            76.01,
+            67.57
+          ],
+          "m": -22.4
+        },
+        {
+          "ticker": "TER",
+          "price": 235.6,
+          "off_high": -51.3,
+          "high_252d": 483.35,
+          "dollar_vol_m": 852,
+          "buy_levels": [
+            235.6,
+            212.04,
+            188.48
+          ],
+          "m": -6.1
+        },
+        {
+          "ticker": "SMCI",
+          "price": 24.53,
+          "off_high": -51.1,
+          "high_252d": 50.17,
+          "dollar_vol_m": 1087,
+          "buy_levels": [
+            24.53,
+            22.08,
+            19.62
+          ],
+          "m": -17.1
+        },
+        {
+          "ticker": "CCJ",
+          "price": 66.05,
+          "off_high": -50.6,
+          "high_252d": 133.74,
+          "dollar_vol_m": 255,
+          "buy_levels": [
+            66.05,
+            59.45,
+            52.84
+          ],
+          "m": -7.6
+        },
+        {
+          "ticker": "STX",
+          "price": 543.12,
+          "off_high": -50.3,
+          "high_252d": 1092.38,
+          "dollar_vol_m": 2492,
+          "buy_levels": [
+            543.12,
+            488.81,
+            434.5
+          ],
+          "m": -2.5
+        }
+      ]
+    },
+    "momentum": {
+      "active": false,
+      "sectors": [
+        "Communication",
+        "Consumer Staples",
+        "Energy",
+        "Industrials",
+        "Utilities"
+      ],
+      "rows": [
+        {
+          "ticker": "MPC",
+          "price": 376.21,
+          "r12_1": 109.7,
+          "sector": "Energy",
+          "m": -3.9
+        },
+        {
+          "ticker": "VLO",
+          "price": 356.38,
+          "r12_1": 109.4,
+          "sector": "Energy",
+          "m": -2.1
+        },
+        {
+          "ticker": "CNC",
+          "price": 65.27,
+          "r12_1": 95.9,
+          "sector": "theme",
+          "m": -14.1
+        },
+        {
+          "ticker": "PSX",
+          "price": 251.83,
+          "r12_1": 89.5,
+          "sector": "Energy",
+          "m": -2.5
+        },
+        {
+          "ticker": "TGT",
+          "price": 176.84,
+          "r12_1": 84.3,
+          "sector": "Consumer Staples",
+          "m": 9.2
+        },
+        {
+          "ticker": "CROX",
+          "price": 161.09,
+          "r12_1": 78.9,
+          "sector": "theme",
+          "m": 0.8
+        },
+        {
+          "ticker": "SG",
+          "price": 13.82,
+          "r12_1": 69.8,
+          "sector": "theme",
+          "m": 17.1
+        },
+        {
+          "ticker": "TRGP",
+          "price": 312.09,
+          "r12_1": 65.2,
+          "sector": "Energy",
+          "m": 9.5
+        },
+        {
+          "ticker": "FDX",
+          "price": 324.28,
+          "r12_1": 53.7,
+          "sector": "theme",
+          "m": -1.6
+        },
+        {
+          "ticker": "COP",
+          "price": 137.33,
+          "r12_1": 52.4,
+          "sector": "Energy",
+          "m": 0.9
+        },
+        {
+          "ticker": "CVX",
+          "price": 212.31,
+          "r12_1": 47.1,
+          "sector": "Energy",
+          "m": -1.3
+        }
+      ]
+    }
+  },
+  "errors": []
+}

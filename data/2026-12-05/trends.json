@@ -1,136 +1,261 @@
 {
   "date": "2026-12-05",
   "terms": {
+    "AI chips": {
+      "theme": "AI chips",
+      "last_week": 58.142857142857146,
+      "prior_4w": 43.857142857142854,
+      "change": 0.32573289902280145,
+      "peak_3m": 100.0
+    },
+    "Nvidia stock": {
+      "theme": "AI chips",
+      "last_week": 15.142857142857142,
+      "prior_4w": 24.5,
+      "change": -0.3819241982507289,
+      "peak_3m": 100.0
+    },
     "data center": {
       "theme": "AI data centers",
-      "last_week": 40.57142857142857,
-      "prior_4w": 48.357142857142854,
-      "change": -0.16100443131462328,
+      "last_week": 41.714285714285715,
+      "prior_4w": 49.25,
+      "change": -0.15300942712110221,
+      "peak_3m": 100.0
+    },
+    "AI data center": {
+      "theme": "AI data centers",
+      "last_week": 31.571428571428573,
+      "prior_4w": 44.67857142857143,
+      "change": -0.293365307753797,
+      "peak_3m": 100.0
+    },
+    "data center power": {
+      "theme": "Power for AI",
+      "last_week": 18.428571428571427,
+      "prior_4w": 24.464285714285715,
+      "change": -0.24671532846715338,
+      "peak_3m": 100.0
+    },
+    "electricity prices": {
+      "theme": "Power for AI",
+      "last_week": 16.714285714285715,
+      "prior_4w": 20.607142857142858,
+      "change": -0.18890814558058922,
+      "peak_3m": 100.0
+    },
+    "nuclear energy": {
+      "theme": "Nuclear",
+      "last_week": 39.714285714285715,
+      "prior_4w": 41.857142857142854,
+      "change": -0.05119453924914663,
       "peak_3m": 100.0
     },
     "uranium": {
       "theme": "Nuclear",
-      "last_week": 51.285714285714285,
-      "prior_4w": 58.75,
-      "change": -0.12705167173252285,
+      "last_week": 52.42857142857143,
+      "prior_4w": 59.92857142857143,
+      "change": -0.12514898688915377,
+      "peak_3m": 100.0
+    },
+    "data center water": {
+      "theme": "Water",
+      "last_week": 20.714285714285715,
+      "prior_4w": 27.035714285714285,
+      "change": -0.23381770145310432,
       "peak_3m": 100.0
     },
     "water shortage": {
       "theme": "Water",
-      "last_week": 17.714285714285715,
-      "prior_4w": 38.464285714285715,
-      "change": -0.5394614670380686,
+      "last_week": 16.857142857142858,
+      "prior_4w": 39.285714285714285,
+      "change": -0.5709090909090908,
+      "peak_3m": 100.0
+    },
+    "liquid cooling": {
+      "theme": "Cooling",
+      "last_week": 55.285714285714285,
+      "prior_4w": 65.35714285714286,
+      "change": -0.1540983606557378,
+      "peak_3m": 100.0
+    },
+    "copper price": {
+      "theme": "Copper & grid materials",
+      "last_week": 62.857142857142854,
+      "prior_4w": 64.85714285714286,
+      "change": -0.030837004405286472,
       "peak_3m": 100.0
     },
     "AI agents": {
       "theme": "AI software",
-      "last_week": 50.42857142857143,
-      "prior_4w": 58.67857142857143,
-      "change": -0.140596469872185,
+      "last_week": 52.285714285714285,
+      "prior_4w": 59.17857142857143,
+      "change": -0.11647555823777922,
+      "peak_3m": 100.0
+    },
+    "memory chip shortage": {
+      "theme": "Memory chips",
+      "last_week": 0.2857142857142857,
+      "prior_4w": 10.0,
+      "change": -0.9714285714285714,
+      "peak_3m": 100.0
+    },
+    "AI layoffs": {
+      "theme": "AI efficiency wave",
+      "last_week": 26.857142857142858,
+      "prior_4w": 23.321428571428573,
+      "change": 0.15160796324655434,
+      "peak_3m": 100.0
+    },
+    "bitcoin": {
+      "theme": "Crypto",
+      "last_week": 42.285714285714285,
+      "prior_4w": 16.821428571428573,
+      "change": 1.51380042462845,
+      "peak_3m": 100.0
+    },
+    "XRP": {
+      "theme": "Crypto",
+      "last_week": 52.42857142857143,
+      "prior_4w": 46.035714285714285,
+      "change": 0.13886733902249815,
+      "peak_3m": 100.0
+    },
+    "meme coin": {
+      "theme": "Crypto",
+      "last_week": 33.0,
+      "prior_4w": 32.035714285714285,
+      "change": 0.030100334448160515,
       "peak_3m": 100.0
     },
     "buy gold": {
       "theme": "Precious metals",
-      "last_week": 70.0,
-      "prior_4w": 73.5,
-      "change": -0.04761904761904767,
+      "last_week": 74.85714285714286,
+      "prior_4w": 76.07142857142857,
+      "change": -0.015962441314553932,
+      "peak_3m": 100.0
+    },
+    "silver price": {
+      "theme": "Precious metals",
+      "last_week": 59.0,
+      "prior_4w": 60.142857142857146,
+      "change": -0.019002375296912177,
       "peak_3m": 100.0
     },
     "humanoid robot": {
       "theme": "Robotics",
-      "last_week": 33.714285714285715,
-      "prior_4w": 26.821428571428573,
-      "change": 0.25699067909454065,
+      "last_week": 34.857142857142854,
+      "prior_4w": 28.285714285714285,
+      "change": 0.23232323232323226,
       "peak_3m": 100.0
     }
   },
   "consumer": {
+    "coconut water": {
+      "ticker": "COCO",
+      "last_4w": 29.5,
+      "prior_12w": 37.583333333333336,
+      "year_avg": 52.53846153846154,
+      "change": -0.21507760532150777,
+      "at_12m_high": false,
+      "yoy_same_season": -0.06349206349206349,
+      "at_5y_high": false
+    },
+    "sweetgreen": {
+      "ticker": "SG",
+      "last_4w": 58.75,
+      "prior_12w": 68.75,
+      "year_avg": 72.92307692307692,
+      "change": -0.1454545454545455,
+      "at_12m_high": false,
+      "yoy_same_season": -0.10984848484848486,
+      "at_5y_high": false
+    },
     "cava": {
       "ticker": "CAVA",
-      "last_4w": 74.25,
-      "prior_12w": 79.83333333333333,
-      "year_avg": 82.23076923076923,
-      "change": -0.06993736951983298,
+      "last_4w": 72.0,
+      "prior_12w": 80.25,
+      "year_avg": 82.53846153846153,
+      "change": -0.10280373831775702,
       "at_12m_high": false,
-      "yoy_same_season": 0.10820895522388052,
+      "yoy_same_season": 0.07063197026022294,
       "at_5y_high": false
     },
     "dutch bros": {
       "ticker": "BROS",
-      "last_4w": 73.25,
+      "last_4w": 73.75,
       "prior_12w": 64.5,
-      "year_avg": 69.86538461538461,
-      "change": 0.1356589147286822,
+      "year_avg": 69.82692307692308,
+      "change": 0.14341085271317833,
       "at_12m_high": false,
-      "yoy_same_season": 0.03169014084507049,
+      "yoy_same_season": 0.046099290780141855,
       "at_5y_high": false
     },
     "starbucks": {
       "ticker": "SBUX",
-      "last_4w": 59.0,
-      "prior_12w": 50.083333333333336,
-      "year_avg": 47.90384615384615,
-      "change": 0.17803660565723778,
+      "last_4w": 59.5,
+      "prior_12w": 50.583333333333336,
+      "year_avg": 48.15384615384615,
+      "change": 0.1762767710049422,
       "at_12m_high": false,
-      "yoy_same_season": 0.107981220657277,
+      "yoy_same_season": 0.12264150943396235,
       "at_5y_high": false
     },
     "birkenstock": {
       "ticker": "BIRK",
-      "last_4w": 62.5,
-      "prior_12w": 45.083333333333336,
-      "year_avg": 55.21153846153846,
-      "change": 0.38632162661737524,
+      "last_4w": 61.5,
+      "prior_12w": 44.25,
+      "year_avg": 54.32692307692308,
+      "change": 0.38983050847457634,
       "at_12m_high": false,
-      "yoy_same_season": -0.11660777385159016,
+      "yoy_same_season": -0.12765957446808507,
       "at_5y_high": false
     },
     "hoka": {
       "ticker": "DECK",
-      "last_4w": 47.5,
-      "prior_12w": 35.833333333333336,
-      "year_avg": 49.30769230769231,
-      "change": 0.3255813953488371,
+      "last_4w": 45.0,
+      "prior_12w": 35.083333333333336,
+      "year_avg": 47.92307692307692,
+      "change": 0.2826603325415675,
       "at_12m_high": false,
-      "yoy_same_season": -0.07317073170731703,
+      "yoy_same_season": -0.0625,
       "at_5y_high": false
     },
     "on running shoes": {
       "ticker": "ONON",
-      "last_4w": 25.25,
-      "prior_12w": 21.833333333333332,
-      "year_avg": 34.65384615384615,
-      "change": 0.1564885496183206,
+      "last_4w": 25.75,
+      "prior_12w": 22.083333333333332,
+      "year_avg": 34.78846153846154,
+      "change": 0.16603773584905657,
       "at_12m_high": false,
-      "yoy_same_season": -0.08181818181818179,
+      "yoy_same_season": -0.07207207207207211,
       "at_5y_high": false
     },
     "crocs": {
       "ticker": "CROX",
-      "last_4w": 54.25,
-      "prior_12w": 39.916666666666664,
-      "year_avg": 48.75,
-      "change": 0.35908141962421714,
-      "at_12m_high": false,
-      "yoy_same_season": -0.12851405622489964,
+      "last_4w": 54.0,
+      "prior_12w": 40.5,
+      "year_avg": 49.15384615384615,
+      "change": 0.33333333333333326,
+      "at_12m_high": true,
+      "yoy_same_season": -0.1462450592885376,
       "at_5y_high": false
     },
     "elf cosmetics": {
       "ticker": "ELF",
-      "last_4w": 25.5,
-      "prior_12w": 24.0,
-      "year_avg": 29.826923076923077,
-      "change": 0.0625,
+      "last_4w": 24.75,
+      "prior_12w": 23.5,
+      "year_avg": 29.326923076923077,
+      "change": 0.05319148936170204,
       "at_12m_high": false,
-      "yoy_same_season": -0.18400000000000005,
+      "yoy_same_season": -0.19512195121951215,
       "at_5y_high": false
     },
     "celsius energy drink": {
       "ticker": "CELH",
       "last_4w": 15.5,
-      "prior_12w": 18.166666666666668,
-      "year_avg": 29.365384615384617,
-      "change": -0.14678899082568808,
+      "prior_12w": 18.25,
+      "year_avg": 29.46153846153846,
+      "change": -0.15068493150684936,
       "at_12m_high": false,
       "yoy_same_season": -0.4789915966386554,
       "at_5y_high": false
@@ -138,41 +263,51 @@
     "swatch": {
       "ticker": "UHR.SW",
       "last_4w": 3.75,
-      "prior_12w": 3.5,
-      "year_avg": 6.615384615384615,
-      "change": 0.0714285714285714,
+      "prior_12w": 3.4166666666666665,
+      "year_avg": 6.5576923076923075,
+      "change": 0.09756097560975618,
       "at_12m_high": false,
       "yoy_same_season": 0.25,
       "at_5y_high": false
     },
     "ozempic": {
       "ticker": "NVO",
-      "last_4w": 28.0,
-      "prior_12w": 29.583333333333332,
-      "year_avg": 39.40384615384615,
-      "change": -0.05352112676056331,
+      "last_4w": 30.0,
+      "prior_12w": 31.916666666666668,
+      "year_avg": 42.5,
+      "change": -0.0600522193211489,
       "at_12m_high": false,
-      "yoy_same_season": -0.3707865168539326,
+      "yoy_same_season": -0.37823834196891193,
       "at_5y_high": false
     },
     "hims": {
       "ticker": "HIMS",
       "last_4w": 33.25,
-      "prior_12w": 32.833333333333336,
-      "year_avg": 42.61538461538461,
-      "change": 0.01269035532994911,
+      "prior_12w": 32.333333333333336,
+      "year_avg": 42.23076923076923,
+      "change": 0.028350515463917425,
       "at_12m_high": false,
-      "yoy_same_season": -0.08904109589041098,
+      "yoy_same_season": -0.050000000000000044,
       "at_5y_high": false
     },
     "robinhood": {
       "ticker": "HOOD",
-      "last_4w": 48.25,
-      "prior_12w": 45.583333333333336,
-      "year_avg": 58.15384615384615,
-      "change": 0.058500914076782484,
+      "last_4w": 48.0,
+      "prior_12w": 46.333333333333336,
+      "year_avg": 58.38461538461539,
+      "change": 0.03597122302158273,
       "at_12m_high": false,
-      "yoy_same_season": 0.03208556149732611,
+      "yoy_same_season": 0.010526315789473717,
+      "at_5y_high": false
+    },
+    "pokemon cards": {
+      "ticker": "NTDOY",
+      "last_4w": 85.0,
+      "prior_12w": 76.75,
+      "year_avg": 75.75,
+      "change": 0.10749185667752448,
+      "at_12m_high": false,
+      "yoy_same_season": 0.4345991561181435,
       "at_5y_high": false
     },
     "gta 6": {
@@ -189,61 +324,380 @@
       "ticker": "9992.HK",
       "last_4w": 3.0,
       "prior_12w": 2.75,
-      "year_avg": 7.230769230769231,
+      "year_avg": 7.153846153846154,
       "change": 0.09090909090909083,
       "at_12m_high": false,
-      "yoy_same_season": -0.8918918918918919,
+      "yoy_same_season": -0.8899082568807339,
       "at_5y_high": false
     },
     "uggs": {
       "ticker": "DECK",
-      "last_4w": 53.5,
-      "prior_12w": 17.583333333333332,
-      "year_avg": 16.596153846153847,
-      "change": 2.042654028436019,
+      "last_4w": 55.0,
+      "prior_12w": 18.083333333333332,
+      "year_avg": 16.942307692307693,
+      "change": 2.0414746543778803,
       "at_12m_high": true,
-      "yoy_same_season": -0.19548872180451127,
+      "yoy_same_season": -0.1881918819188192,
+      "at_5y_high": false
+    },
+    "barbie": {
+      "ticker": "MAT",
+      "last_4w": 4.0,
+      "prior_12w": 3.25,
+      "year_avg": 3.480769230769231,
+      "change": 0.23076923076923084,
+      "at_12m_high": false,
+      "yoy_same_season": -0.19999999999999996,
       "at_5y_high": false
     },
     "build a bear": {
       "ticker": "BBW",
-      "last_4w": 69.25,
-      "prior_12w": 43.083333333333336,
-      "year_avg": 46.13461538461539,
-      "change": 0.6073500967117988,
+      "last_4w": 68.5,
+      "prior_12w": 45.083333333333336,
+      "year_avg": 46.73076923076923,
+      "change": 0.5194085027726432,
       "at_12m_high": false,
-      "yoy_same_season": 0.19913419913419905,
+      "yoy_same_season": 0.170940170940171,
       "at_5y_high": false
     }
   },
-  "errors": [
-    "AI chips: The request failed: Google returned a response with code 429",
-    "Nvidia stock: The request failed: Google returned a response with code 429",
-    "AI data center: The request failed: Google returned a response with code 429",
-    "data center power: The request failed: Google returned a response with code 429",
-    "electricity prices: The request failed: Google returned a response with code 429",
-    "nuclear energy: The request failed: Google returned a response with code 429",
-    "data center water: The request failed: Google returned a response with code 429",
-    "liquid cooling: The request failed: Google returned a response with code 429",
-    "copper price: The request failed: Google returned a response with code 429",
-    "memory chip shortage: The request failed: Google returned a response with code 429",
-    "AI layoffs: The request failed: Google returned a response with code 429",
-    "bitcoin: The request failed: Google returned a response with code 429",
-    "XRP: The request failed: Google returned a response with code 429",
-    "meme coin: The request failed: Google returned a response with code 429",
-    "silver price: The request failed: Google returned a response with code 429",
-    "coconut water: The request failed: Google returned a response with code 429",
-    "sweetgreen: The request failed: Google returned a response with code 429",
-    "pokemon cards: The request failed: Google returned a response with code 429",
-    "barbie: The request failed: Google returned a response with code 429",
-    "discovery sold out: The request failed: Google returned a response with code 429",
-    "discovery restock: The request failed: Google returned a response with code 429",
-    "discovery dupe: The request failed: Google returned a response with code 429",
-    "discovery viral: The request failed: Google returned a response with code 429",
-    "discovery new flavor: The request failed: Google returned a response with code 429",
-    "discovery where to buy: The request failed: Google returned a response with code 429",
-    "discovery shortage: The request failed: Google returned a response with code 429",
-    "discovery waitlist: The request failed: Google returned a response with code 429"
-  ],
-  "discovery": {}
+  "errors": [],
+  "discovery": {
+    "sold out": [
+      {
+        "query": "noah kahan tickets",
+        "value": 122050
+      },
+      {
+        "query": "noah kahan tickets sold out",
+        "value": 121950
+      },
+      {
+        "query": "noah kahan fenway sold out",
+        "value": 96300
+      },
+      {
+        "query": "are noah kahan tickets sold out",
+        "value": 69800
+      },
+      {
+        "query": "is noah kahan fenway sold out",
+        "value": 57050
+      },
+      {
+        "query": "is noah kahan presale sold out",
+        "value": 34400
+      },
+      {
+        "query": "are noah kahan fenway tickets sold out",
+        "value": 28500
+      },
+      {
+        "query": "burger king snoopy meal sold out",
+        "value": 25550
+      },
+      {
+        "query": "burger king snoopy meal",
+        "value": 25300
+      },
+      {
+        "query": "burger king snoopy beanie sold out",
+        "value": 20950
+      }
+    ],
+    "restock": [
+      {
+        "query": "xbox series x",
+        "value": 42350
+      },
+      {
+        "query": "event restock kit mw4",
+        "value": 20900
+      },
+      {
+        "query": "when will comfrt restock",
+        "value": 18950
+      },
+      {
+        "query": "microsoft xbox series x25 restock",
+        "value": 15600
+      },
+      {
+        "query": "will comfrt restock before christmas",
+        "value": 9400
+      },
+      {
+        "query": "playstation 5 restock updates",
+        "value": 5300
+      },
+      {
+        "query": "zelda switch 2 restock tracker",
+        "value": 4700
+      },
+      {
+        "query": "ps5 console",
+        "value": 900
+      },
+      {
+        "query": "zelda switch 2 nintendo store restock",
+        "value": 850
+      },
+      {
+        "query": "when will ps5 restock",
+        "value": 550
+      }
+    ],
+    "dupe": [
+      {
+        "query": "shark depuffi dupe",
+        "value": 550
+      },
+      {
+        "query": "walmart lola blanket dupe",
+        "value": 400
+      },
+      {
+        "query": "krillion dupe",
+        "value": 350
+      },
+      {
+        "query": "best lola blanket dupe",
+        "value": 190
+      },
+      {
+        "query": "costco lola blanket dupe",
+        "value": 170
+      },
+      {
+        "query": "comfort blanket dupe",
+        "value": 140
+      },
+      {
+        "query": "lattafa nora dupe of",
+        "value": 140
+      },
+      {
+        "query": "lola blankets dupe",
+        "value": 140
+      },
+      {
+        "query": "lola dupe blanket",
+        "value": 140
+      },
+      {
+        "query": "nugget couch dupe",
+        "value": 140
+      }
+    ],
+    "viral": [
+      {
+        "query": "arch manning postgame celebration viral video",
+        "value": 175950
+      },
+      {
+        "query": "morgan presley viral baby names",
+        "value": 172850
+      },
+      {
+        "query": "trader joe mini bags viral",
+        "value": 110900
+      },
+      {
+        "query": "harbor freight viral tool upgrade",
+        "value": 57600
+      },
+      {
+        "query": "ancient manuscript viral dna discovery",
+        "value": 15700
+      },
+      {
+        "query": "viral cranberry candy",
+        "value": 14450
+      },
+      {
+        "query": "ucla cheerleaders viral",
+        "value": 7650
+      },
+      {
+        "query": "nevada pierre viral soccer player",
+        "value": 5900
+      },
+      {
+        "query": "buck flips bobcat viral video",
+        "value": 5400
+      },
+      {
+        "query": "viral cranberry poppers",
+        "value": 3950
+      }
+    ],
+    "new flavor": [
+      {
+        "query": "new coca cola mr pibb flavor",
+        "value": 659800
+      },
+      {
+        "query": "wendy's new holiday frosty flavor",
+        "value": 528650
+      },
+      {
+        "query": "pepsi new cream soda flavor",
+        "value": 115850
+      },
+      {
+        "query": "new mcflurry flavor",
+        "value": 41550
+      },
+      {
+        "query": "brand new cherry flavor season 2",
+        "value": 12100
+      },
+      {
+        "query": "mcdonald's new mcflurry flavor",
+        "value": 4500
+      },
+      {
+        "query": "new coca cola flavor",
+        "value": 3000
+      },
+      {
+        "query": "what is the new alani flavor",
+        "value": 700
+      },
+      {
+        "query": "alani winter wonderland flavor",
+        "value": 400
+      },
+      {
+        "query": "winter wonderland alani",
+        "value": 400
+      }
+    ],
+    "where to buy": [
+      {
+        "query": "where to buy mask gta 6",
+        "value": 23400
+      },
+      {
+        "query": "where to buy jewelry gta 6",
+        "value": 21950
+      },
+      {
+        "query": "where to buy cars in gta 6",
+        "value": 16950
+      },
+      {
+        "query": "where to buy gta6",
+        "value": 15200
+      },
+      {
+        "query": "where to buy zombix gta 6",
+        "value": 13650
+      },
+      {
+        "query": "where to buy a mask in gta 6",
+        "value": 5500
+      },
+      {
+        "query": "where to buy ski mask gta 6",
+        "value": 5450
+      },
+      {
+        "query": "gta 6 where to buy",
+        "value": 5350
+      },
+      {
+        "query": "where to buy sticky bombs gta 6",
+        "value": 5100
+      },
+      {
+        "query": "where to buy gta 6 on pc",
+        "value": 4900
+      }
+    ],
+    "shortage": [
+      {
+        "query": "uncrustable shortage",
+        "value": 578300
+      },
+      {
+        "query": "uncrustables shortage",
+        "value": 299550
+      },
+      {
+        "query": "chg shortage",
+        "value": 124500
+      },
+      {
+        "query": "shortage of uncrustables",
+        "value": 58250
+      },
+      {
+        "query": "chg wipes shortage",
+        "value": 46550
+      },
+      {
+        "query": "is there an uncrustable shortage",
+        "value": 30800
+      },
+      {
+        "query": "john stankey telecommunications labor shortage",
+        "value": 24050
+      },
+      {
+        "query": "is there a shortage of uncrustables",
+        "value": 17400
+      },
+      {
+        "query": "bay area radiologic technologist shortage",
+        "value": 17400
+      },
+      {
+        "query": "why is there a strawberry shortage",
+        "value": 15500
+      }
+    ],
+    "waitlist": [
+      {
+        "query": "noah kahan waitlist tickets",
+        "value": 25550
+      },
+      {
+        "query": "noah kahan fenway waitlist",
+        "value": 22750
+      },
+      {
+        "query": "noah kahan ticket waitlist",
+        "value": 14900
+      },
+      {
+        "query": "olive garden waitlist online",
+        "value": 9950
+      },
+      {
+        "query": "gen korean bbq waitlist",
+        "value": 6800
+      },
+      {
+        "query": "ut austin waitlist",
+        "value": 700
+      },
+      {
+        "query": "noah kahan waitlist",
+        "value": 650
+      },
+      {
+        "query": "ut waitlist",
+        "value": 500
+      },
+      {
+        "query": "coachella waitlist",
+        "value": 500
+      },
+      {
+        "query": "coachella",
+        "value": 400
+      }
+    ]
+  }
 }

@@ -28,10 +28,10 @@
         "buyers": []
       },
       "options": {
-        "call_vol": 5667,
-        "put_vol": 1052,
-        "put_call": 0.19,
-        "vol_vs_oi": 0.1,
+        "call_vol": 5725,
+        "put_vol": 2263,
+        "put_call": 0.4,
+        "vol_vs_oi": 0.11,
         "unusual": [
           {
             "side": "call",
@@ -70,8 +70,8 @@
         "buyers": []
       },
       "options": {
-        "call_vol": 2843,
-        "put_vol": 6675,
+        "call_vol": 2845,
+        "put_vol": 6688,
         "put_call": 2.35,
         "vol_vs_oi": 0.09,
         "unusual": [
@@ -434,10 +434,10 @@
         "buyers": []
       },
       "options": {
-        "call_vol": 150715,
-        "put_vol": 91558,
-        "put_call": 0.61,
-        "vol_vs_oi": 3.06,
+        "call_vol": 152081,
+        "put_vol": 109486,
+        "put_call": 0.72,
+        "vol_vs_oi": 3.02,
         "unusual": [
           {
             "side": "call",
@@ -852,8 +852,8 @@
         ]
       },
       "options": {
-        "call_vol": 20887,
-        "put_vol": 12723,
+        "call_vol": 20888,
+        "put_vol": 12724,
         "put_call": 0.61,
         "vol_vs_oi": 0.1,
         "unusual": [
@@ -873,15 +873,19 @@
     "charts": {
       "DoorDash": {
         "ticker": "DASH",
-        "top-free": 35
+        "top-free": 27
       },
       "Uber": {
         "ticker": "UBER",
-        "top-free": 48
+        "top-free": 40
       },
       "Temu": {
         "ticker": "PDD",
-        "top-free": 13
+        "top-free": 12
+      },
+      "Duolingo": {
+        "ticker": "DUOL",
+        "top-free": 93
       },
       "Spotify": {
         "ticker": "SPOT",
@@ -889,55 +893,55 @@
       },
       "Netflix": {
         "ticker": "NFLX",
-        "top-free": 73
+        "top-free": 29
       },
       "Lyft": {
         "ticker": "LYFT",
-        "top-free": 87
+        "top-free": 73
       },
       "Reddit": {
         "ticker": "RDDT",
-        "top-free": 44
+        "top-free": 32
       },
       "Pinterest": {
         "ticker": "PINS",
-        "top-free": 58
+        "top-free": 55
       },
       "Snapchat": {
         "ticker": "SNAP",
-        "top-free": 52
+        "top-free": 66
       },
       "PayPal": {
         "ticker": "PYPL",
-        "top-free": 47
+        "top-free": 46
       },
       "Cash App": {
         "ticker": "XYZ",
-        "top-free": 41
-      },
-      "Chime": {
-        "ticker": "CHYM",
-        "top-free": 97
+        "top-free": 43
       },
       "McDonald": {
         "ticker": "MCD",
-        "top-free": 39
+        "top-free": 37
       },
       "Walmart": {
         "ticker": "WMT",
-        "top-free": 30
+        "top-free": 28
       },
       "Target": {
         "ticker": "TGT",
-        "top-free": 67
+        "top-free": 65
       },
       "Amazon Shopping": {
         "ticker": "AMZN",
-        "top-free": 38
+        "top-free": 35
       },
       "Threads": {
         "ticker": "META",
-        "top-free": 19
+        "top-free": 17
+      },
+      "Disney+": {
+        "ticker": "DIS",
+        "top-free": 78
       }
     },
     "errors": []
