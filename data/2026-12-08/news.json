@@ -1,0 +1,382 @@
+{
+  "date": "2026-12-08",
+  "n": 50,
+  "errors": [],
+  "by_theme": {
+    "AI chips": [
+      {
+        "title": "AMD is under scrutiny over China, but analysts say it\u2019s not another Nvidia",
+        "link": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+        "published": "Mon, 07 Dec 2026 19:34:51 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Nvidia lawyer says Megaspeed raised no \u2019red flags\u2019 during customer review",
+        "link": "https://www.investing.com/news/stock-market-news/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-5071965",
+        "published": "2026-12-08 06:54:20",
+        "source": "www.investing.com"
+      }
+    ],
+    "AI data centers": [],
+    "Power for AI": [],
+    "Nuclear": [],
+    "Water": [],
+    "Cooling": [],
+    "Copper & grid materials": [],
+    "AI software": [],
+    "Memory chips": [
+      {
+        "title": "Micron is \u2018the canary in the AI coal mine,\u2019 raising the stakes for next week\u2019s earnings",
+        "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+        "published": "Mon, 07 Dec 2026 21:30:00 GMT",
+        "source": "feeds.content.dowjones.io"
+      }
+    ],
+    "AI efficiency wave": [],
+    "Distribution moats": [],
+    "Crypto": [
+      {
+        "title": "Bitcoin\u2019s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+        "link": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+        "published": "Mon, 07 Dec 2026 21:51:00 GMT",
+        "source": "feeds.content.dowjones.io"
+      },
+      {
+        "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+        "link": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+        "published": "Tue, 08 Dec 2026 02:14:58 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Bitcoin volatility surpasses FTX collapse turmoil",
+        "link": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
+        "published": "Mon, 07 Dec 2026 19:53:26 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
+        "link": "https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html",
+        "published": "Mon, 07 Dec 2026 22:19:46 GMT",
+        "source": "www.cnbc.com"
+      }
+    ],
+    "Precious metals": [],
+    "Robotics": []
+  },
+  "latest": [
+    {
+      "title": "How Apple\u2019s stock earned the title of \u2018super\u2019 staple within your portfolio, according to an analyst",
+      "link": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+      "published": "Tue, 08 Dec 2026 00:38:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+      "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+      "published": "Tue, 08 Dec 2026 00:27:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
+      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+      "published": "Mon, 07 Dec 2026 23:15:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Bitcoin\u2019s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+      "link": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+      "published": "Mon, 07 Dec 2026 21:51:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
+      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "published": "Mon, 07 Dec 2026 21:45:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Micron is \u2018the canary in the AI coal mine,\u2019 raising the stakes for next week\u2019s earnings",
+      "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+      "published": "Mon, 07 Dec 2026 21:30:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Lilly\u2019s newest weight-loss shot helped patients lose more weight than Zepbound",
+      "link": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
+      "published": "Mon, 07 Dec 2026 21:27:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
+      "link": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
+      "published": "Mon, 07 Dec 2026 21:24:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Tesla\u2019s stock slides as SpaceX merger talks are called off, but one analyst sees a \u2018silver lining\u2019",
+      "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+      "published": "Mon, 07 Dec 2026 21:20:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Why Meta\u2019s stock is bucking the tech sector\u2019s weakness and charming investors",
+      "link": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
+      "published": "Mon, 07 Dec 2026 21:18:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+      "link": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+      "published": "Mon, 07 Dec 2026 23:29:43 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+      "link": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+      "published": "Tue, 08 Dec 2026 06:31:53 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Treasury yields little changed ahead of Fed\u2019s December meeting",
+      "link": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+      "published": "Tue, 08 Dec 2026 07:17:47 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "U.S. State Department payment system hacked, shut down: NBC",
+      "link": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+      "published": "Tue, 08 Dec 2026 02:33:29 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+      "link": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
+      "published": "Tue, 08 Dec 2026 04:48:03 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "China\u2019s November import growth hit five-year high, outpacing exports for second month",
+      "link": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+      "published": "Tue, 08 Dec 2026 04:22:53 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Australia charges man who allegedly hired private investigator to spy for China",
+      "link": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
+      "published": "Tue, 08 Dec 2026 04:02:20 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
+      "link": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
+      "published": "Mon, 07 Dec 2026 15:55:38 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "The Fed is likely to raise interest rates on Dec. 9 \u2014 here's what that means for borrowers",
+      "link": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+      "published": "Mon, 07 Dec 2026 18:39:32 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Michael Jordan donates $20 million to NBA Players Legacy Fund",
+      "link": "https://www.cnbc.com/2026/12/07/michael-jordan-donates-20-million-to-nba-players-legacy-fund-.html",
+      "published": "Mon, 07 Dec 2026 15:52:45 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+      "link": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+      "published": "Tue, 08 Dec 2026 02:14:58 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
+      "link": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html",
+      "published": "Tue, 08 Dec 2026 00:55:47 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
+      "link": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
+      "published": "Tue, 08 Dec 2026 04:08:35 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+      "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+      "published": "Mon, 07 Dec 2026 20:42:19 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Bitcoin volatility surpasses FTX collapse turmoil",
+      "link": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
+      "published": "Mon, 07 Dec 2026 19:53:26 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
+      "link": "https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html",
+      "published": "Mon, 07 Dec 2026 22:19:46 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
+      "link": "https://www.cnbc.com/investingclub/2026/12/07/lilly-makes-case-for-growth-beyond-obesity-as-cyclical-fears-hit-ai-stocks.html",
+      "published": "Mon, 07 Dec 2026 19:47:37 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+      "link": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+      "published": "Mon, 07 Dec 2026 14:51:53 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
+      "link": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
+      "published": "Tue, 08 Dec 2026 01:46:07 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+      "link": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
+      "published": "Tue, 08 Dec 2026 00:07:59 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "AMD is under scrutiny over China, but analysts say it\u2019s not another Nvidia",
+      "link": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+      "published": "Mon, 07 Dec 2026 19:34:51 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "published": "Mon, 07 Dec 2026 21:44:32 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+      "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+      "published": "Mon, 07 Dec 2026 20:14:20 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
+      "link": "https://www.cnbc.com/2026/12/07/eli-lilly-monthly-obesity-drug-brenipatide.html",
+      "published": "Mon, 07 Dec 2026 21:25:21 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Uncle Nearest whiskey founders charged in $250 million fraud",
+      "link": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
+      "published": "Mon, 07 Dec 2026 23:43:32 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "New York Times to acquire film review platform Letterboxd",
+      "link": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
+      "published": "Mon, 07 Dec 2026 17:15:51 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Kalshi traders caught holding \u2018worthless\u2019 Tesla-SpaceX merger tickets after deal talks fail",
+      "link": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html",
+      "published": "Mon, 07 Dec 2026 19:34:54 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
+      "link": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
+      "published": "Mon, 07 Dec 2026 11:30:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump defends planned use of TikTok settlement funds to build triumphal arch in Washington",
+      "link": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+      "published": "Tue, 08 Dec 2026 01:12:37 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "New York City Council to consider prediction market bills at Dec. 14 hearing",
+      "link": "https://www.cnbc.com/2026/12/07/prediction-markets-regulation-kalshi.html",
+      "published": "Mon, 07 Dec 2026 15:32:15 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Can Stellantis revive its fallen \u2019crown jewel\u2019 Maserati?",
+      "link": "https://www.investing.com/news/stock-market-news/can-stellantis-revive-its-fallen-crown-jewel-maserati-5072662",
+      "published": "2026-12-08 07:12:39",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Deutsche Bank names five European aerospace, defence stocks to buy for 2027",
+      "link": "https://www.investing.com/news/stock-market-news/deutsche-bank-names-five-european-aerospace-defence-stocks-to-buy-for-2027-5072668",
+      "published": "2026-12-08 07:12:20",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "NYT sues SpaceXSI over Grok, seeks billions for alleged copyright infringement",
+      "link": "https://www.investing.com/news/stock-market-news/nyt-sues-spacexsi-over-grok-seeks-billions-for-alleged-copyright-infringement-5072658",
+      "published": "2026-12-08 07:05:41",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "China car sales drop 10.7% in November on weak domestic demand",
+      "link": "https://www.investing.com/news/stock-market-news/china-car-sales-drop-107-in-november-on-weak-domestic-demand-93CH-5072657",
+      "published": "2026-12-08 07:04:44",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "These AI-picked healthcare plays are now up +64% and +26%",
+      "link": "https://www.investing.com/news/stock-market-news/these-aipicked-healthcare-plays-are-now-up-64-and-26-5071987",
+      "published": "2026-12-08 07:03:37",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Ferrari CEO says car sales still below cap set to preserve exclusivity",
+      "link": "https://www.investing.com/news/stock-market-news/ferrari-ceo-says-car-sales-still-below-cap-set-to-preserve-exclusivity-5072649",
+      "published": "2026-12-08 07:00:22",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Japan stocks higher at close of trade; Nikkei 225 up 0.67%",
+      "link": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-067-5072644",
+      "published": "2026-12-08 07:00:04",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Nvidia lawyer says Megaspeed raised no \u2019red flags\u2019 during customer review",
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-5071965",
+      "published": "2026-12-08 06:54:20",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "New York Times sues Musk\u2019s\u00a0SpaceXSI for copyright infringement over AI training",
+      "link": "https://www.investing.com/news/stock-market-news/new-york-times-sues-musksspacexsi-for-copyright-infringement-over-ai-training-5072553",
+      "published": "2026-12-08 06:48:32",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Swiss Prime Site expects disposal gains of over CHF 60 mln in 2026",
+      "link": "https://www.investing.com/news/stock-market-news/swiss-prime-site-expects-disposal-gains-of-over-chf-60-mln-in-2026-93CH-5072630",
+      "published": "2026-12-08 06:32:41",
+      "source": "www.investing.com"
+    }
+  ],
+  "narratives": {
+    "ai_fear": {
+      "count": 0,
+      "examples": []
+    },
+    "ai_efficiency": {
+      "count": 0,
+      "examples": []
+    },
+    "leverage": {
+      "count": 0,
+      "examples": []
+    }
+  }
+}

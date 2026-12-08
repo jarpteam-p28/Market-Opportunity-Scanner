@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-08",
+  "names": {
+    "COST": {
+      "next_earnings": "2026-12-10",
+      "insiders_90d": null,
+      "options": null
+    },
+    "WTRG": {
+      "next_earnings": "2027-02-25",
+      "insiders_90d": null,
+      "options": null
+    },
+    "CSCO": {
+      "next_earnings": "2027-02-10",
+      "insiders_90d": null,
+      "options": null
+    },
+    "TTWO": {
+      "next_earnings": "2027-02-09",
+      "insiders_90d": null,
+      "options": null
+    },
+    "MSTR": {
+      "next_earnings": "2027-02-04",
+      "insiders_90d": null,
+      "options": null
+    },
+    "ORCL": {
+      "next_earnings": "2026-12-14",
+      "insiders_90d": null,
+      "options": null
+    },
+    "CRWV": {
+      "next_earnings": "2027-02-25",
+      "insiders_90d": null,
+      "options": null
+    },
+    "NVDA": {
+      "next_earnings": "2027-02-24",
+      "insiders_90d": null,
+      "options": null
+    },
+    "MSFT": {
+      "next_earnings": "2027-01-27",
+      "insiders_90d": null,
+      "options": null
+    },
+    "AMZN": {
+      "next_earnings": "2027-02-04",
+      "insiders_90d": null,
+      "options": null
+    },
+    "GOOGL": {
+      "next_earnings": "2027-02-03",
+      "insiders_90d": null,
+      "options": null
+    },
+    "META": {
+      "next_earnings": "2027-01-27",
+      "insiders_90d": null,
+      "options": null
+    },
+    "AAPL": {
+      "next_earnings": "2027-01-28",
+      "insiders_90d": null,
+      "options": null
+    },
+    "TSLA": {
+      "next_earnings": "2027-01-27",
+      "insiders_90d": null,
+      "options": null
+    },
+    "COCO": {
+      "next_earnings": "2027-02-17",
+      "insiders_90d": null,
+      "options": null
+    },
+    "SG": {
+      "next_earnings": "2027-02-25",
+      "insiders_90d": null,
+      "options": null
+    },
+    "CAVA": {
+      "next_earnings": "2027-02-23",
+      "insiders_90d": null,
+      "options": null
+    },
+    "BROS": {
+      "next_earnings": "2027-02-11",
+      "insiders_90d": null,
+      "options": null
+    },
+    "SBUX": {
+      "next_earnings": "2027-01-27",
+      "insiders_90d": null,
+      "options": null
+    },
+    "BIRK": {
+      "next_earnings": "2026-12-10",
+      "insiders_90d": null,
+      "options": null
+    },
+    "DECK": {
+      "next_earnings": "2027-01-28",
+      "insiders_90d": null,
+      "options": null
+    },
+    "ONON": {
+      "next_earnings": "2027-03-02",
+      "insiders_90d": null,
+      "options": null
+    },
+    "CROX": {
+      "next_earnings": "2027-02-11",
+      "insiders_90d": null,
+      "options": null
+    },
+    "ELF": {
+      "next_earnings": "2027-02-03",
+      "insiders_90d": null,
+      "options": null
+    },
+    "CELH": {
+      "next_earnings": "2027-02-25",
+      "insiders_90d": null,
+      "options": null
+    },
+    "NVO": {
+      "next_earnings": "2027-02-03",
+      "insiders_90d": null,
+      "options": null
+    },
+    "HIMS": {
+      "next_earnings": "2027-03-01",
+      "insiders_90d": null,
+      "options": null
+    },
+    "HOOD": {
+      "next_earnings": "2027-02-10",
+      "insiders_90d": null,
+      "options": null
+    },
+    "NTDOY": {
+      "next_earnings": "2027-02-02",
+      "insiders_90d": null,
+      "options": null
+    },
+    "MAT": {
+      "next_earnings": "2027-02-09",
+      "insiders_90d": null,
+      "options": null
+    },
+    "BBW": {
+      "next_earnings": "2027-03-11",
+      "insiders_90d": null,
+      "options": null
+    },
+    "DASH": {
+      "next_earnings": "2027-02-17",
+      "insiders_90d": null,
+      "options": null
+    },
+    "UBER": {
+      "next_earnings": "2027-02-03",
+      "insiders_90d": null,
+      "options": null
+    },
+    "SONY": {
+      "next_earnings": "2027-02-04",
+      "insiders_90d": null,
+      "options": null
+    }
+  },
+  "errors": [],
+  "apps": {
+    "charts": {
+      "DoorDash": {
+        "ticker": "DASH",
+        "top-free": 36
+      },
+      "Uber": {
+        "ticker": "UBER",
+        "top-free": 47
+      },
+      "Temu": {
+        "ticker": "PDD",
+        "top-free": 11
+      },
+      "Duolingo": {
+        "ticker": "DUOL",
+        "top-free": 78
+      },
+      "Airbnb": {
+        "ticker": "ABNB",
+        "top-free": 88
+      },
+      "Spotify": {
+        "ticker": "SPOT",
+        "top-free": 33
+      },
+      "Netflix": {
+        "ticker": "NFLX",
+        "top-free": 38
+      },
+      "Reddit": {
+        "ticker": "RDDT",
+        "top-free": 32
+      },
+      "Pinterest": {
+        "ticker": "PINS",
+        "top-free": 55
+      },
+      "Snapchat": {
+        "ticker": "SNAP",
+        "top-free": 71
+      },
+      "PayPal": {
+        "ticker": "PYPL",
+        "top-free": 45
+      },
+      "Cash App": {
+        "ticker": "XYZ",
+        "top-free": 51
+      },
+      "McDonald": {
+        "ticker": "MCD",
+        "top-free": 53
+      },
+      "Walmart": {
+        "ticker": "WMT",
+        "top-free": 26
+      },
+      "Target": {
+        "ticker": "TGT",
+        "top-free": 52
+      },
+      "Amazon Shopping": {
+        "ticker": "AMZN",
+        "top-free": 28
+      },
+      "Threads": {
+        "ticker": "META",
+        "top-free": 17
+      },
+      "Disney+": {
+        "ticker": "DIS",
+        "top-free": 73
+      }
+    },
+    "errors": [
+      "top-paid: 502 Server Error: Bad Gateway for url: https://rss.marketingtools.apple.com/api/v2/us/apps/top-paid/100/apps.json"
+    ]
+  }
+}
