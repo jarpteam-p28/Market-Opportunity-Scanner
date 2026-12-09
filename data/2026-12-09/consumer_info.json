@@ -1,0 +1,102 @@
+{
+  "9992.HK": {
+    "short_pct_float": null,
+    "mcap": 174490320896,
+    "name": "POP MART"
+  },
+  "BBW": {
+    "short_pct_float": 0.25129998,
+    "mcap": 248480992,
+    "name": "Build-A-Bear Workshop, Inc."
+  },
+  "BIRK": {
+    "short_pct_float": 0.1371,
+    "mcap": 5307156480,
+    "name": "Birkenstock Holding plc"
+  },
+  "BROS": {
+    "short_pct_float": 0.366,
+    "mcap": 5079342592,
+    "name": "Dutch Bros Inc."
+  },
+  "CAVA": {
+    "short_pct_float": 0.134,
+    "mcap": 7170683392,
+    "name": "CAVA Group, Inc."
+  },
+  "CELH": {
+    "short_pct_float": 0.1118,
+    "mcap": 8794525696,
+    "name": "Celsius Holdings, Inc."
+  },
+  "COCO": {
+    "short_pct_float": 0.1681,
+    "mcap": 3280030720,
+    "name": "The Vita Coco Company, Inc."
+  },
+  "CROX": {
+    "short_pct_float": 0.1046,
+    "mcap": 7194377728,
+    "name": "Crocs, Inc."
+  },
+  "DECK": {
+    "short_pct_float": 0.081099994,
+    "mcap": 10111109120,
+    "name": "Deckers Outdoor Corporation"
+  },
+  "ELF": {
+    "short_pct_float": 0.0749,
+    "mcap": 7284622848,
+    "name": "e.l.f. Beauty, Inc."
+  },
+  "HIMS": {
+    "short_pct_float": 0.26770002,
+    "mcap": 3338032640,
+    "name": "Hims & Hers Health, Inc."
+  },
+  "HOOD": {
+    "short_pct_float": 0.0468,
+    "mcap": 62476083200,
+    "name": "Robinhood Markets, Inc."
+  },
+  "MAT": {
+    "short_pct_float": 0.1499,
+    "mcap": 4219689984,
+    "name": "Mattel, Inc."
+  },
+  "NTDOY": {
+    "short_pct_float": null,
+    "mcap": 60090130432,
+    "name": "Nintendo Co., Ltd."
+  },
+  "NVO": {
+    "short_pct_float": 0.0128,
+    "mcap": 179420659712,
+    "name": "Novo Nordisk A/S"
+  },
+  "ONON": {
+    "short_pct_float": 0.098500006,
+    "mcap": 10346848256,
+    "name": "On Holding AG"
+  },
+  "SBUX": {
+    "short_pct_float": 0.0509,
+    "mcap": 123757854720,
+    "name": "Starbucks Corporation"
+  },
+  "SG": {
+    "short_pct_float": 0.2177,
+    "mcap": 1609355776,
+    "name": "Sweetgreen, Inc."
+  },
+  "TTWO": {
+    "short_pct_float": 0.0506,
+    "mcap": 44414529536,
+    "name": "Take-Two Interactive Software, "
+  },
+  "UHR.SW": {
+    "short_pct_float": null,
+    "mcap": 11257139200,
+    "name": "SWATCH GROUP I"
+  }
+}

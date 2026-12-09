@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-09",
+  "n": 50,
+  "errors": [],
+  "by_theme": {
+    "AI chips": [
+      {
+        "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+        "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+        "published": "Tue, 08 Dec 2026 22:20:00 GMT",
+        "source": "feeds.content.dowjones.io"
+      },
+      {
+        "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+        "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+        "published": "Tue, 08 Dec 2026 22:16:00 GMT",
+        "source": "feeds.content.dowjones.io"
+      },
+      {
+        "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+        "link": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+        "published": "Tue, 08 Dec 2026 15:16:12 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+        "link": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+        "published": "Tue, 08 Dec 2026 22:56:25 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+        "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+        "published": "Wed, 09 Dec 2026 03:22:14 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "US alleges Chinese CEO worked with\u00a0Megaspeed to divert Nvidia technology to China",
+        "link": "https://www.investing.com/news/stock-market-news/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-justice-department-says-5074274",
+        "published": "2026-12-09 05:36:15",
+        "source": "www.investing.com"
+      }
+    ],
+    "AI data centers": [],
+    "Power for AI": [],
+    "Nuclear": [],
+    "Water": [],
+    "Cooling": [],
+    "Copper & grid materials": [],
+    "AI software": [],
+    "Memory chips": [
+      {
+        "title": "Micron is gearing up for a historic stock-buyback push, \u2018but nobody believes it,\u2019 analyst says",
+        "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
+        "published": "Tue, 08 Dec 2026 22:26:00 GMT",
+        "source": "feeds.content.dowjones.io"
+      }
+    ],
+    "AI efficiency wave": [],
+    "Distribution moats": [],
+    "Crypto": [],
+    "Precious metals": [],
+    "Robotics": []
+  },
+  "latest": [
+    {
+      "title": "How to stop money anxiety from ruining your holidays",
+      "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+      "published": "Wed, 09 Dec 2026 04:08:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+      "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+      "published": "Wed, 09 Dec 2026 02:30:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
+      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "published": "Wed, 09 Dec 2026 02:15:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Lululemon is staring down yet another reset: \u2018Our beloved icons became stale\u2019",
+      "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+      "published": "Wed, 09 Dec 2026 01:03:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
+      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+      "published": "Wed, 09 Dec 2026 00:31:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Tesla\u2019s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+      "link": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
+      "published": "Tue, 08 Dec 2026 23:15:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Micron is gearing up for a historic stock-buyback push, \u2018but nobody believes it,\u2019 analyst says",
+      "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
+      "published": "Tue, 08 Dec 2026 22:26:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "A new batch of SpaceX shares will soon hit the market. Here\u2019s what to know about the next lockup expiration.",
+      "link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
+      "published": "Tue, 08 Dec 2026 22:24:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+      "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+      "published": "Tue, 08 Dec 2026 22:20:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+      "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+      "published": "Tue, 08 Dec 2026 22:16:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+      "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+      "published": "Wed, 09 Dec 2026 03:01:08 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+      "published": "Wed, 09 Dec 2026 06:03:11 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+      "link": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
+      "published": "Wed, 09 Dec 2026 06:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+      "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+      "published": "Wed, 09 Dec 2026 02:19:47 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+      "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "published": "Wed, 09 Dec 2026 03:58:35 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+      "link": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
+      "published": "Wed, 09 Dec 2026 04:12:45 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+      "link": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+      "published": "Wed, 09 Dec 2026 04:59:38 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+      "link": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+      "published": "Tue, 08 Dec 2026 15:16:12 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+      "link": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+      "published": "Tue, 08 Dec 2026 22:56:25 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+      "link": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+      "published": "Wed, 09 Dec 2026 00:43:18 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Congress scrambles to avoid government shutdown looming days away",
+      "link": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+      "published": "Tue, 08 Dec 2026 23:16:52 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+      "link": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
+      "published": "Tue, 08 Dec 2026 20:09:30 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "published": "Wed, 09 Dec 2026 03:22:14 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+      "published": "Tue, 08 Dec 2026 19:52:12 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+      "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+      "published": "Tue, 08 Dec 2026 23:58:53 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Why we're raising our J&J price target \u2014 plus, Boeing's latest deliveries",
+      "link": "https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html",
+      "published": "Tue, 08 Dec 2026 20:26:50 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Lululemon says it will exit footwear category, reports declining sales",
+      "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+      "published": "Tue, 08 Dec 2026 23:19:51 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+      "link": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
+      "published": "Tue, 08 Dec 2026 16:58:06 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
+      "link": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
+      "published": "Tue, 08 Dec 2026 21:49:12 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "White House communications director Steven Cheung to step down",
+      "link": "https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html",
+      "published": "Tue, 08 Dec 2026 19:52:18 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+      "link": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
+      "published": "Tue, 08 Dec 2026 19:59:07 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+      "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "published": "Tue, 08 Dec 2026 17:13:26 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Young people are \u2018hobbymaxxing.\u2019 Financial planners share how much to spend on a new hobby",
+      "link": "https://www.cnbc.com/make-it/2026/12/08/how-much-spend-on-hobbies-budget.html",
+      "published": "Tue, 08 Dec 2026 20:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "NYC pied-\u00e0-terre tax: The biggest bills and taxpayers",
+      "link": "https://www.cnbc.com/2026/12/08/nyc-pied-terre-tax-the-biggest-bills-and-taxpayers.html",
+      "published": "Tue, 08 Dec 2026 19:50:30 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
+      "link": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
+      "published": "Tue, 08 Dec 2026 15:27:32 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+      "published": "Tue, 08 Dec 2026 14:32:57 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
+      "link": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+      "published": "Tue, 08 Dec 2026 16:48:19 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Amazon testing four-legged delivery robots in Austin",
+      "link": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+      "published": "Tue, 08 Dec 2026 19:33:16 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
+      "link": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
+      "published": "Tue, 08 Dec 2026 15:48:48 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Congress eyes first farm bill passage since 2018",
+      "link": "https://www.cnbc.com/2026/12/08/farm-bill-congress-groceries-ethanol.html",
+      "published": "Tue, 08 Dec 2026 13:51:48 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Tesla, SpaceX slam brakes on merger talks; Elon Musk\u2019s AI plans dented",
+      "link": "https://www.investing.com/news/stock-market-news/instant-view-tesla-spacex-end-merger-talks-5070793",
+      "published": "2026-12-09 05:54:18",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Olam Group sells Arise P&L stake for up to $185 mln",
+      "link": "https://www.investing.com/news/stock-market-news/olam-group-sells-arise-pl-stake-for-up-to-185-mln-93CH-5075416",
+      "published": "2026-12-09 05:46:04",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "US alleges Chinese CEO worked with\u00a0Megaspeed to divert Nvidia technology to China",
+      "link": "https://www.investing.com/news/stock-market-news/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-justice-department-says-5074274",
+      "published": "2026-12-09 05:36:15",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Australia stocks lower at close of trade; S&P/ASX 200 down 0.56%",
+      "link": "https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-056-5075403",
+      "published": "2026-12-09 05:30:05",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Why is F&F Holdings stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-ff-holdings-stock-surging-today-93CH-5075391",
+      "published": "2026-12-09 05:14:48",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Why is Kolon TissueGene stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-kolon-tissuegene-stock-surging-today-93CH-5075390",
+      "published": "2026-12-09 05:14:03",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Why is China Resources Land stock tumbling today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-china-resources-land-stock-tumbling-today-93CH-5075389",
+      "published": "2026-12-09 05:13:31",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Anthropic to stop users from developing new or improved code-breaking methods",
+      "link": "https://www.investing.com/news/stock-market-news/us-national-security-agency-says-it-is-collaborating-with-ai-companies-to-defend-against-foreign-spies-5074203",
+      "published": "2026-12-09 05:12:35",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Megaport shares rebound as company says cyber breach has no material impact",
+      "link": "https://www.investing.com/news/stock-market-news/megaport-shares-rebound-as-company-says-cyber-breach-has-no-material-impact-5075388",
+      "published": "2026-12-09 05:09:40",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Analysis-Huafa woes spotlight debt risks in China\u2019s property-hit local governments",
+      "link": "https://www.investing.com/news/stock-market-news/analysishuafa-woes-spotlight-debt-risks-in-chinas-propertyhit-local-governments-5075374",
+      "published": "2026-12-09 05:06:16",
+      "source": "www.investing.com"
+    }
+  ],
+  "narratives": {
+    "ai_fear": {
+      "count": 0,
+      "examples": []
+    },
+    "ai_efficiency": {
+      "count": 0,
+      "examples": []
+    },
+    "leverage": {
+      "count": 0,
+      "examples": []
+    }
+  }
+}
