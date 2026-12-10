@@ -1,0 +1,394 @@
+{
+  "date": "2026-12-10",
+  "n": 50,
+  "errors": [],
+  "by_theme": {
+    "AI chips": [
+      {
+        "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+        "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+        "published": "Thu, 10 Dec 2026 01:05:00 GMT",
+        "source": "feeds.content.dowjones.io"
+      },
+      {
+        "title": "Jensen Huang\u2019s Nvidia pay is now just $1 \u2014 while his fellow executives get big bonuses if they stay on",
+        "link": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
+        "published": "Wed, 09 Dec 2026 22:52:00 GMT",
+        "source": "feeds.content.dowjones.io"
+      },
+      {
+        "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+        "link": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+        "published": "Thu, 10 Dec 2026 07:18:01 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Nvidia\u2019s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+        "link": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+        "published": "Thu, 10 Dec 2026 03:13:46 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+        "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+        "published": "Wed, 09 Dec 2026 23:53:13 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Nvidia prioritized growth over governance. Now it's paying the price",
+        "link": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
+        "published": "Wed, 09 Dec 2026 19:51:39 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Nvidia shares muted after delayed 10-Q filing warns of \"material\" fines",
+        "link": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580",
+        "published": "2026-12-10 09:46:26",
+        "source": "www.investing.com"
+      }
+    ],
+    "AI data centers": [],
+    "Power for AI": [],
+    "Nuclear": [
+      {
+        "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+        "link": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
+        "published": "Thu, 10 Dec 2026 03:25:23 GMT",
+        "source": "www.cnbc.com"
+      }
+    ],
+    "Water": [],
+    "Cooling": [],
+    "Copper & grid materials": [],
+    "AI software": [],
+    "Memory chips": [],
+    "AI efficiency wave": [],
+    "Distribution moats": [],
+    "Crypto": [],
+    "Precious metals": [],
+    "Robotics": [
+      {
+        "title": "Why is AMC Robotics stock climbing today?",
+        "link": "https://www.investing.com/news/stock-market-news/why-is-amc-robotics-stock-climbing-today-93CH-5078586",
+        "published": "2026-12-10 09:42:49",
+        "source": "www.investing.com"
+      }
+    ]
+  },
+  "latest": [
+    {
+      "title": "Is AI finally catching up to Photoshop? Adobe\u2019s weak 2027 revenue outlook sends the stock tumbling.",
+      "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+      "published": "Thu, 10 Dec 2026 10:02:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Broadcom\u2019s stock rises as the chip maker expects revenue to double \u2014 as analyst says SpaceX is mystery client",
+      "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+      "published": "Thu, 10 Dec 2026 09:28:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "published": "Thu, 10 Dec 2026 02:00:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "I\u2019m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+      "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+      "published": "Thu, 10 Dec 2026 01:45:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+      "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+      "published": "Thu, 10 Dec 2026 01:05:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already \u2018postquantum resilient\u2019",
+      "link": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
+      "published": "Wed, 09 Dec 2026 23:24:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Jensen Huang\u2019s Nvidia pay is now just $1 \u2014 while his fellow executives get big bonuses if they stay on",
+      "link": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
+      "published": "Wed, 09 Dec 2026 22:52:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Microsoft\u2019s stock just had its worst day since June. Here\u2019s why.",
+      "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
+      "published": "Wed, 09 Dec 2026 22:38:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "More dads are using paternity leave to save their families thousands of dollars \u2014 but they still have to win the \u2018boss lottery\u2019",
+      "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+      "published": "Wed, 09 Dec 2026 22:33:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+      "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+      "published": "Wed, 09 Dec 2026 22:27:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Nipah virus kills five in India, puts nearly 700 in quarantine \u2014 what makes it so deadly?",
+      "link": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
+      "published": "Thu, 10 Dec 2026 07:55:47 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+      "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+      "published": "Thu, 10 Dec 2026 07:24:51 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Rubio says Zelenskyy \u2018ungrateful\u2019 to Trump, offers grim view of talks to end Russia-Ukraine war",
+      "link": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
+      "published": "Thu, 10 Dec 2026 09:16:23 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+      "link": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+      "published": "Thu, 10 Dec 2026 07:18:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+      "link": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
+      "published": "Thu, 10 Dec 2026 03:25:23 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+      "link": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
+      "published": "Thu, 10 Dec 2026 09:51:53 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
+      "link": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
+      "published": "Thu, 10 Dec 2026 06:34:35 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+      "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
+      "published": "Wed, 09 Dec 2026 14:24:02 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant\u2019s NYC network",
+      "link": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+      "published": "Thu, 10 Dec 2026 05:47:09 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Princess Diana\u2019s \u2018revenge dress\u2019 fetches $7.2 million, topping Marilyn Monroe's dress auction record",
+      "link": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
+      "published": "Thu, 10 Dec 2026 04:38:54 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+      "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+      "published": "Wed, 09 Dec 2026 20:11:16 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "TSMC\u2019s November sales jump as AI chip demand stays strong",
+      "link": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+      "published": "Thu, 10 Dec 2026 05:56:26 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
+      "link": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html",
+      "published": "Wed, 09 Dec 2026 23:17:22 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "link": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+      "published": "Wed, 09 Dec 2026 23:24:09 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+      "link": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
+      "published": "Wed, 09 Dec 2026 20:26:38 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Nvidia\u2019s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+      "link": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+      "published": "Thu, 10 Dec 2026 03:13:46 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors",
+      "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+      "published": "Wed, 09 Dec 2026 22:59:12 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Inside India newsletter: Modi is turning Trump\u2019s trade war into trade deals for India",
+      "link": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+      "published": "Thu, 10 Dec 2026 05:41:52 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "The Fed comes out more hawkish \u2014 plus, we're making 2 price target hikes",
+      "link": "https://www.cnbc.com/investingclub/2026/12/09/the-fed-comes-out-more-hawkish-plus-were-making-2-price-target-hikes.html",
+      "published": "Wed, 09 Dec 2026 20:11:45 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Senate stumbles on funding proposal, as shutdown looms",
+      "link": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+      "published": "Thu, 10 Dec 2026 00:08:43 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+      "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "published": "Wed, 09 Dec 2026 23:53:13 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
+      "link": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
+      "published": "Thu, 10 Dec 2026 00:19:35 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Nvidia prioritized growth over governance. Now it's paying the price",
+      "link": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
+      "published": "Wed, 09 Dec 2026 19:51:39 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "published": "Wed, 09 Dec 2026 23:12:12 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "House advances bill to curb congressional stock trading, with few legislative days left",
+      "link": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
+      "published": "Wed, 09 Dec 2026 23:24:29 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Principal outage: What to know as some customers can't access funds",
+      "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+      "published": "Wed, 09 Dec 2026 22:06:30 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+      "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+      "published": "Wed, 09 Dec 2026 21:38:45 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+      "link": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+      "published": "Wed, 09 Dec 2026 21:40:03 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead",
+      "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+      "published": "Wed, 09 Dec 2026 22:31:06 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+      "link": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
+      "published": "Wed, 09 Dec 2026 14:31:10 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Nvidia shares muted after delayed 10-Q filing warns of \"material\" fines",
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580",
+      "published": "2026-12-10 09:46:26",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Maersk warns transport fuel costs to stay high into Q1 2027",
+      "link": "https://www.investing.com/news/stock-market-news/maersk-warns-transport-fuel-costs-to-stay-high-into-q1-2027-93CH-5078591",
+      "published": "2026-12-10 09:45:13",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Why is AMC Robotics stock climbing today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-amc-robotics-stock-climbing-today-93CH-5078586",
+      "published": "2026-12-10 09:42:49",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Why is Oxford Industries stock crashing today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-oxford-industries-stock-crashing-today-93CH-5078585",
+      "published": "2026-12-10 09:41:05",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Forget 90x Chip Stocks: Western Digital Is Growing Sales 64% at 11x",
+      "link": "https://www.investing.com/news/stock-market-news/forget-90x-chip-stocks-western-digital-is-growing-sales-64-at-11x-5076699",
+      "published": "2026-12-10 09:37:25",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Cyber Stocks Are Trading at 800x P/E, Yet Check Point Sits at 21x Earnings",
+      "link": "https://www.investing.com/news/stock-market-news/cyber-stocks-are-trading-at-800x-pe-yet-check-point-sits-at-21x-earnings-5076657",
+      "published": "2026-12-10 09:36:59",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Why Corporate IT Teams Can\u2019t Turn Off PagerDuty\u2014Even in a Downturn",
+      "link": "https://www.investing.com/news/stock-market-news/why-corporate-it-teams-cant-turn-off-pagerdutyeven-in-a-downturn-5076630",
+      "published": "2026-12-10 09:36:23",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Nestl\u00e9 reports unauthorized access to company data",
+      "link": "https://www.investing.com/news/stock-market-news/nestle-reports-unauthorized-access-to-company-data-93CH-5078579",
+      "published": "2026-12-10 09:32:59",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "The Hidden Tech Distributor Behind America\u2019s PC Upgrade Boom",
+      "link": "https://www.investing.com/news/stock-market-news/the-hidden-tech-distributor-behind-americas-pc-upgrade-boom-5076704",
+      "published": "2026-12-10 09:31:54",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Only 1 in 10 large firms use frontier AI for cyber defence despite hacker fears, survey shows",
+      "link": "https://www.investing.com/news/stock-market-news/only-1-in-10-large-firms-use-frontier-ai-for-cyber-defence-despite-hacker-fears-survey-shows-5078574",
+      "published": "2026-12-10 09:30:23",
+      "source": "www.investing.com"
+    }
+  ],
+  "narratives": {
+    "ai_fear": {
+      "count": 0,
+      "examples": []
+    },
+    "ai_efficiency": {
+      "count": 0,
+      "examples": []
+    },
+    "leverage": {
+      "count": 0,
+      "examples": []
+    }
+  }
+}
