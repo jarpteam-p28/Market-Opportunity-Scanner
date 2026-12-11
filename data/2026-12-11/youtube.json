@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-11",
+  "terms": {
+    "coconut water": {
+      "ticker": "COCO",
+      "videos": 5,
+      "views_30d_top5": 135129,
+      "comments_read": 30,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "sweetgreen": {
+      "ticker": "SG",
+      "videos": 5,
+      "views_30d_top5": 2702,
+      "comments_read": 0,
+      "intent_per_100": null,
+      "scare_per_100": null,
+      "examples": []
+    },
+    "cava": {
+      "ticker": "CAVA",
+      "videos": 5,
+      "views_30d_top5": 632945,
+      "comments_read": 243,
+      "intent_per_100": 4.1,
+      "scare_per_100": 0.4,
+      "examples": [
+        "our society is fucked if there\u2019s a line outside for cava",
+        "a bread line in russia during ww2 rationing is shorter than this line. not for me thanks.",
+        "why tf is their a line \ud83d\ude02"
+      ]
+    },
+    "dutch bros": {
+      "ticker": "BROS",
+      "videos": 5,
+      "views_30d_top5": 697310,
+      "comments_read": 301,
+      "intent_per_100": 0.7,
+      "scare_per_100": 0.3,
+      "examples": [
+        "sick video bro but my jaw dropped after i saw those eyebrows \ud83e\udd23\ud83e\udd23\ud83e\udd23",
+        "alternate title: 2 high grown chads hanging out at a kids trampoline park",
+        "fully thought you guys would be better on trampolines lmao, i thought every kid in the netherlands did gtramp growing up"
+      ]
+    },
+    "starbucks": {
+      "ticker": "SBUX",
+      "videos": 5,
+      "views_30d_top5": 7349017,
+      "comments_read": 382,
+      "intent_per_100": 5.8,
+      "scare_per_100": 1.3,
+      "examples": [
+        "starbucks is nasty rotten beans.  then they cover with fake chemicals",
+        "the hype for these cups seems fake",
+        "ppl have replaced buying cigarettes at $8 a pack for a coffee at the same price. if you smoke and drink coffee your bank manager wants to have a chat with you."
+      ]
+    },
+    "birkenstock": {
+      "ticker": "BIRK",
+      "videos": 5,
+      "views_30d_top5": 23164,
+      "comments_read": 16,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "hoka": {
+      "ticker": "DECK",
+      "videos": 5,
+      "views_30d_top5": 80837,
+      "comments_read": 97,
+      "intent_per_100": 8.2,
+      "scare_per_100": 0.0,
+      "examples": [
+        "thanks! this is the most informative comparision i ever seen on this topic. i have huge problems finding shoes that fit since  i overpronate moderately and weig",
+        "team brooks all the way. i walked around southern japan for a week with the brooks ghost max 4, and it never let me down with all-day comfort after over 20,000 ",
+        "my right foot pronates more than my left and there\u2019s tensile plantar. i have flat feet too. i guess gaviota 6 or beast for me. there\u2019s a leather version of the "
+      ]
+    },
+    "on running shoes": {
+      "ticker": "ONON",
+      "videos": 5,
+      "views_30d_top5": 499992,
+      "comments_read": 214,
+      "intent_per_100": 10.3,
+      "scare_per_100": 0.0,
+      "examples": [
+        "2026 is the year i fully transitioned to chinese shoes. i bought a complete rotation (leili 2.0, dynafish xiaonian, mega3pro and c202 g9 2) for about us$228. in",
+        "i'm chinese and i bought my pair of li-ning red hare 9 ultra thanks to your recommendation. \nand this is a better pair than superblast in my opinion. what a cra",
+        "love these best of videos and always wait for yours, ben. the fact you buy every single pair means you are 100% unbiased. also, just started buying your running"
+      ]
+    },
+    "crocs": {
+      "ticker": "CROX",
+      "videos": 5,
+      "views_30d_top5": 7112005,
+      "comments_read": 244,
+      "intent_per_100": 0.0,
+      "scare_per_100": 1.2,
+      "examples": [
+        "if she would've went to the office she would've been given a citation and banned from the store. crocs.",
+        "se sorprenden por crocs fake",
+        "fake r\u00f4le\nhahaha"
+      ]
+    },
+    "elf cosmetics": {
+      "ticker": "ELF",
+      "videos": 5,
+      "views_30d_top5": 3802043,
+      "comments_read": 156,
+      "intent_per_100": 16.0,
+      "scare_per_100": 0.6,
+      "examples": [
+        "i was just looking for a hydrating primer. i will check out the gold line. thank you.\u2764",
+        "i wanted to try the gold line, but was afraid it would be too shiny.  i was wrong. those blush pallets are so pretty. i wonder if they are dupes for the dior pa",
+        "hi laura i do follow you but don\u2019t comment on all your videos i like to watch your video and i like the elf\u2019s makeup i was in florida last week and i when to ta"
+      ]
+    },
+    "celsius energy drink": {
+      "ticker": "CELH",
+      "videos": 5,
+      "views_30d_top5": 32048,
+      "comments_read": 83,
+      "intent_per_100": 1.2,
+      "scare_per_100": 1.2,
+      "examples": [
+        "you don't need it. your workout should givr you plenty of energy. liver warning",
+        "for some reason i get really sick when i drink anything caffeine but celcius does have the best flavors"
+      ]
+    },
+    "swatch": {
+      "ticker": "UHR.SW",
+      "videos": 5,
+      "views_30d_top5": 124808,
+      "comments_read": 119,
+      "intent_per_100": 12.6,
+      "scare_per_100": 0.8,
+      "examples": [
+        "the japanese watchmakers seiko, casio, and citizen have focused on innovation and value, while the swiss have focused on raising prices and creating false short",
+        "that\u2019s a shame. i bought a longines high accuracy quartz with a perpetual calendar and absolutely love it! of course i got it from jomashop.",
+        "i can find almost every popular tissot/hamilton in my country easily , meanwhile seikos most popular models are sold out everywhere and need to be purchased out"
+      ]
+    },
+    "ozempic": {
+      "ticker": "NVO",
+      "videos": 5,
+      "views_30d_top5": 693322,
+      "comments_read": 154,
+      "intent_per_100": 4.5,
+      "scare_per_100": 1.3,
+      "examples": [
+        "i hope that if used in children, it's done so very strictly. i can easily see some parents projecting their eating disorder onto their kids like this. kids alre",
+        "it\u2019s good to know what doses would happen to work in children and what would happen if they took too much etc. it\u2019s a bit early for them to be using that drug, ",
+        "if a child is way too obese, if they aren't sick of something like a thyroid gland issue, it's 100% the parents fault and they should be held accountable."
+      ]
+    },
+    "hims": {
+      "ticker": "HIMS",
+      "videos": 5,
+      "views_30d_top5": 12483,
+      "comments_read": 25,
+      "intent_per_100": 8.0,
+      "scare_per_100": 0.0,
+      "examples": [
+        "great job dr.candles! keep them coming!\nsold hims at $28. buying rocket lab, nebius and asts.   hoping to make good profits by 2030.",
+        "they say they turned down marketing but sg and a at record level up 26 precent yoy yet subscriber growth is flat. i think its a good investment as they build th"
+      ]
+    },
+    "robinhood": {
+      "ticker": "HOOD",
+      "videos": 5,
+      "views_30d_top5": 325380,
+      "comments_read": 120,
+      "intent_per_100": 4.2,
+      "scare_per_100": 0.8,
+      "examples": [
+        "literally, every single person on youtube right now is screaming crash....it's already crashed. \ud83d\ude44.\n\ni love people that are extremely wealthy casually screaming ",
+        "i dunno if the market guy's telling you to sell it's because he's buying at the bottom. hedge your positions with options rather than sell if you believe in you",
+        "they will have korean stocks once all the big guys have bought enough to dump on all the new consumers"
+      ]
+    },
+    "pokemon cards": {
+      "ticker": "NTDOY",
+      "videos": 5,
+      "views_30d_top5": 1412746,
+      "comments_read": 263,
+      "intent_per_100": 6.5,
+      "scare_per_100": 3.8,
+      "examples": [
+        "even tho that they are fake they have some good details on it",
+        "and i also have a pack of golden cards they\u2019re fake one rainbow me too. it\u2019s fake. it doesn\u2019t say what you from.",
+        "bro, you got scammed those are fake cards"
+      ]
+    },
+    "gta 6": {
+      "ticker": "TTWO",
+      "videos": 5,
+      "views_30d_top5": 656904,
+      "comments_read": 264,
+      "intent_per_100": 3.0,
+      "scare_per_100": 0.4,
+      "examples": [
+        "i feel like a lot of the complaints that the game has \"nothing to do\" is due to a new generation of gamers who *require being told what to do in order to have f",
+        "@tgg did you know you can drag race npc drivers at the lights? if you rev your engine next to a stopped npc at a red light, sometimes the adjacent driver will s",
+        "it is so annoying trying to stealth a complex with both characters and one is always in the damn line of fire of the other. \n\ni was so pissed when i first told "
+      ]
+    },
+    "labubu": {
+      "ticker": "9992.HK",
+      "videos": 5,
+      "views_30d_top5": 673436,
+      "comments_read": 201,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "uggs": {
+      "ticker": "DECK",
+      "videos": 5,
+      "views_30d_top5": 580294,
+      "comments_read": 202,
+      "intent_per_100": 3.5,
+      "scare_per_100": 1.0,
+      "examples": [
+        "fr like i\u2019m a nice highschooler and i have two pairs of uggs, both of which are fake, but like does that even matter like why are we reading so much into owning",
+        "the first time i bought uggs, the girl told me they are not meant to be worn in rain or snow. so i never did and i still have them and they\u2019re pretty much in th",
+        "meanwhile, the british-made doc martens 1490s my dad bought me for christmas in 1996 still fit and i still wear them every day."
+      ]
+    },
+    "barbie": {
+      "ticker": "MAT",
+      "videos": 5,
+      "views_30d_top5": 8635181,
+      "comments_read": 3,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "build a bear": {
+      "ticker": "BBW",
+      "videos": 5,
+      "views_30d_top5": 2283453,
+      "comments_read": 253,
+      "intent_per_100": 0.8,
+      "scare_per_100": 0.8,
+      "examples": [
+        "on my sixth birthday it was literally my first birthday party because every single other year my nana was sick so it was the best one that i've ever had and i l",
+        "why do you have a listing linked that's a fake build a bear?",
+        "i dont like these weird shaped bears and i dont like the licensed characters much either.  the point of build a bear is to make a custom bear from scratch but t"
+      ]
+    }
+  },
+  "errors": []
+}

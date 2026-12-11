@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-11",
+  "n": 50,
+  "errors": [],
+  "by_theme": {
+    "AI chips": [
+      {
+        "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang\u2019s return",
+        "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
+        "published": "Thu, 10 Dec 2026 22:41:00 GMT",
+        "source": "feeds.content.dowjones.io"
+      },
+      {
+        "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+        "link": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
+        "published": "Thu, 10 Dec 2026 22:25:00 GMT",
+        "source": "feeds.content.dowjones.io"
+      },
+      {
+        "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+        "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+        "published": "Thu, 10 Dec 2026 22:53:34 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Nvidia\u2019s China problem: A map through the indictments",
+        "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+        "published": "Thu, 10 Dec 2026 17:31:32 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Nvidia stock erases gains sparked by Jensen Huang\u2019s surprise return",
+        "link": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
+        "published": "Thu, 10 Dec 2026 21:03:54 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+        "link": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+        "published": "Thu, 10 Dec 2026 18:25:01 GMT",
+        "source": "www.cnbc.com"
+      }
+    ],
+    "AI data centers": [],
+    "Power for AI": [],
+    "Nuclear": [],
+    "Water": [],
+    "Cooling": [],
+    "Copper & grid materials": [],
+    "AI software": [],
+    "Memory chips": [],
+    "AI efficiency wave": [],
+    "Distribution moats": [],
+    "Crypto": [],
+    "Precious metals": [],
+    "Robotics": [
+      {
+        "title": "Forward-deployed engineers: The six-figure AI job companies can\u2019t fill",
+        "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+        "published": "Fri, 11 Dec 2026 06:00:01 GMT",
+        "source": "www.cnbc.com"
+      }
+    ]
+  },
+  "latest": [
+    {
+      "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+      "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+      "published": "Fri, 11 Dec 2026 10:47:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million",
+      "link": "https://www.marketwatch.com/story/chris-pratt-and-katherine-schwarzenegger-sell-pacific-palisades-mansion-for-17-million-920d8825?mod=mw_rss_topstories",
+      "published": "Fri, 11 Dec 2026 10:02:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "published": "Fri, 11 Dec 2026 10:00:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+      "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+      "published": "Fri, 11 Dec 2026 09:32:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "GameStop\u2019s stock drops 13% after the company proposes more than doubling its share count",
+      "link": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
+      "published": "Fri, 11 Dec 2026 00:16:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Costco says it\u2019s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+      "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+      "published": "Thu, 10 Dec 2026 23:32:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+      "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+      "published": "Thu, 10 Dec 2026 22:45:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang\u2019s return",
+      "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
+      "published": "Thu, 10 Dec 2026 22:41:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+      "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+      "published": "Thu, 10 Dec 2026 22:26:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+      "link": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
+      "published": "Thu, 10 Dec 2026 22:25:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+      "published": "Fri, 11 Dec 2026 10:43:59 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+      "link": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+      "published": "Fri, 11 Dec 2026 09:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+      "link": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+      "published": "Fri, 11 Dec 2026 10:58:42 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+      "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+      "published": "Thu, 10 Dec 2026 22:53:34 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Prediction markets whiff on Time \u2018Person of the Year\u2019 after Dario Amodei revealed as winner",
+      "link": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+      "published": "Thu, 10 Dec 2026 21:12:47 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Treasury yields slide as investors seek shelter from stock sell-off",
+      "link": "https://www.cnbc.com/2026/12/11/treasury-yields-bonds-fed.html",
+      "published": "Fri, 11 Dec 2026 10:40:30 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+      "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+      "published": "Thu, 10 Dec 2026 19:51:51 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+      "link": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+      "published": "Thu, 10 Dec 2026 18:22:39 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Quantumania: How quantum computers work and why they could threaten digital security",
+      "link": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
+      "published": "Fri, 11 Dec 2026 06:02:14 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Forward-deployed engineers: The six-figure AI job companies can\u2019t fill",
+      "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+      "published": "Fri, 11 Dec 2026 06:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Michigan auto industry under pressure from China, Southern states",
+      "link": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
+      "published": "Thu, 10 Dec 2026 21:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
+      "link": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
+      "published": "Fri, 11 Dec 2026 00:56:16 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+      "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+      "published": "Fri, 11 Dec 2026 00:22:24 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+      "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+      "published": "Thu, 10 Dec 2026 21:36:33 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+      "link": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+      "published": "Thu, 10 Dec 2026 23:09:59 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Nvidia\u2019s China problem: A map through the indictments",
+      "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+      "published": "Thu, 10 Dec 2026 17:31:32 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Costco keeps its comeback alive, and we\u2019re raising our price target after a solid quarter",
+      "link": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
+      "published": "Fri, 11 Dec 2026 01:16:12 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
+      "link": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
+      "published": "Thu, 10 Dec 2026 19:35:59 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Nasdaq, Cboe accelerate Wall Street\u2019s push into tokenized securities",
+      "link": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
+      "published": "Thu, 10 Dec 2026 20:59:16 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Skydance strikes exclusive partnership with James Cameron\u2019s Lightstorm",
+      "link": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
+      "published": "Thu, 10 Dec 2026 20:48:22 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+      "link": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+      "published": "Fri, 11 Dec 2026 10:32:28 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+      "link": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
+      "published": "Fri, 11 Dec 2026 07:02:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Nvidia stock erases gains sparked by Jensen Huang\u2019s surprise return",
+      "link": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
+      "published": "Thu, 10 Dec 2026 21:03:54 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+      "link": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+      "published": "Thu, 10 Dec 2026 18:25:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+      "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+      "published": "Fri, 11 Dec 2026 01:35:49 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
+      "link": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
+      "published": "Thu, 10 Dec 2026 19:47:19 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Here's the inflation breakdown for November 2026 \u2014 in one chart",
+      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+      "published": "Thu, 10 Dec 2026 19:05:08 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Cramer's lightning round: Buy Nextpower",
+      "link": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html",
+      "published": "Thu, 10 Dec 2026 23:50:58 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump says Fed Chairman Warsh \u2018doesn\u2019t want to take on the board\u2019",
+      "link": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+      "published": "Thu, 10 Dec 2026 17:06:47 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "published": "Thu, 10 Dec 2026 22:57:36 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Exclusive-Europeans split on Tesla\u2019s self-driving tech as EU vote nears",
+      "link": "https://www.investing.com/news/stock-market-news/exclusiveeuropeans-split-on-teslas-selfdriving-tech-as-eu-vote-nears-5081177",
+      "published": "2026-12-11 10:49:20",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Exclusive-Megaspeed disavowed indicted Chinese exec, but records show business dealings",
+      "link": "https://www.investing.com/news/stock-market-news/exclusivemegaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings-5080275",
+      "published": "2026-12-11 10:49:05",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "US Labor Department suspends Kroger green card applications, investigates foreign hiring",
+      "link": "https://www.investing.com/news/stock-market-news/us-labor-department-suspends-kroger-green-card-applications-investigates-foreign-hiring-5080991",
+      "published": "2026-12-11 10:48:37",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "FINAL HOUR: Get 55% off InvestingPro before our Cyber Monday Extended Sale ends",
+      "link": "https://www.investing.com/news/stock-market-news/final-hour-get-55-off-investingpro-before-our-cyber-monday-extended-sale-ends-5081505",
+      "published": "2026-12-11 10:44:30",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in",
+      "link": "https://www.investing.com/news/stock-market-news/can-the-us-stock-market-withstand-another-two-fed-rate-hikes-ubs-weighs-in-5081504",
+      "published": "2026-12-11 10:42:15",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Tech stocks stabilize after broad selloff sparked by AI, rate anxiety",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5080820",
+      "published": "2026-12-11 10:40:46",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Why is Magnum Ice Cream stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-magnum-ice-cream-stock-surging-today-93CH-5081494",
+      "published": "2026-12-11 10:39:48",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Family behind Lego to take full ownership of Legoland, Madame Tussauds owner Merlin",
+      "link": "https://www.investing.com/news/stock-market-news/lego-to-take-full-ownership-of-legoland-madame-tussauds-owner-merlin-5081460",
+      "published": "2026-12-11 10:36:21",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Gold prices bounce as dollar, yields dip amid stock market selloff",
+      "link": "https://www.investing.com/news/stock-market-news/gold-prices-extend-losses-as-sticky-us-inflation-strengthens-fed-hike-bets-5080807",
+      "published": "2026-12-11 10:31:26",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "CYBER MONDAY EXTENDED SALE ENDS SOON: ONLY HOURS TO GO to get 55% off InvestingPro",
+      "link": "https://www.investing.com/news/stock-market-news/cyber-monday-extended-sale-ends-soon-only-hours-to-go-to-get-55-off-investingpro-5081475",
+      "published": "2026-12-11 10:31:14",
+      "source": "www.investing.com"
+    }
+  ],
+  "narratives": {
+    "ai_fear": {
+      "count": 0,
+      "examples": []
+    },
+    "ai_efficiency": {
+      "count": 0,
+      "examples": []
+    },
+    "leverage": {
+      "count": 0,
+      "examples": []
+    }
+  }
+}
