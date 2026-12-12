@@ -1,0 +1,370 @@
+{
+  "date": "2026-12-12",
+  "n": 50,
+  "errors": [],
+  "by_theme": {
+    "AI chips": [
+      {
+        "title": "Nvidia is changing the way it supplies its new chips. Here\u2019s what that could mean for revenue.",
+        "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+        "published": "Fri, 11 Dec 2026 22:27:00 GMT",
+        "source": "feeds.content.dowjones.io"
+      },
+      {
+        "title": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+        "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+        "published": "Fri, 11 Dec 2026 22:29:18 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it\u2019s scrambling for financing",
+        "link": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+        "published": "Fri, 11 Dec 2026 12:42:27 GMT",
+        "source": "www.cnbc.com"
+      }
+    ],
+    "AI data centers": [
+      {
+        "title": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports",
+        "link": "https://www.investing.com/news/stock-market-news/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-reports-5083260",
+        "published": "2026-12-12 05:00:26",
+        "source": "www.investing.com"
+      }
+    ],
+    "Power for AI": [],
+    "Nuclear": [],
+    "Water": [],
+    "Cooling": [],
+    "Copper & grid materials": [],
+    "AI software": [],
+    "Memory chips": [],
+    "AI efficiency wave": [],
+    "Distribution moats": [],
+    "Crypto": [],
+    "Precious metals": [],
+    "Robotics": [
+      {
+        "title": "Forward-deployed engineers: The six-figure AI job companies can\u2019t fill",
+        "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+        "published": "Fri, 11 Dec 2026 06:00:01 GMT",
+        "source": "www.cnbc.com"
+      }
+    ]
+  },
+  "latest": [
+    {
+      "title": "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
+      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 02:30:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 02:01:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 01:31:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Netflix\u2019s World Cup deal shows it\u2019s getting serious about sports, but analysts question the payoff",
+      "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 01:02:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+      "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+      "published": "Fri, 11 Dec 2026 22:33:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Nvidia is changing the way it supplies its new chips. Here\u2019s what that could mean for revenue.",
+      "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+      "published": "Fri, 11 Dec 2026 22:27:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Principal Financial\u2019s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+      "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+      "published": "Fri, 11 Dec 2026 22:23:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
+      "link": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
+      "published": "Fri, 11 Dec 2026 22:08:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
+      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+      "published": "Fri, 11 Dec 2026 22:00:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+      "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+      "published": "Fri, 11 Dec 2026 21:41:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+      "published": "Fri, 11 Dec 2026 22:29:18 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+      "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+      "published": "Sat, 12 Dec 2026 02:05:02 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+      "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+      "published": "Fri, 11 Dec 2026 21:41:41 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+      "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+      "published": "Sat, 12 Dec 2026 06:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
+      "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+      "published": "Fri, 11 Dec 2026 21:42:31 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+      "link": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+      "published": "Fri, 11 Dec 2026 12:59:15 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Bill Gates says cyberattacks will be \u2018happening every week\u2019 as AI proliferates",
+      "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+      "published": "Fri, 11 Dec 2026 15:29:07 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump says Putin agreed to \u2018Holiday Ceasefire\u2019 in war on Ukraine",
+      "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+      "published": "Fri, 11 Dec 2026 18:05:32 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "A pro-business mayor is shaking up France\u2019s presidential race",
+      "link": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+      "published": "Sat, 12 Dec 2026 11:17:34 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+      "link": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+      "published": "Fri, 11 Dec 2026 21:43:24 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Forward-deployed engineers: The six-figure AI job companies can\u2019t fill",
+      "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+      "published": "Fri, 11 Dec 2026 06:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+      "link": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+      "published": "Sat, 12 Dec 2026 00:45:12 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+      "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+      "published": "Fri, 11 Dec 2026 20:23:20 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+      "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+      "published": "Fri, 11 Dec 2026 19:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Meta soars in a tough week for the market. What's going right there",
+      "link": "https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html",
+      "published": "Fri, 11 Dec 2026 19:23:22 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "published": "Fri, 11 Dec 2026 19:52:02 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+      "link": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+      "published": "Fri, 11 Dec 2026 23:39:15 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+      "link": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+      "published": "Fri, 11 Dec 2026 19:25:30 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Who is Gadi Eisenkot, Israel\u2019s new prime minister?",
+      "link": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
+      "published": "Fri, 11 Dec 2026 14:28:19 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Lisa Cook lawyer questions DOJ's role in Trump committee's hearing",
+      "link": "https://www.cnbc.com/2026/12/11/lisa-cook-trump-hearing-doj-hassett.html",
+      "published": "Fri, 11 Dec 2026 17:46:22 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "The CoreWeave panic is overdone. Here's why",
+      "link": "https://www.cnbc.com/2026/12/11/the-coreweave-panic-is-overdone-heres-why.html",
+      "published": "Fri, 11 Dec 2026 17:21:08 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
+      "link": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
+      "published": "Fri, 11 Dec 2026 17:05:55 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
+      "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+      "published": "Fri, 11 Dec 2026 20:37:45 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "\u2018Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+      "link": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
+      "published": "Fri, 11 Dec 2026 15:18:52 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?",
+      "link": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
+      "published": "Fri, 11 Dec 2026 19:21:19 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it\u2019s scrambling for financing",
+      "link": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+      "published": "Fri, 11 Dec 2026 12:42:27 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+      "published": "Fri, 11 Dec 2026 19:58:33 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Is it rude to skip your work holiday party? Etiquette experts say it\u2019s \u2018mandatory fun\u2019",
+      "link": "https://www.cnbc.com/make-it/2026/12/11/skip-company-holiday-party-etiquette.html",
+      "published": "Fri, 11 Dec 2026 16:45:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+      "link": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+      "published": "Fri, 11 Dec 2026 09:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Last-mile delivery companies gain ground as retailers diversify carriers",
+      "link": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
+      "published": "Fri, 11 Dec 2026 12:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "European stocks risk lagging U.S. equities in 2027 as AI trade recovers",
+      "link": "https://www.investing.com/news/stock-market-news/european-stocks-risk-lagging-us-equities-in-2027-as-ai-trade-recovers-5083459",
+      "published": "2026-12-12 11:04:03",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Exclusive-Alice \u2019Boss Huang\u2019 ran a\u00a0Megaspeed-linked Chinese firm for months after her official departure. It didn\u2019t end well",
+      "link": "https://www.investing.com/news/stock-market-news/exclusivealice-boss-huang-ran-amegaspeedlinked-chinese-firm-for-months-after-her-official-departure-it-didnt-end-well-5083419",
+      "published": "2026-12-12 10:30:23",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Alice Huang remained involved in Megaspeed after stepping down - Reuters",
+      "link": "https://www.investing.com/news/stock-market-news/alice-huang-remained-involved-in-megaspeed-after-stepping-down--reuters-5083432",
+      "published": "2026-12-12 10:24:11",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+      "link": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524",
+      "published": "2026-12-12 09:00:19",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Exclusive-Bridgewater China stumbles, investor letters show, as \u2019all-weather\u2019 strategy tested",
+      "link": "https://www.investing.com/news/stock-market-news/exclusivebridgewater-china-stumbles-investor-letters-show-exposing-cracks-in-allweather-strategy-5081655",
+      "published": "2026-12-12 08:54:18",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle",
+      "link": "https://www.investing.com/news/stock-market-news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle-5083341",
+      "published": "2026-12-12 07:06:07",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "US prosecutors seek life sentence for Mangione over health insurance executive killing",
+      "link": "https://www.investing.com/news/stock-market-news/us-prosecutors-seek-life-sentence-for-mangione-over-health-insurance-executive-killing-5083314",
+      "published": "2026-12-12 06:30:21",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Security fears, then hostage-taking: Barrick\u2019s dashed dream of mining riches in Pakistan",
+      "link": "https://www.investing.com/news/stock-market-news/security-fears-then-hostagetaking-barricks-dashed-dream-of-mining-riches-in-pakistan-5083298",
+      "published": "2026-12-12 06:12:19",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports",
+      "link": "https://www.investing.com/news/stock-market-news/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-reports-5083260",
+      "published": "2026-12-12 05:00:26",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Can Eurozone equities regain their edge over UK and Swiss markets?",
+      "link": "https://www.investing.com/news/stock-market-news/can-eurozone-equities-regain-their-edge-over-uk-and-swiss-markets-5083253",
+      "published": "2026-12-12 04:57:41",
+      "source": "www.investing.com"
+    }
+  ],
+  "narratives": {
+    "ai_fear": {
+      "count": 0,
+      "examples": []
+    },
+    "ai_efficiency": {
+      "count": 0,
+      "examples": []
+    },
+    "leverage": {
+      "count": 0,
+      "examples": []
+    }
+  }
+}
