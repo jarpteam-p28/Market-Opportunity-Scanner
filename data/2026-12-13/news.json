@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-13",
+  "n": 50,
+  "errors": [],
+  "by_theme": {
+    "AI chips": [
+      {
+        "title": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+        "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+        "published": "Fri, 11 Dec 2026 22:29:18 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Nvidia\u2019s China problem: A map through the indictments",
+        "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+        "published": "Thu, 10 Dec 2026 17:31:32 GMT",
+        "source": "www.cnbc.com"
+      }
+    ],
+    "AI data centers": [],
+    "Power for AI": [],
+    "Nuclear": [],
+    "Water": [],
+    "Cooling": [],
+    "Copper & grid materials": [],
+    "AI software": [],
+    "Memory chips": [],
+    "AI efficiency wave": [],
+    "Distribution moats": [],
+    "Crypto": [],
+    "Precious metals": [],
+    "Robotics": [
+      {
+        "title": "Forward-deployed engineers: The six-figure AI job companies can\u2019t fill",
+        "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+        "published": "Fri, 11 Dec 2026 06:00:01 GMT",
+        "source": "www.cnbc.com"
+      }
+    ]
+  },
+  "latest": [
+    {
+      "title": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 23:00:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 22:45:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "I\u2019m giving my grandkids money when they turn 25 \u2014 and the rest when I die. Is that a good plan?",
+      "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 22:30:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
+      "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 19:50:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+      "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 19:16:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "These investors didn\u2019t blink when their retirement accounts fell 30%",
+      "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 18:41:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Medicaid work-rule \u2018grace period\u2019 allows millions to keep health insurance for now",
+      "link": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 18:28:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "I inherited my dad\u2019s Roth IRA five years ago. When did the clock start for me to empty it?",
+      "link": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 17:57:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 17:45:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio \u2014 and it takes as little as 60 seconds",
+      "link": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 17:27:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+      "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+      "published": "Sat, 12 Dec 2026 20:28:14 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump signs funding bill to avoid government shutdown",
+      "link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+      "published": "Sat, 12 Dec 2026 22:01:53 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+      "link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+      "published": "Sat, 12 Dec 2026 12:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "published": "Sat, 12 Dec 2026 18:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+      "published": "Fri, 11 Dec 2026 22:29:18 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Amazon\u2019s Fauna wants to build \u2018robots for everyone.\u2019 Its humanoids still have a way to go",
+      "link": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+      "published": "Sat, 12 Dec 2026 13:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+      "link": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+      "published": "Sat, 12 Dec 2026 12:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "From sports combos to election contracts, here\u2019s where Kalshi\u2019s big block trades happen",
+      "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+      "published": "Sat, 12 Dec 2026 16:28:45 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+      "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+      "published": "Sat, 12 Dec 2026 16:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Principal customer: I haven\u2019t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
+      "link": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
+      "published": "Sat, 12 Dec 2026 18:20:23 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+      "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+      "published": "Fri, 11 Dec 2026 21:41:41 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Nvidia\u2019s China problem: A map through the indictments",
+      "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+      "published": "Thu, 10 Dec 2026 17:31:32 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
+      "link": "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html",
+      "published": "Sat, 12 Dec 2026 14:30:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
+      "link": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
+      "published": "Sat, 12 Dec 2026 14:07:16 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Cyberattack onslaught has companies shuffling staff and racing to hire",
+      "link": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
+      "published": "Sat, 12 Dec 2026 12:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+      "link": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
+      "published": "Sat, 12 Dec 2026 15:33:14 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Bill Gates says cyberattacks will be \u2018happening every week\u2019 as AI proliferates",
+      "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+      "published": "Fri, 11 Dec 2026 15:29:07 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "16-year-old \u2018stayed up all night\u2019 to build an AI side hustle\u2014it brought in $23,000 in one day",
+      "link": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html",
+      "published": "Sat, 12 Dec 2026 13:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+      "link": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+      "published": "Sat, 12 Dec 2026 12:06:27 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+      "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+      "published": "Sat, 12 Dec 2026 06:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
+      "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+      "published": "Fri, 11 Dec 2026 21:42:31 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump says Putin agreed to \u2018Holiday Ceasefire\u2019 in war on Ukraine",
+      "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+      "published": "Fri, 11 Dec 2026 18:05:32 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "A pro-business mayor is shaking up France\u2019s presidential race",
+      "link": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+      "published": "Sat, 12 Dec 2026 11:17:34 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+      "link": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+      "published": "Fri, 11 Dec 2026 21:43:24 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Forward-deployed engineers: The six-figure AI job companies can\u2019t fill",
+      "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+      "published": "Fri, 11 Dec 2026 06:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+      "link": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+      "published": "Sat, 12 Dec 2026 00:45:12 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+      "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+      "published": "Fri, 11 Dec 2026 20:23:20 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+      "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+      "published": "Fri, 11 Dec 2026 19:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "published": "Fri, 11 Dec 2026 19:52:02 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+      "link": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+      "published": "Fri, 11 Dec 2026 23:39:15 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "India\u2019s $814 billion stock market rebound faces major tests in 2027",
+      "link": "https://www.investing.com/news/stock-market-news/indias-814-billion-stock-market-rebound-faces-major-tests-in-2027-5083797",
+      "published": "2026-12-13 04:32:18",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "5 urgent governance challenges AI must answer",
+      "link": "https://www.investing.com/news/stock-market-news/5-urgent-governance-challenges-ai-must-answer-5083781",
+      "published": "2026-12-13 02:34:46",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "SK Hynix leveraged ETF crash triggers regulatory crackdown across Asia",
+      "link": "https://www.investing.com/news/stock-market-news/sk-hynix-leveraged-etf-crash-triggers-regulatory-crackdown-across-asia-5083753",
+      "published": "2026-12-13 00:56:57",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "What can the \u2018Dot-com\u2019 dollar teach us about the \u2018AI Dollar\u2019?",
+      "link": "https://www.investing.com/news/stock-market-news/what-can-the-dotcom-dollar-teach-us-about-the-ai-dollar-5083736",
+      "published": "2026-12-12 23:56:19",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Soccer-Netflix\u2019s reported World Cup deal latest test of sport\u2019s love affair with streaming",
+      "link": "https://www.investing.com/news/stock-market-news/soccernetflixs-reported-world-cup-deal-latest-test-of-sports-love-affair-with-streaming-5083649",
+      "published": "2026-12-12 21:42:23",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5083691",
+      "published": "2026-12-12 21:20:03",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "PepsiCo weighs CEO succession and strategic overhaul as stock, US sales lag - WSJ",
+      "link": "https://www.investing.com/news/stock-market-news/pepsico-weighs-ceo-succession-and-strategic-overhaul-as-stock-us-sales-lag--wsj-5083687",
+      "published": "2026-12-12 21:13:43",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "PepsiCo board considers replacements for CEO Laguarta, WSJ reports",
+      "link": "https://www.investing.com/news/stock-market-news/pepsico-board-considers-replacements-for-ceo-laguarta-wsj-reports-5083675",
+      "published": "2026-12-12 21:06:20",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "From deposits to investments: Is Europe witnessing a lasting shift?",
+      "link": "https://www.investing.com/news/stock-market-news/from-deposits-to-investments-is-europe-witnessing-a-lasting-shift-5083664",
+      "published": "2026-12-12 20:21:31",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "China summons GM, other US automakers over connected-vehicle security bill",
+      "link": "https://www.investing.com/news/stock-market-news/china-summons-gm-other-us-automakers-over-connectedvehicle-security-bill-5083484",
+      "published": "2026-12-12 18:30:18",
+      "source": "www.investing.com"
+    }
+  ],
+  "narratives": {
+    "ai_fear": {
+      "count": 0,
+      "examples": []
+    },
+    "ai_efficiency": {
+      "count": 0,
+      "examples": []
+    },
+    "leverage": {
+      "count": 1,
+      "examples": [
+        {
+          "title": "SK Hynix leveraged ETF crash triggers regulatory crackdown across Asia",
+          "link": "https://www.investing.com/news/stock-market-news/sk-hynix-leveraged-etf-crash-triggers-regulatory-crackdown-across-asia-5083753",
+          "published": "2026-12-13 00:56:57",
+          "source": "www.investing.com"
+        }
+      ]
+    }
+  }
+}

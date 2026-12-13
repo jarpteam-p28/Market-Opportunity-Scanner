@@ -43,3 +43,8 @@ date,ticker,theme,stance,conviction,thesis_breaker,idea,price,spy
 2026-12-05,TTWO,GTA 6 catalyst,watch,low,Weak post-launch spend or engagement.,"Launched Nov 19 and the stock is up, but there is no engagement data and the story is widely known.",232.38,728.08
 2026-12-05,MSTR,Crypto,avoid,low,Not applicable to an avoid; revisit if prices stabilize and talk calms.,"Extreme talk with collapsing prices looks like capitulation, and a bottom is unconfirmed.",64.4,728.08
 2026-12-05,ORCL,AI infrastructure stress,avoid,medium,Holding up after earnings while NVDA beats SMH.,"-60% from its high with earnings Dec 14, and the AI chain is broken.",97.52,728.08
+2026-12-13,TTWO,GTA 6,watch,low,Weak spend per user or units well below 30M.,"Search interest is at a 5-year high while the stock is flat, but there is no sales data and the launch status is unverified.",231.96,705.29
+2026-12-13,CSCO,Data-center networking,long-bias,low,Loss of relative strength and a break below its 50-day.,"It is the strongest large-cap relative-strength name (+16.7% on the month) in a failing AI chain, though price is the only confirmation.",117.58,705.29
+2026-12-13,AWK,Water,long-bias,low,The 10-year above 5% and a break of recent lows.,"Water is one of the few themes with a positive three-month return, and it is defensive.",157.89,705.29
+2026-12-13,ORCL,AI chain,watch,low,A post-earnings break lower or a guidance cut.,Earnings tomorrow are a binary test for AI-chain sentiment after a -24% month.,97.18,705.29
+2026-12-13,NVDA,AI chips,avoid,low,NVDA reclaims its 50-day and stops lagging SMH.,"Talk is high but the stock is -26.5% on the month and below both averages, which looks like fear, not a bottom.",127.53,705.29
