@@ -1,0 +1,391 @@
+{
+  "date": "2026-12-16",
+  "errors": [],
+  "trending": [
+    {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "mcap_rank": 1,
+      "chg_24h": -2.1318601932816357
+    },
+    {
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "mcap_rank": 10,
+      "chg_24h": 5.535932161699848
+    },
+    {
+      "name": "Solana",
+      "symbol": "SOL",
+      "mcap_rank": 7,
+      "chg_24h": -1.1479610679714192
+    },
+    {
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "mcap_rank": 42,
+      "chg_24h": 1.8661900908365983
+    },
+    {
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "mcap_rank": 59,
+      "chg_24h": 9.994104050569144
+    },
+    {
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "mcap_rank": 11,
+      "chg_24h": -2.3098126550774722
+    },
+    {
+      "name": "Starknet",
+      "symbol": "STRK",
+      "mcap_rank": 109,
+      "chg_24h": -2.679825607053482
+    },
+    {
+      "name": "Frax (prev. FXS)",
+      "symbol": "FRAX",
+      "mcap_rank": 466,
+      "chg_24h": 80.96292667453405
+    },
+    {
+      "name": "AntSeed",
+      "symbol": "ANTS",
+      "mcap_rank": 994,
+      "chg_24h": 5.972166330826093
+    },
+    {
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "mcap_rank": 64,
+      "chg_24h": -2.7846336125081623
+    },
+    {
+      "name": "XRP",
+      "symbol": "XRP",
+      "mcap_rank": 6,
+      "chg_24h": -0.8230285970401254
+    },
+    {
+      "name": "Official Trump",
+      "symbol": "TRUMP",
+      "mcap_rank": 120,
+      "chg_24h": 9.31311895854772
+    },
+    {
+      "name": "Internet Computer",
+      "symbol": "ICP",
+      "mcap_rank": 71,
+      "chg_24h": 0.4645111586329952
+    },
+    {
+      "name": "Zebec Network",
+      "symbol": "ZBCN",
+      "mcap_rank": 169,
+      "chg_24h": 17.40395972204187
+    },
+    {
+      "name": "World Liberty Financial",
+      "symbol": "WLFI",
+      "mcap_rank": 156,
+      "chg_24h": -4.967648036466805
+    }
+  ],
+  "memes": [
+    {
+      "name": "Dogecoin",
+      "symbol": "DOGE",
+      "mcap_b": 6.86,
+      "vol_b": 0.44,
+      "chg_24h": -2.42555,
+      "chg_7d": -9.4234,
+      "chg_30d": -25.258
+    },
+    {
+      "name": "Pepe",
+      "symbol": "PEPE",
+      "mcap_b": 1.48,
+      "vol_b": 0.26,
+      "chg_24h": 0.65932,
+      "chg_7d": -5.069,
+      "chg_30d": -6.2259
+    },
+    {
+      "name": "Official Trump",
+      "symbol": "TRUMP",
+      "mcap_b": 0.27,
+      "vol_b": 0.12,
+      "chg_24h": 9.59912,
+      "chg_7d": 12.0304,
+      "chg_30d": -13.1872
+    },
+    {
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "mcap_b": 0.2,
+      "vol_b": 0.09,
+      "chg_24h": 2.26451,
+      "chg_7d": -6.8236,
+      "chg_30d": -36.2726
+    },
+    {
+      "name": "Memecoin",
+      "symbol": "MEME",
+      "mcap_b": 0.02,
+      "vol_b": 0.05,
+      "chg_24h": -6.95266,
+      "chg_7d": -6.276,
+      "chg_30d": 9.6182
+    },
+    {
+      "name": "dogwifhat",
+      "symbol": "WIF",
+      "mcap_b": 0.1,
+      "vol_b": 0.04,
+      "chg_24h": -2.06603,
+      "chg_7d": -11.7259,
+      "chg_30d": -22.1829
+    },
+    {
+      "name": "Shiba Inu",
+      "symbol": "SHIB",
+      "mcap_b": 1.83,
+      "vol_b": 0.04,
+      "chg_24h": -0.74992,
+      "chg_7d": -5.1876,
+      "chg_30d": -19.5472
+    },
+    {
+      "name": "Peanut the Squirrel",
+      "symbol": "PNUT",
+      "mcap_b": 0.01,
+      "vol_b": 0.02,
+      "chg_24h": -58.25433,
+      "chg_7d": -57.4726,
+      "chg_30d": -65.1962
+    },
+    {
+      "name": "Bonk",
+      "symbol": "BONK",
+      "mcap_b": 0.16,
+      "vol_b": 0.02,
+      "chg_24h": 0.05129,
+      "chg_7d": -4.571,
+      "chg_30d": -22.0668
+    },
+    {
+      "name": "Vine",
+      "symbol": "VINE",
+      "mcap_b": 0.01,
+      "vol_b": 0.02,
+      "chg_24h": -1.58767,
+      "chg_7d": -1.6371,
+      "chg_30d": -42.3255
+    },
+    {
+      "name": "Ape and Pepe",
+      "symbol": "APEPE",
+      "mcap_b": 0.34,
+      "vol_b": 0.02,
+      "chg_24h": 12.73449,
+      "chg_7d": 4.5748,
+      "chg_30d": 32.2401
+    },
+    {
+      "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+      "symbol": "\u5e01\u5b89\u4eba\u751f",
+      "mcap_b": 0.47,
+      "vol_b": 0.02,
+      "chg_24h": -1.41518,
+      "chg_7d": -3.8994,
+      "chg_30d": -0.0338
+    },
+    {
+      "name": "Fartcoin",
+      "symbol": "FARTCOIN",
+      "mcap_b": 0.06,
+      "vol_b": 0.01,
+      "chg_24h": 7.19179,
+      "chg_7d": 3.5168,
+      "chg_30d": -36.0559
+    },
+    {
+      "name": "Act I The AI Prophecy",
+      "symbol": "ACT",
+      "mcap_b": 0.01,
+      "vol_b": 0.01,
+      "chg_24h": 2.35832,
+      "chg_7d": -31.7821,
+      "chg_30d": -10.3825
+    },
+    {
+      "name": "Mubarak",
+      "symbol": "MUBARAK",
+      "mcap_b": 0.03,
+      "vol_b": 0.01,
+      "chg_24h": 4.32386,
+      "chg_7d": 7.5049,
+      "chg_30d": -6.5051
+    }
+  ],
+  "fear_greed": {
+    "now": 6,
+    "label": "Extreme Fear",
+    "week_ago": 5,
+    "month_ago": 10
+  },
+  "reddit": [
+    {
+      "ticker": "BTC.X",
+      "name": "Bitcoin",
+      "mentions": 150,
+      "mentions_24h_ago": 155
+    },
+    {
+      "ticker": "ETH.X",
+      "name": "Ethereum",
+      "mentions": 30,
+      "mentions_24h_ago": 57
+    },
+    {
+      "ticker": "ECC.X",
+      "name": "ECC",
+      "mentions": 14,
+      "mentions_24h_ago": 4
+    },
+    {
+      "ticker": "MSTR.X",
+      "name": "MicroStrategy tokenized stock FTX",
+      "mentions": 12,
+      "mentions_24h_ago": 12
+    },
+    {
+      "ticker": "QC.X",
+      "name": "Qcash",
+      "mentions": 4,
+      "mentions_24h_ago": 1
+    },
+    {
+      "ticker": "NVDA.X",
+      "name": "NVIDIA tokenized stock FTX",
+      "mentions": 2,
+      "mentions_24h_ago": 0
+    },
+    {
+      "ticker": "SPY.X",
+      "name": "SPDR S&P 500 ETF tokenized stock FTX",
+      "mentions": 2,
+      "mentions_24h_ago": 1
+    },
+    {
+      "ticker": "CPU.X",
+      "name": "CPUchain",
+      "mentions": 2,
+      "mentions_24h_ago": 1
+    },
+    {
+      "ticker": "SHA.X",
+      "name": "Safe Haven",
+      "mentions": 2,
+      "mentions_24h_ago": 3
+    },
+    {
+      "ticker": "OUR.X",
+      "name": "Our Pay",
+      "mentions": 1,
+      "mentions_24h_ago": 0
+    },
+    {
+      "ticker": "RICH.X",
+      "name": "Rich Maker",
+      "mentions": 1,
+      "mentions_24h_ago": 1
+    },
+    {
+      "ticker": "CAD.X",
+      "name": "Candy Protocol",
+      "mentions": 1,
+      "mentions_24h_ago": 2
+    },
+    {
+      "ticker": "CAN.X",
+      "name": "Channels",
+      "mentions": 1,
+      "mentions_24h_ago": 1
+    },
+    {
+      "ticker": "BT.X",
+      "name": "BT.Finance",
+      "mentions": 1,
+      "mentions_24h_ago": 1
+    },
+    {
+      "ticker": "ID.X",
+      "name": "Everest",
+      "mentions": 1,
+      "mentions_24h_ago": 3
+    },
+    {
+      "ticker": "HYPE.X",
+      "name": "Hype",
+      "mentions": 1,
+      "mentions_24h_ago": 1
+    },
+    {
+      "ticker": "AMC.X",
+      "name": "AMC Entertainment Holdings tokenized stock FTX",
+      "mentions": 1,
+      "mentions_24h_ago": 1
+    },
+    {
+      "ticker": "JFC.X",
+      "name": "JFIN",
+      "mentions": 1,
+      "mentions_24h_ago": 0
+    },
+    {
+      "ticker": "GME.X",
+      "name": "GameStop tokenized stock FTX",
+      "mentions": 1,
+      "mentions_24h_ago": 1
+    },
+    {
+      "ticker": "ZERO.X",
+      "name": "Zero Exchange",
+      "mentions": 1,
+      "mentions_24h_ago": 1
+    },
+    {
+      "ticker": "GOLD.X",
+      "name": "Golden Goose",
+      "mentions": 1,
+      "mentions_24h_ago": 0
+    },
+    {
+      "ticker": "ICP.X",
+      "name": "Internet Computer",
+      "mentions": 1,
+      "mentions_24h_ago": 1
+    },
+    {
+      "ticker": "NEXT.X",
+      "name": "NEXT.coin",
+      "mentions": 1,
+      "mentions_24h_ago": 1
+    },
+    {
+      "ticker": "DAO.X",
+      "name": "DAO Maker",
+      "mentions": 1,
+      "mentions_24h_ago": 2
+    },
+    {
+      "ticker": "WHOLE.X",
+      "name": "wormhole.finance",
+      "mentions": 1,
+      "mentions_24h_ago": 1
+    }
+  ]
+}
