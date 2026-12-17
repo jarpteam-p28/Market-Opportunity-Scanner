@@ -1,0 +1,660 @@
+{
+  "date": "2026-12-17",
+  "names": {
+    "TTWO": {
+      "next_earnings": "2027-02-09",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 4,
+        "sell_value": 2318722,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 2221,
+        "put_vol": 9658,
+        "put_call": 4.35,
+        "vol_vs_oi": 0.12,
+        "unusual": [
+          {
+            "side": "put",
+            "exp": "2026-12-18",
+            "strike": 217.5,
+            "volume": 1182,
+            "oi": 29
+          },
+          {
+            "side": "put",
+            "exp": "2026-12-18",
+            "strike": 227.5,
+            "volume": 921,
+            "oi": 9
+          }
+        ]
+      }
+    },
+    "CSCO": {
+      "next_earnings": "2027-02-10",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 11,
+        "sell_value": 49800059,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 7569,
+        "put_vol": 5172,
+        "put_call": 0.68,
+        "vol_vs_oi": 0.05,
+        "unusual": []
+      }
+    },
+    "AWK": {
+      "next_earnings": "2027-02-17",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 0,
+        "sell_value": 0,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 340,
+        "put_vol": 392,
+        "put_call": 1.15,
+        "vol_vs_oi": 0.07,
+        "unusual": []
+      }
+    },
+    "ORCL": {
+      "next_earnings": "2027-03-11",
+      "insiders_90d": {
+        "buys": 1,
+        "buy_value": 3483800,
+        "sells": 2,
+        "sell_value": 3819297,
+        "buyers": [
+          "RUSCKOWSKI STEPHEN H (Director)"
+        ]
+      },
+      "options": null
+    },
+    "NVDA": {
+      "next_earnings": "2027-02-24",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 3,
+        "sell_value": 11386261,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 749396,
+        "put_vol": 530423,
+        "put_call": 0.71,
+        "vol_vs_oi": 0.32,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-18",
+            "strike": 125.0,
+            "volume": 95814,
+            "oi": 25453
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-18",
+            "strike": 120.0,
+            "volume": 37600,
+            "oi": 9377
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-18",
+            "strike": 122.0,
+            "volume": 34234,
+            "oi": 2784
+          }
+        ]
+      }
+    },
+    "CRWV": {
+      "next_earnings": "2027-02-25",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 17,
+        "sell_value": 68996443,
+        "buyers": []
+      },
+      "options": null
+    },
+    "MSFT": {
+      "next_earnings": "2027-01-27",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 3,
+        "sell_value": 10615936,
+        "buyers": []
+      },
+      "options": null
+    },
+    "AMZN": {
+      "next_earnings": "2027-02-04",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 11,
+        "sell_value": 18529722,
+        "buyers": []
+      },
+      "options": null
+    },
+    "GOOGL": {
+      "next_earnings": "2027-02-03",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 0,
+        "sell_value": 0,
+        "buyers": []
+      },
+      "options": null
+    },
+    "META": {
+      "next_earnings": "2027-01-27",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 20,
+        "sell_value": 88231631,
+        "buyers": []
+      },
+      "options": null
+    },
+    "AAPL": {
+      "next_earnings": "2027-01-28",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 17,
+        "sell_value": 167490815,
+        "buyers": []
+      },
+      "options": null
+    },
+    "TSLA": {
+      "next_earnings": "2027-01-27",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 1,
+        "sell_value": 1056782,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 159564,
+        "put_vol": 122678,
+        "put_call": 0.77,
+        "vol_vs_oi": 0.25,
+        "unusual": [
+          {
+            "side": "put",
+            "exp": "2026-12-18",
+            "strike": 362.5,
+            "volume": 7095,
+            "oi": 1327
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-18",
+            "strike": 362.5,
+            "volume": 6870,
+            "oi": 1126
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-21",
+            "strike": 380.0,
+            "volume": 2617,
+            "oi": 438
+          }
+        ]
+      }
+    },
+    "COCO": {
+      "next_earnings": "2027-02-17",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 2,
+        "sell_value": 636277,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 239,
+        "put_vol": 315,
+        "put_call": 1.32,
+        "vol_vs_oi": 0.07,
+        "unusual": []
+      }
+    },
+    "SG": {
+      "next_earnings": "2027-02-25",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 8,
+        "sell_value": 843043,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 572,
+        "put_vol": 498,
+        "put_call": 0.87,
+        "vol_vs_oi": 0.1,
+        "unusual": []
+      }
+    },
+    "CAVA": {
+      "next_earnings": "2027-02-23",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 0,
+        "sell_value": 0,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 917,
+        "put_vol": 1187,
+        "put_call": 1.29,
+        "vol_vs_oi": 0.03,
+        "unusual": []
+      }
+    },
+    "BROS": {
+      "next_earnings": "2027-02-11",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 6,
+        "sell_value": 225657904,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 564,
+        "put_vol": 202,
+        "put_call": 0.36,
+        "vol_vs_oi": 0.08,
+        "unusual": []
+      }
+    },
+    "SBUX": {
+      "next_earnings": "2027-01-27",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 4,
+        "sell_value": 704280,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 9396,
+        "put_vol": 5126,
+        "put_call": 0.55,
+        "vol_vs_oi": 0.13,
+        "unusual": []
+      }
+    },
+    "BIRK": {
+      "next_earnings": "2027-02-11",
+      "insiders_90d": null,
+      "options": {
+        "call_vol": 851,
+        "put_vol": 869,
+        "put_call": 1.02,
+        "vol_vs_oi": 0.1,
+        "unusual": []
+      }
+    },
+    "DECK": {
+      "next_earnings": "2027-01-28",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 0,
+        "sell_value": 0,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 1249,
+        "put_vol": 886,
+        "put_call": 0.71,
+        "vol_vs_oi": 0.11,
+        "unusual": []
+      }
+    },
+    "ONON": {
+      "next_earnings": "2027-03-02",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 2,
+        "sell_value": 66275,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 1027,
+        "put_vol": 1123,
+        "put_call": 1.09,
+        "vol_vs_oi": 0.03,
+        "unusual": []
+      }
+    },
+    "CROX": {
+      "next_earnings": "2027-02-11",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 4,
+        "sell_value": 6101174,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 1411,
+        "put_vol": 570,
+        "put_call": 0.4,
+        "vol_vs_oi": 0.08,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2027-01-15",
+            "strike": 195.0,
+            "volume": 693,
+            "oi": 78
+          }
+        ]
+      }
+    },
+    "ELF": {
+      "next_earnings": "2027-02-03",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 7,
+        "sell_value": 10861029,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 493,
+        "put_vol": 337,
+        "put_call": 0.68,
+        "vol_vs_oi": 0.09,
+        "unusual": []
+      }
+    },
+    "CELH": {
+      "next_earnings": "2027-02-25",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 0,
+        "sell_value": 0,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 1323,
+        "put_vol": 1182,
+        "put_call": 0.89,
+        "vol_vs_oi": 0.04,
+        "unusual": []
+      }
+    },
+    "NVO": {
+      "next_earnings": "2027-02-03",
+      "insiders_90d": null,
+      "options": null
+    },
+    "HIMS": {
+      "next_earnings": "2027-03-01",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 6,
+        "sell_value": 1595066,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 16518,
+        "put_vol": 8378,
+        "put_call": 0.51,
+        "vol_vs_oi": 0.17,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-18",
+            "strike": 13.0,
+            "volume": 3175,
+            "oi": 188
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-18",
+            "strike": 12.5,
+            "volume": 3001,
+            "oi": 152
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-18",
+            "strike": 12.0,
+            "volume": 2722,
+            "oi": 108
+          }
+        ]
+      }
+    },
+    "HOOD": {
+      "next_earnings": "2027-02-10",
+      "insiders_90d": {
+        "buys": 1,
+        "buy_value": 14996970,
+        "sells": 8,
+        "sell_value": 116924479,
+        "buyers": [
+          "MALKA MEYER (Director)"
+        ]
+      },
+      "options": {
+        "call_vol": 45830,
+        "put_vol": 19915,
+        "put_call": 0.43,
+        "vol_vs_oi": 0.18,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-24",
+            "strike": 69.0,
+            "volume": 3050,
+            "oi": 901
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-18",
+            "strike": 64.0,
+            "volume": 2278,
+            "oi": 116
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-24",
+            "strike": 71.0,
+            "volume": 2256,
+            "oi": 326
+          }
+        ]
+      }
+    },
+    "NTDOY": {
+      "next_earnings": "2027-02-04",
+      "insiders_90d": null,
+      "options": null
+    },
+    "MAT": {
+      "next_earnings": "2027-02-09",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 0,
+        "sell_value": 0,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 10193,
+        "put_vol": 282,
+        "put_call": 0.03,
+        "vol_vs_oi": 0.04,
+        "unusual": []
+      }
+    },
+    "BBW": {
+      "next_earnings": "2027-03-11",
+      "insiders_90d": {
+        "buys": 1,
+        "buy_value": 243368,
+        "sells": 0,
+        "sell_value": 0,
+        "buyers": [
+          "HURT JAMES CHRISTOPHER (Chief Executive Officer)"
+        ]
+      },
+      "options": {
+        "call_vol": 665,
+        "put_vol": 135,
+        "put_call": 0.2,
+        "vol_vs_oi": 0.03,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2027-01-15",
+            "strike": 17.5,
+            "volume": 504,
+            "oi": 36
+          }
+        ]
+      }
+    },
+    "DASH": {
+      "next_earnings": "2027-02-17",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 15,
+        "sell_value": 23203900,
+        "buyers": []
+      },
+      "options": {
+        "call_vol": 867,
+        "put_vol": 541,
+        "put_call": 0.62,
+        "vol_vs_oi": 0.05,
+        "unusual": []
+      }
+    },
+    "UBER": {
+      "next_earnings": "2027-02-03",
+      "insiders_90d": {
+        "buys": 0,
+        "buy_value": 0,
+        "sells": 1,
+        "sell_value": 2482448,
+        "buyers": []
+      },
+      "options": null
+    },
+    "SONY": {
+      "next_earnings": "2027-02-04",
+      "insiders_90d": null,
+      "options": {
+        "call_vol": 551,
+        "put_vol": 1537,
+        "put_call": 2.79,
+        "vol_vs_oi": 0.04,
+        "unusual": []
+      }
+    }
+  },
+  "errors": [],
+  "apps": {
+    "charts": {
+      "DoorDash": {
+        "ticker": "DASH",
+        "top-free": 40
+      },
+      "Uber": {
+        "ticker": "UBER",
+        "top-free": 54
+      },
+      "Temu": {
+        "ticker": "PDD",
+        "top-free": 34
+      },
+      "Spotify": {
+        "ticker": "SPOT",
+        "top-free": 37
+      },
+      "Netflix": {
+        "ticker": "NFLX",
+        "top-free": 47
+      },
+      "Reddit": {
+        "ticker": "RDDT",
+        "top-free": 44
+      },
+      "Pinterest": {
+        "ticker": "PINS",
+        "top-free": 59
+      },
+      "Snapchat": {
+        "ticker": "SNAP",
+        "top-free": 53
+      },
+      "PayPal": {
+        "ticker": "PYPL",
+        "top-free": 39
+      },
+      "Cash App": {
+        "ticker": "XYZ",
+        "top-free": 49
+      },
+      "McDonald": {
+        "ticker": "MCD",
+        "top-free": 72
+      },
+      "Walmart": {
+        "ticker": "WMT",
+        "top-free": 20
+      },
+      "Target": {
+        "ticker": "TGT",
+        "top-free": 48
+      },
+      "Amazon Shopping": {
+        "ticker": "AMZN",
+        "top-free": 33
+      },
+      "Threads": {
+        "ticker": "META",
+        "top-free": 24
+      },
+      "Disney+": {
+        "ticker": "DIS",
+        "top-free": 97
+      }
+    },
+    "errors": []
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-17",
+  "n": 50,
+  "errors": [],
+  "by_theme": {
+    "AI chips": [
+      {
+        "title": "Nvidia\u2019s stock edges higher, but the company\u2019s challenges are mounting",
+        "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+        "published": "Wed, 16 Dec 2026 22:46:00 GMT",
+        "source": "feeds.content.dowjones.io"
+      },
+      {
+        "title": "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say",
+        "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+        "published": "Wed, 16 Dec 2026 12:55:28 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+        "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+        "published": "Wed, 16 Dec 2026 23:11:24 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+        "link": "https://www.investing.com/news/stock-market-news/chinese-companies-hunt-for-access-to-ai-chips-in-catandmouse-game-with-us-5091334",
+        "published": "2026-12-17 00:30:26",
+        "source": "www.investing.com"
+      }
+    ],
+    "AI data centers": [],
+    "Power for AI": [],
+    "Nuclear": [],
+    "Water": [],
+    "Cooling": [],
+    "Copper & grid materials": [],
+    "AI software": [],
+    "Memory chips": [
+      {
+        "title": "Micron\u2019s earnings report is expected to show major growth \u2014 but Wall Street is jittery",
+        "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+        "published": "Wed, 16 Dec 2026 21:54:00 GMT",
+        "source": "feeds.content.dowjones.io"
+      },
+      {
+        "title": "Apple announces $8.5 billion deal with Micron for memory",
+        "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+        "published": "Wed, 16 Dec 2026 20:48:55 GMT",
+        "source": "www.cnbc.com"
+      }
+    ],
+    "AI efficiency wave": [],
+    "Distribution moats": [],
+    "Crypto": [
+      {
+        "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+        "link": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+        "published": "Thu, 17 Dec 2026 01:16:01 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+        "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+        "published": "Wed, 16 Dec 2026 20:33:59 GMT",
+        "source": "www.cnbc.com"
+      }
+    ],
+    "Precious metals": [],
+    "Robotics": []
+  },
+  "latest": [
+    {
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "published": "Thu, 17 Dec 2026 01:30:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "published": "Thu, 17 Dec 2026 01:16:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "published": "Thu, 17 Dec 2026 01:15:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "\u2018We were basically flying blind\u2019 \u2014 Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+      "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+      "published": "Wed, 16 Dec 2026 23:27:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Salesforce\u2019s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+      "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+      "published": "Wed, 16 Dec 2026 22:48:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Nvidia\u2019s stock edges higher, but the company\u2019s challenges are mounting",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+      "published": "Wed, 16 Dec 2026 22:46:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Micron\u2019s earnings report is expected to show major growth \u2014 but Wall Street is jittery",
+      "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+      "published": "Wed, 16 Dec 2026 21:54:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+      "link": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+      "published": "Wed, 16 Dec 2026 21:41:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "These hardware stocks look like the safest bets in an \u2018AI doomsday\u2019 scenario, analyst says",
+      "link": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+      "published": "Wed, 16 Dec 2026 21:13:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
+      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "published": "Wed, 16 Dec 2026 21:00:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "published": "Wed, 16 Dec 2026 22:44:02 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Gov. Abbott looks to cement his legacy with TSMC\u2019s $22 billion Texas buildout plan",
+      "link": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+      "published": "Wed, 16 Dec 2026 23:18:14 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+      "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+      "published": "Thu, 17 Dec 2026 00:52:38 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "published": "Thu, 17 Dec 2026 01:22:57 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
+      "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "published": "Thu, 17 Dec 2026 00:01:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+      "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+      "published": "Thu, 17 Dec 2026 01:34:16 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+      "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+      "published": "Thu, 17 Dec 2026 01:39:29 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+      "link": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
+      "published": "Wed, 16 Dec 2026 22:45:46 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say",
+      "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+      "published": "Wed, 16 Dec 2026 12:55:28 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Kathryn Minshew: Jensen Huang isn\u2019t the problem with corporate America, he\u2019s a symptom",
+      "link": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
+      "published": "Wed, 16 Dec 2026 19:40:34 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+      "link": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+      "published": "Wed, 16 Dec 2026 15:27:07 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Disney\u2019s ABC renews \u2018Jimmy Kimmel Live!\u2019 for one year",
+      "link": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
+      "published": "Wed, 16 Dec 2026 21:00:15 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+      "link": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+      "published": "Thu, 17 Dec 2026 01:14:18 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+      "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+      "published": "Wed, 16 Dec 2026 22:11:21 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Jim Cramer explains why Wall Street needs some bad news \u2014 but not too much of it",
+      "link": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
+      "published": "Wed, 16 Dec 2026 23:14:02 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+      "link": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+      "published": "Thu, 17 Dec 2026 01:16:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack",
+      "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+      "published": "Wed, 16 Dec 2026 20:33:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Howard Lutnick will testify Thursday. He's already started answering questions",
+      "link": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
+      "published": "Wed, 16 Dec 2026 21:15:47 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+      "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+      "published": "Wed, 16 Dec 2026 20:33:59 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Options Action: A massive trade just happened in Anthropic",
+      "link": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
+      "published": "Wed, 16 Dec 2026 20:56:25 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+      "published": "Wed, 16 Dec 2026 23:48:39 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+      "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+      "published": "Wed, 16 Dec 2026 19:46:38 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
+      "link": "https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html",
+      "published": "Wed, 16 Dec 2026 18:19:10 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+      "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+      "published": "Wed, 16 Dec 2026 23:11:24 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+      "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+      "published": "Wed, 16 Dec 2026 18:35:10 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+      "link": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+      "published": "Wed, 16 Dec 2026 16:39:42 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+      "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+      "published": "Wed, 16 Dec 2026 19:15:44 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
+      "link": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
+      "published": "Wed, 16 Dec 2026 17:57:28 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Apple announces $8.5 billion deal with Micron for memory",
+      "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+      "published": "Wed, 16 Dec 2026 20:48:55 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+      "link": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
+      "published": "Wed, 16 Dec 2026 17:18:16 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "TSMC confirms new $22.6 billion factory in Texas",
+      "link": "https://www.investing.com/news/stock-market-news/tsmc-confirms-new-226-billion-factory-in-texas-5091302",
+      "published": "2026-12-17 01:42:18",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Australia\u2019s opposition plans to summon Woolworths executives over cyberattack",
+      "link": "https://www.investing.com/news/stock-market-news/australias-opposition-plans-to-summon-woolworths-executives-over-cyberattack-5091427",
+      "published": "2026-12-17 01:37:05",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Brazilian director\u2019s death at 30 puts mpox outbreak in spotlight",
+      "link": "https://www.investing.com/news/stock-market-news/brazilian-directors-death-at-30-puts-mpox-outbreak-in-spotlight-5090909",
+      "published": "2026-12-17 01:36:38",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+      "link": "https://www.investing.com/news/stock-market-news/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord-5091367",
+      "published": "2026-12-17 01:36:23",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Trump says Microsoft, Amazon to join White House AI accord",
+      "link": "https://www.investing.com/news/stock-market-news/trump-says-microsoft-amazon-to-join-white-house-ai-accord-5091393",
+      "published": "2026-12-17 01:01:37",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Analysis-NYC safety bill could disrupt Amazon\u2019s low-cost delivery model",
+      "link": "https://www.investing.com/news/stock-market-news/analysisnyc-safety-bill-could-disrupt-amazons-lowcost-delivery-model-5090574",
+      "published": "2026-12-17 00:54:20",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Japan, Australia drive Asia PE revival with surge in take-private deals",
+      "link": "https://www.investing.com/news/stock-market-news/japan-australia-drive-asia-pe-revival-with-surge-in-takeprivate-deals-5091254",
+      "published": "2026-12-17 00:48:21",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "US Senate passes Chinese car ban through at least 2042",
+      "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-chinese-car-ban-through-at-least-2042-5091325",
+      "published": "2026-12-17 00:36:19",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+      "link": "https://www.investing.com/news/stock-market-news/chinese-companies-hunt-for-access-to-ai-chips-in-catandmouse-game-with-us-5091334",
+      "published": "2026-12-17 00:30:26",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "U.S. stock futures upbeat after tech rebound boosts Wall St",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-upbeat-after-tech-rebound-boosts-wall-st-5091347",
+      "published": "2026-12-17 00:15:48",
+      "source": "www.investing.com"
+    }
+  ],
+  "narratives": {
+    "ai_fear": {
+      "count": 0,
+      "examples": []
+    },
+    "ai_efficiency": {
+      "count": 0,
+      "examples": []
+    },
+    "leverage": {
+      "count": 0,
+      "examples": []
+    }
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-17",
+  "terms": {
+    "coconut water": {
+      "ticker": "COCO",
+      "videos": 5,
+      "views_30d_top5": 456027,
+      "comments_read": 120,
+      "intent_per_100": 0.8,
+      "scare_per_100": 0.0,
+      "examples": [
+        "the video clearly pertains to store bought coconut  water even  if the differences are few"
+      ]
+    },
+    "sweetgreen": {
+      "ticker": "SG",
+      "videos": 5,
+      "views_30d_top5": 4339,
+      "comments_read": 2,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "cava": {
+      "ticker": "CAVA",
+      "videos": 5,
+      "views_30d_top5": 909737,
+      "comments_read": 310,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "dutch bros": {
+      "ticker": "BROS",
+      "videos": 5,
+      "views_30d_top5": 898719,
+      "comments_read": 345,
+      "intent_per_100": 0.9,
+      "scare_per_100": 0.6,
+      "examples": [
+        "alternate title: 2 high grown chads hanging out at a kids trampoline park",
+        "fully thought you guys would be better on trampolines lmao, i thought every kid in the netherlands did gtramp growing up",
+        "that narrator is not human. it is ai, as is the text and voice. we're getting quite an education now. we know real from fake. tell me, just what are we supposed"
+      ]
+    },
+    "starbucks": {
+      "ticker": "SBUX",
+      "videos": 5,
+      "views_30d_top5": 293425,
+      "comments_read": 171,
+      "intent_per_100": 6.4,
+      "scare_per_100": 2.9,
+      "examples": [
+        "never been to the siren logo poison coffee  shop",
+        "social media has literally brought out the worst in society. i wish we could go back to the 80's or 90's when we were oblivious to the moral decline of our spec",
+        "i ran a starbucks for kroger kiosk 2007-2009, & at that time,  e-v--e-r--y thing was & is measured! the training prog is kind of intense, but the lines on the s"
+      ]
+    },
+    "birkenstock": {
+      "ticker": "BIRK",
+      "videos": 5,
+      "views_30d_top5": 45779,
+      "comments_read": 22,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "hoka": {
+      "ticker": "DECK",
+      "videos": 5,
+      "views_30d_top5": 69049,
+      "comments_read": 79,
+      "intent_per_100": 11.4,
+      "scare_per_100": 0.0,
+      "examples": [
+        "thanks! this is the most informative comparision i ever seen on this topic. i have huge problems finding shoes that fit since  i overpronate moderately and weig",
+        "i deal with lower back pain, leg fatigue, foot/achilles pain, and a burning sensation on the bottom of my feet after long walks or standing. right now, the asic",
+        "team brooks all the way. i walked around southern japan for a week with the brooks ghost max 4, and it never let me down with all-day comfort after over 20,000 "
+      ]
+    },
+    "on running shoes": {
+      "ticker": "ONON",
+      "videos": 5,
+      "views_30d_top5": 526750,
+      "comments_read": 244,
+      "intent_per_100": 6.6,
+      "scare_per_100": 0.0,
+      "examples": [
+        "i just started running in october, and i found a pair of the nike vomero plus on sale for $100. i\u2019m so glad i did. once these wear out i will absolutely be buyi",
+        "i'm chinese and i bought my pair of li-ning red hare 9 ultra thanks to your recommendation. \nand this is a better pair than superblast in my opinion. what a cra",
+        "2026 is the year i fully transitioned to chinese shoes. i bought a complete rotation (leili 2.0, dynafish xiaonian, mega3pro and c202 g9 2) for about us$228. in"
+      ]
+    },
+    "crocs": {
+      "ticker": "CROX",
+      "videos": 5,
+      "views_30d_top5": 7350195,
+      "comments_read": 260,
+      "intent_per_100": 0.4,
+      "scare_per_100": 1.2,
+      "examples": [
+        "where can i get the buster call snail?",
+        "if she would've went to the office she would've been given a citation and banned from the store. crocs.",
+        "she makes me sick. who does she think she is?  \u201cmy child! my child!\u201d too late now, thief!"
+      ]
+    },
+    "elf cosmetics": {
+      "ticker": "ELF",
+      "videos": 5,
+      "views_30d_top5": 288904,
+      "comments_read": 62,
+      "intent_per_100": 8.1,
+      "scare_per_100": 0.0,
+      "examples": [
+        "the best eyeliner for for me from elf i like so far, is the wide glide pen. it's very good. i'm 45 years young and it's good! \ud83d\udcaf",
+        "i was just looking for a hydrating primer. i will check out the gold line. thank you.\u2764",
+        "i wanted to try the gold line, but was afraid it would be too shiny.  i was wrong. those blush pallets are so pretty. i wonder if they are dupes for the dior pa"
+      ]
+    },
+    "celsius energy drink": {
+      "ticker": "CELH",
+      "videos": 5,
+      "views_30d_top5": 20986,
+      "comments_read": 24,
+      "intent_per_100": 4.2,
+      "scare_per_100": 4.2,
+      "examples": [
+        "you don't need it. your workout should givr you plenty of energy. liver warning",
+        "for some reason i get really sick when i drink anything caffeine but celcius does have the best flavors"
+      ]
+    },
+    "swatch": {
+      "ticker": "UHR.SW",
+      "videos": 5,
+      "views_30d_top5": 412854,
+      "comments_read": 293,
+      "intent_per_100": 5.8,
+      "scare_per_100": 0.3,
+      "examples": [
+        "the japanese watchmakers seiko, casio, and citizen have focused on innovation and value, while the swiss have focused on raising prices and creating false short",
+        "i can find almost every popular tissot/hamilton in my country easily , meanwhile seikos most popular models are sold out everywhere and need to be purchased out",
+        "that\u2019s a shame. i bought a longines high accuracy quartz with a perpetual calendar and absolutely love it! of course i got it from jomashop."
+      ]
+    },
+    "ozempic": {
+      "ticker": "NVO",
+      "videos": 5,
+      "views_30d_top5": 779589,
+      "comments_read": 215,
+      "intent_per_100": 4.2,
+      "scare_per_100": 0.9,
+      "examples": [
+        "i hope that if used in children, it's done so very strictly. i can easily see some parents projecting their eating disorder onto their kids like this. kids alre",
+        "it\u2019s good to know what doses would happen to work in children and what would happen if they took too much etc. it\u2019s a bit early for them to be using that drug, ",
+        "my 3 go-to health resources: 1. this channel 2. your body wants to heal by dr. sarah kline 3. a daily walk. that's honestly it."
+      ]
+    },
+    "hims": {
+      "ticker": "HIMS",
+      "videos": 5,
+      "views_30d_top5": 173807,
+      "comments_read": 120,
+      "intent_per_100": 14.2,
+      "scare_per_100": 2.5,
+      "examples": [
+        "my friends have bought ketamine with better regulatory standards than test from hims lmao",
+        "24:51 american drug ads are so interesting to me because here in canada drugs cannot say what they\u2019re for - the most they can do is say the name of the drug, va",
+        "what scares me the most with these online drug shops is that at least in my experience they never once mention potential interactions between the meds you get f"
+      ]
+    },
+    "robinhood": {
+      "ticker": "HOOD",
+      "videos": 5,
+      "views_30d_top5": 212208,
+      "comments_read": 75,
+      "intent_per_100": 8.0,
+      "scare_per_100": 0.0,
+      "examples": [
+        "candles here. appreciate everyone jumping in early today. quick question for the comments: with robinhood cut in half around these levels, are you buying the di",
+        "great video and info.  buying the dip \ud83e\udd8a \ud83e\udeb6",
+        "trash card, and trash company. absurd that you are paranoid about spend because a purchase might get flagged. citi has no annual fee, and you can pay taxes with"
+      ]
+    },
+    "pokemon cards": {
+      "ticker": "NTDOY",
+      "videos": 5,
+      "views_30d_top5": 467287,
+      "comments_read": 248,
+      "intent_per_100": 3.2,
+      "scare_per_100": 2.8,
+      "examples": [
+        "those rainbow cards are just beautiful! \ud83d\ude0d i want one so bad!",
+        "what a sick collection! how did you manage to get those rare ones?",
+        "could you do a tutorial on how to spot fake cards? that would be super helpful!"
+      ]
+    },
+    "gta 6": {
+      "ticker": "TTWO",
+      "videos": 5,
+      "views_30d_top5": 2486470,
+      "comments_read": 293,
+      "intent_per_100": 1.4,
+      "scare_per_100": 0.3,
+      "examples": [
+        "not expending mandy questline was one of rockstar biggest mistake. people had to use glitch to see this \ud83e\udd26\ud83c\udffe\u200d\u2642\ufe0f",
+        "the gym-outfit quick swap after a robbery is a neat detail. does changing in sight of the cops help, or do you need to break line of sight first?",
+        "you can skim coke or sometimes find it when looting bodys and avoid having to skim if you dont want to lose the money also dont try the region change on ps they"
+      ]
+    },
+    "labubu": {
+      "ticker": "9992.HK",
+      "videos": 5,
+      "views_30d_top5": 26332149,
+      "comments_read": 241,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "uggs": {
+      "ticker": "DECK",
+      "videos": 5,
+      "views_30d_top5": 349778,
+      "comments_read": 133,
+      "intent_per_100": 4.5,
+      "scare_per_100": 0.8,
+      "examples": [
+        "the first time i bought uggs, the girl told me they are not meant to be worn in rain or snow. so i never did and i still have them and they\u2019re pretty much in th",
+        "meanwhile, the british-made doc martens 1490s my dad bought me for christmas in 1996 still fit and i still wear them every day.",
+        "i had real ones...my mom was so dumb and washed them in the washing maschine...real ones!! oh, well, she bought them \ud83e\udd37\ud83c\udffd\u200d\u2640\ufe0f"
+      ]
+    },
+    "barbie": {
+      "ticker": "MAT",
+      "videos": 5,
+      "views_30d_top5": 8324775,
+      "comments_read": 6,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "build a bear": {
+      "ticker": "BBW",
+      "videos": 5,
+      "views_30d_top5": 2101513,
+      "comments_read": 130,
+      "intent_per_100": 0.0,
+      "scare_per_100": 1.5,
+      "examples": [
+        "on my sixth birthday it was literally my first birthday party because every single other year my nana was sick so it was the best one that i've ever had and i l",
+        "why do you have a listing linked that's a fake build a bear?"
+      ]
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,836 @@
+{
+  "date": "2026-12-17",
+  "authed": false,
+  "n_posts": 0,
+  "errors": [
+    "stocks/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/stocks/hot.json?limit=100",
+    "stocks/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/stocks/new.json?limit=100",
+    "investing/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/investing/hot.json?limit=100",
+    "investing/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/investing/new.json?limit=100",
+    "wallstreetbets/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/wallstreetbets/hot.json?limit=100",
+    "wallstreetbets/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/wallstreetbets/new.json?limit=100",
+    "StockMarket/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/StockMarket/hot.json?limit=100",
+    "StockMarket/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/StockMarket/new.json?limit=100",
+    "options/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/options/hot.json?limit=100",
+    "options/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/options/new.json?limit=100",
+    "SecurityAnalysis/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/SecurityAnalysis/hot.json?limit=100",
+    "SecurityAnalysis/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/SecurityAnalysis/new.json?limit=100",
+    "energy/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/energy/hot.json?limit=100",
+    "energy/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/energy/new.json?limit=100",
+    "nuclear/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/nuclear/hot.json?limit=100",
+    "nuclear/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/nuclear/new.json?limit=100",
+    "ExperiencedDevs/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/ExperiencedDevs/hot.json?limit=100",
+    "ExperiencedDevs/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/ExperiencedDevs/new.json?limit=100",
+    "sysadmin/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/sysadmin/hot.json?limit=100",
+    "sysadmin/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/sysadmin/new.json?limit=100",
+    "devops/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/devops/hot.json?limit=100",
+    "devops/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/devops/new.json?limit=100",
+    "cscareerquestions/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/cscareerquestions/hot.json?limit=100",
+    "cscareerquestions/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/cscareerquestions/new.json?limit=100",
+    "MachineLearning/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/MachineLearning/hot.json?limit=100",
+    "MachineLearning/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/MachineLearning/new.json?limit=100",
+    "LocalLLaMA/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/LocalLLaMA/hot.json?limit=100",
+    "LocalLLaMA/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/LocalLLaMA/new.json?limit=100",
+    "ITManagers/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/ITManagers/hot.json?limit=100",
+    "ITManagers/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/ITManagers/new.json?limit=100",
+    "dataengineering/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/dataengineering/hot.json?limit=100",
+    "dataengineering/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/dataengineering/new.json?limit=100",
+    "SkincareAddiction/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/SkincareAddiction/hot.json?limit=100",
+    "SkincareAddiction/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/SkincareAddiction/new.json?limit=100",
+    "MakeupAddiction/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/MakeupAddiction/hot.json?limit=100",
+    "MakeupAddiction/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/MakeupAddiction/new.json?limit=100",
+    "femalefashionadvice/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/femalefashionadvice/hot.json?limit=100",
+    "femalefashionadvice/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/femalefashionadvice/new.json?limit=100",
+    "Sneakers/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/Sneakers/hot.json?limit=100",
+    "Sneakers/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/Sneakers/new.json?limit=100",
+    "fragrance/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/fragrance/hot.json?limit=100",
+    "fragrance/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/fragrance/new.json?limit=100",
+    "gaming/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/gaming/hot.json?limit=100",
+    "gaming/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/gaming/new.json?limit=100",
+    "Costco/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/Costco/hot.json?limit=100",
+    "Costco/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/Costco/new.json?limit=100",
+    "traderjoes/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/traderjoes/hot.json?limit=100",
+    "traderjoes/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/traderjoes/new.json?limit=100",
+    "fastfood/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/fastfood/hot.json?limit=100",
+    "fastfood/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/fastfood/new.json?limit=100",
+    "BuyItForLife/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/BuyItForLife/hot.json?limit=100",
+    "BuyItForLife/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/BuyItForLife/new.json?limit=100",
+    "Frugal/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/Frugal/hot.json?limit=100",
+    "Frugal/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/Frugal/new.json?limit=100",
+    "popculturechat/hot: 403 Client Error: Blocked for url: https://www.reddit.com/r/popculturechat/hot.json?limit=100",
+    "popculturechat/new: 403 Client Error: Blocked for url: https://www.reddit.com/r/popculturechat/new.json?limit=100"
+  ],
+  "theme_counts": {
+    "AI chips": 0,
+    "AI data centers": 0,
+    "Power for AI": 0,
+    "Nuclear": 0,
+    "Water": 0,
+    "Cooling": 0,
+    "Copper & grid materials": 0,
+    "AI software": 0,
+    "Memory chips": 0,
+    "AI efficiency wave": 0,
+    "Distribution moats": 0,
+    "Crypto": 0,
+    "Precious metals": 0,
+    "Robotics": 0
+  },
+  "theme_top_posts": {
+    "AI chips": [],
+    "AI data centers": [],
+    "Power for AI": [],
+    "Nuclear": [],
+    "Water": [],
+    "Cooling": [],
+    "Copper & grid materials": [],
+    "AI software": [],
+    "Memory chips": [],
+    "AI efficiency wave": [],
+    "Distribution moats": [],
+    "Crypto": [],
+    "Precious metals": [],
+    "Robotics": []
+  },
+  "top_tickers": [
+    [
+      "NVDA",
+      847
+    ],
+    [
+      "SPY",
+      372
+    ],
+    [
+      "MU",
+      288
+    ],
+    [
+      "QQQ",
+      161
+    ],
+    [
+      "AMD",
+      101
+    ],
+    [
+      "MSTR",
+      70
+    ],
+    [
+      "GOOG",
+      63
+    ],
+    [
+      "DTE",
+      57
+    ],
+    [
+      "GOOGL",
+      53
+    ],
+    [
+      "ET",
+      39
+    ],
+    [
+      "SPCX",
+      38
+    ],
+    [
+      "VOO",
+      37
+    ],
+    [
+      "SOXL",
+      34
+    ],
+    [
+      "AM",
+      32
+    ],
+    [
+      "IT",
+      31
+    ],
+    [
+      "ORCL",
+      27
+    ],
+    [
+      "SNDK",
+      26
+    ],
+    [
+      "MSFT",
+      26
+    ],
+    [
+      "RKLB",
+      25
+    ],
+    [
+      "TSLA",
+      23
+    ],
+    [
+      "YOU",
+      22
+    ],
+    [
+      "NBIS",
+      19
+    ],
+    [
+      "ES",
+      19
+    ],
+    [
+      "INTC",
+      19
+    ],
+    [
+      "JPM",
+      18
+    ],
+    [
+      "SO",
+      17
+    ],
+    [
+      "AVGO",
+      16
+    ],
+    [
+      "AMZN",
+      16
+    ],
+    [
+      "NYT",
+      15
+    ],
+    [
+      "MRVL",
+      15
+    ],
+    [
+      "CRWV",
+      14
+    ],
+    [
+      "GLP",
+      14
+    ],
+    [
+      "META",
+      14
+    ],
+    [
+      "API",
+      13
+    ],
+    [
+      "ASTS",
+      13
+    ],
+    [
+      "SGOV",
+      13
+    ],
+    [
+      "AAPL",
+      12
+    ],
+    [
+      "PUMP",
+      11
+    ],
+    [
+      "VTI",
+      11
+    ],
+    [
+      "ON",
+      11
+    ]
+  ],
+  "narratives": {
+    "ai_fear": {
+      "all": 0,
+      "ground_truth": 0,
+      "examples": []
+    },
+    "ai_efficiency": {
+      "all": 0,
+      "ground_truth": 0,
+      "examples": []
+    },
+    "leverage": {
+      "all": 0,
+      "ground_truth": 0,
+      "examples": []
+    }
+  },
+  "brands": {
+    "coconut water": {
+      "mentions": 0,
+      "scare": 0,
+      "scare_examples": []
+    },
+    "sweetgreen": {
+      "mentions": 0,
+      "scare": 0,
+      "scare_examples": []
+    },
+    "cava": {
+      "mentions": 0,
+      "scare": 0,
+      "scare_examples": []
+    },
+    "dutch bros": {
+      "mentions": 0,
+      "scare": 0,
+      "scare_examples": []
+    },
+    "starbucks": {
+      "mentions": 0,
+      "scare": 0,
+      "scare_examples": []
+    },
+    "birkenstock": {
+      "mentions": 0,
+      "scare": 0,
+      "scare_examples": []
+    },
+    "hoka": {
+      "mentions": 0,
+      "scare": 0,
+      "scare_examples": []
+    },
+    "on running shoes": {
+      "mentions": 0,
+      "scare": 0,
+      "scare_examples": []
+    },
+    "crocs": {
+      "mentions": 0,
+      "scare": 0,
+      "scare_examples": []
+    },
+    "elf cosmetics": {
+      "mentions": 0,
+      "scare": 0,
+      "scare_examples": []
+    },
+    "celsius energy drink": {
+      "mentions": 0,
+      "scare": 0,
+      "scare_examples": []
+    },
+    "swatch": {
+      "mentions": 0,
+      "scare": 0,
+      "scare_examples": []
+    },
+    "ozempic": {
+      "mentions": 0,
+      "scare": 0,
+      "scare_examples": []
+    },
+    "hims": {
+      "mentions": 0,
+      "scare": 0,
+      "scare_examples": []
+    },
+    "robinhood": {
+      "mentions": 0,
+      "scare": 0,
+      "scare_examples": []
+    },
+    "pokemon cards": {
+      "mentions": 0,
+      "scare": 0,
+      "scare_examples": []
+    },
+    "gta 6": {
+      "mentions": 0,
+      "scare": 0,
+      "scare_examples": []
+    },
+    "labubu": {
+      "mentions": 0,
+      "scare": 0,
+      "scare_examples": []
+    },
+    "uggs": {
+      "mentions": 0,
+      "scare": 0,
+      "scare_examples": []
+    },
+    "barbie": {
+      "mentions": 0,
+      "scare": 0,
+      "scare_examples": []
+    },
+    "build a bear": {
+      "mentions": 0,
+      "scare": 0,
+      "scare_examples": []
+    }
+  },
+  "discovery": [],
+  "n_ground_truth_posts": 0,
+  "apewisdom": [
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "mentions": 847,
+      "mentions_24h_ago": 1024,
+      "upvotes": 2128,
+      "rank": 1,
+      "rank_24h_ago": 1
+    },
+    {
+      "ticker": "SPY",
+      "name": "SPDR S&amp;P 500 ETF Trust",
+      "mentions": 372,
+      "mentions_24h_ago": 569,
+      "upvotes": 765,
+      "rank": 2,
+      "rank_24h_ago": 2
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology",
+      "mentions": 288,
+      "mentions_24h_ago": 139,
+      "upvotes": 808,
+      "rank": 3,
+      "rank_24h_ago": 5
+    },
+    {
+      "ticker": "QQQ",
+      "name": "Invesco QQQ ETF",
+      "mentions": 161,
+      "mentions_24h_ago": 219,
+      "upvotes": 261,
+      "rank": 4,
+      "rank_24h_ago": 4
+    },
+    {
+      "ticker": "AMD",
+      "name": "AMD",
+      "mentions": 101,
+      "mentions_24h_ago": 76,
+      "upvotes": 358,
+      "rank": 5,
+      "rank_24h_ago": 6
+    },
+    {
+      "ticker": "MSTR",
+      "name": "MicroStrategy",
+      "mentions": 70,
+      "mentions_24h_ago": 42,
+      "upvotes": 113,
+      "rank": 6,
+      "rank_24h_ago": 11
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet (Google)",
+      "mentions": 63,
+      "mentions_24h_ago": 73,
+      "upvotes": 176,
+      "rank": 7,
+      "rank_24h_ago": 10
+    },
+    {
+      "ticker": "DTE",
+      "name": "DTE Energy",
+      "mentions": 57,
+      "mentions_24h_ago": 65,
+      "upvotes": 182,
+      "rank": 8,
+      "rank_24h_ago": 7
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet (Google)",
+      "mentions": 53,
+      "mentions_24h_ago": 60,
+      "upvotes": 161,
+      "rank": 9,
+      "rank_24h_ago": 12
+    },
+    {
+      "ticker": "ET",
+      "name": "Energy Transfer Partners",
+      "mentions": 39,
+      "mentions_24h_ago": 41,
+      "upvotes": 53,
+      "rank": 10,
+      "rank_24h_ago": 15
+    },
+    {
+      "ticker": "SPCX",
+      "name": "SpaceX",
+      "mentions": 38,
+      "mentions_24h_ago": 68,
+      "upvotes": 109,
+      "rank": 11,
+      "rank_24h_ago": 8
+    },
+    {
+      "ticker": "VOO",
+      "name": "Vanguard S&amp;P 500 ETF",
+      "mentions": 37,
+      "mentions_24h_ago": 44,
+      "upvotes": 78,
+      "rank": 12,
+      "rank_24h_ago": 16
+    },
+    {
+      "ticker": "SOXL",
+      "name": "Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share",
+      "mentions": 34,
+      "mentions_24h_ago": 32,
+      "upvotes": 69,
+      "rank": 13,
+      "rank_24h_ago": 20
+    },
+    {
+      "ticker": "AM",
+      "name": "Antero Midstream",
+      "mentions": 32,
+      "mentions_24h_ago": 30,
+      "upvotes": 64,
+      "rank": 14,
+      "rank_24h_ago": 18
+    },
+    {
+      "ticker": "IT",
+      "name": "Gartner",
+      "mentions": 31,
+      "mentions_24h_ago": 38,
+      "upvotes": 88,
+      "rank": 15,
+      "rank_24h_ago": 17
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle",
+      "mentions": 27,
+      "mentions_24h_ago": 155,
+      "upvotes": 47,
+      "rank": 16,
+      "rank_24h_ago": 3
+    },
+    {
+      "ticker": "SNDK",
+      "name": "Sandisk",
+      "mentions": 26,
+      "mentions_24h_ago": 38,
+      "upvotes": 55,
+      "rank": 17,
+      "rank_24h_ago": 19
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "mentions": 26,
+      "mentions_24h_ago": 52,
+      "upvotes": 41,
+      "rank": 18,
+      "rank_24h_ago": 13
+    },
+    {
+      "ticker": "RKLB",
+      "name": "Rocket Lab USA",
+      "mentions": 25,
+      "mentions_24h_ago": 17,
+      "upvotes": 60,
+      "rank": 19,
+      "rank_24h_ago": 32
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "mentions": 23,
+      "mentions_24h_ago": 70,
+      "upvotes": 135,
+      "rank": 20,
+      "rank_24h_ago": 9
+    },
+    {
+      "ticker": "YOU",
+      "name": "CLEAR Secure",
+      "mentions": 22,
+      "mentions_24h_ago": 16,
+      "upvotes": 31,
+      "rank": 21,
+      "rank_24h_ago": 37
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group",
+      "mentions": 19,
+      "mentions_24h_ago": 22,
+      "upvotes": 31,
+      "rank": 22,
+      "rank_24h_ago": 25
+    },
+    {
+      "ticker": "ES",
+      "name": "Eversource Energy",
+      "mentions": 19,
+      "mentions_24h_ago": 20,
+      "upvotes": 42,
+      "rank": 23,
+      "rank_24h_ago": 34
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel",
+      "mentions": 19,
+      "mentions_24h_ago": 18,
+      "upvotes": 40,
+      "rank": 24,
+      "rank_24h_ago": 30
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMorgan Chase",
+      "mentions": 18,
+      "mentions_24h_ago": 14,
+      "upvotes": 1935,
+      "rank": 25,
+      "rank_24h_ago": 49
+    },
+    {
+      "ticker": "SO",
+      "name": "Southern Company",
+      "mentions": 17,
+      "mentions_24h_ago": 7,
+      "upvotes": 38,
+      "rank": 26,
+      "rank_24h_ago": 77
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "mentions": 16,
+      "mentions_24h_ago": 21,
+      "upvotes": 23,
+      "rank": 27,
+      "rank_24h_ago": 27
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "mentions": 16,
+      "mentions_24h_ago": 27,
+      "upvotes": 35,
+      "rank": 28,
+      "rank_24h_ago": 21
+    },
+    {
+      "ticker": "NYT",
+      "name": "New York Times",
+      "mentions": 15,
+      "mentions_24h_ago": 12,
+      "upvotes": 85,
+      "rank": 29,
+      "rank_24h_ago": 366
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology Group",
+      "mentions": 15,
+      "mentions_24h_ago": 9,
+      "upvotes": 99,
+      "rank": 30,
+      "rank_24h_ago": 63
+    },
+    {
+      "ticker": "CRWV",
+      "name": "CoreWeave",
+      "mentions": 14,
+      "mentions_24h_ago": 25,
+      "upvotes": 13,
+      "rank": 31,
+      "rank_24h_ago": 23
+    },
+    {
+      "ticker": "GLP",
+      "name": "Global Partners LP",
+      "mentions": 14,
+      "mentions_24h_ago": 4,
+      "upvotes": 33,
+      "rank": 32,
+      "rank_24h_ago": 126
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms (Facebook)",
+      "mentions": 14,
+      "mentions_24h_ago": 16,
+      "upvotes": 31,
+      "rank": 33,
+      "rank_24h_ago": 47
+    },
+    {
+      "ticker": "API",
+      "name": "Agora.io",
+      "mentions": 13,
+      "mentions_24h_ago": 12,
+      "upvotes": 48,
+      "rank": 34,
+      "rank_24h_ago": 53
+    },
+    {
+      "ticker": "ASTS",
+      "name": "AST SpaceMobile",
+      "mentions": 13,
+      "mentions_24h_ago": 20,
+      "upvotes": 15,
+      "rank": 35,
+      "rank_24h_ago": 29
+    },
+    {
+      "ticker": "SGOV",
+      "name": "iShares Trust - iShares 0-3 Month Treasury Bond ETF",
+      "mentions": 13,
+      "mentions_24h_ago": 18,
+      "upvotes": 33,
+      "rank": 36,
+      "rank_24h_ago": 28
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "mentions": 12,
+      "mentions_24h_ago": 20,
+      "upvotes": 17,
+      "rank": 37,
+      "rank_24h_ago": 26
+    },
+    {
+      "ticker": "PUMP",
+      "name": "ProPetro",
+      "mentions": 11,
+      "mentions_24h_ago": 1,
+      "upvotes": 25,
+      "rank": 38,
+      "rank_24h_ago": 601
+    },
+    {
+      "ticker": "VTI",
+      "name": "Vanguard Total Stock Market ETF",
+      "mentions": 11,
+      "mentions_24h_ago": 11,
+      "upvotes": 42,
+      "rank": 39,
+      "rank_24h_ago": 57
+    },
+    {
+      "ticker": "ON",
+      "name": "ON Semiconductor",
+      "mentions": 11,
+      "mentions_24h_ago": 5,
+      "upvotes": 44,
+      "rank": 40,
+      "rank_24h_ago": 91
+    },
+    {
+      "ticker": "ALL",
+      "name": "Allstate",
+      "mentions": 11,
+      "mentions_24h_ago": 11,
+      "upvotes": 67,
+      "rank": 41,
+      "rank_24h_ago": 43
+    },
+    {
+      "ticker": "DC",
+      "name": "Dakota Gold",
+      "mentions": 10,
+      "mentions_24h_ago": 4,
+      "upvotes": 21,
+      "rank": 42,
+      "rank_24h_ago": 111
+    },
+    {
+      "ticker": "LIDR",
+      "name": "AEye",
+      "mentions": 10,
+      "mentions_24h_ago": 0,
+      "upvotes": 17,
+      "rank": 43,
+      "rank_24h_ago": 0
+    },
+    {
+      "ticker": "AGI",
+      "name": "Alamos Gold",
+      "mentions": 10,
+      "mentions_24h_ago": 22,
+      "upvotes": 24,
+      "rank": 44,
+      "rank_24h_ago": 22
+    },
+    {
+      "ticker": "JBL",
+      "name": "Jabil",
+      "mentions": 10,
+      "mentions_24h_ago": 0,
+      "upvotes": 20,
+      "rank": 45,
+      "rank_24h_ago": 0
+    },
+    {
+      "ticker": "TSM",
+      "name": "TSMC",
+      "mentions": 10,
+      "mentions_24h_ago": 11,
+      "upvotes": 22,
+      "rank": 46,
+      "rank_24h_ago": 60
+    },
+    {
+      "ticker": "RR",
+      "name": "Richtech Robotics",
+      "mentions": 9,
+      "mentions_24h_ago": 1,
+      "upvotes": 18,
+      "rank": 47,
+      "rank_24h_ago": 744
+    },
+    {
+      "ticker": "OLB",
+      "name": "OLB Group",
+      "mentions": 9,
+      "mentions_24h_ago": 0,
+      "upvotes": 22,
+      "rank": 48,
+      "rank_24h_ago": 0
+    },
+    {
+      "ticker": "AG",
+      "name": "First Majestic Silver",
+      "mentions": 9,
+      "mentions_24h_ago": 1,
+      "upvotes": 430,
+      "rank": 49,
+      "rank_24h_ago": 437
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "mentions": 9,
+      "mentions_24h_ago": 3,
+      "upvotes": 11,
+      "rank": 50,
+      "rank_24h_ago": 148
+    }
+  ],
+  "source": "apewisdom"
+}
