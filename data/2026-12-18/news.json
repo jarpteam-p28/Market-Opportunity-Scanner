@@ -1,0 +1,369 @@
+{
+  "date": "2026-12-18",
+  "n": 50,
+  "errors": [],
+  "by_theme": {
+    "AI chips": [
+      {
+        "title": "Nvidia\u2019s stock books its biggest gain since the day of Jensen Huang\u2019s return as CEO",
+        "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+        "published": "Thu, 17 Dec 2026 21:44:00 GMT",
+        "source": "feeds.content.dowjones.io"
+      },
+      {
+        "title": "Nvidia options did something interesting during Lutnick's testimony",
+        "link": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
+        "published": "Thu, 17 Dec 2026 19:19:18 GMT",
+        "source": "www.cnbc.com"
+      }
+    ],
+    "AI data centers": [],
+    "Power for AI": [],
+    "Nuclear": [],
+    "Water": [],
+    "Cooling": [],
+    "Copper & grid materials": [],
+    "AI software": [],
+    "Memory chips": [
+      {
+        "title": "Micron\u2019s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+        "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+        "published": "Fri, 18 Dec 2026 00:34:00 GMT",
+        "source": "feeds.content.dowjones.io"
+      },
+      {
+        "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+        "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+        "published": "Thu, 17 Dec 2026 23:21:06 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "U.S. stock futures fall; Micron slides past upbeat earnings",
+        "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970",
+        "published": "2026-12-18 00:42:52",
+        "source": "www.investing.com"
+      }
+    ],
+    "AI efficiency wave": [],
+    "Distribution moats": [],
+    "Crypto": [],
+    "Precious metals": [],
+    "Robotics": []
+  },
+  "latest": [
+    {
+      "title": "Micron\u2019s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+      "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+      "published": "Fri, 18 Dec 2026 00:34:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "published": "Thu, 17 Dec 2026 23:30:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "published": "Thu, 17 Dec 2026 23:18:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Chip stocks just entered a new bull market. Here\u2019s what history says could happen next.",
+      "link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
+      "published": "Thu, 17 Dec 2026 23:11:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
+      "link": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
+      "published": "Thu, 17 Dec 2026 23:07:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here\u2019s what it means for Social Security.",
+      "link": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
+      "published": "Thu, 17 Dec 2026 22:51:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Nike\u2019s earnings test Wall Street\u2019s patience with a turnaround that\u2019s taking years to manifest",
+      "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+      "published": "Thu, 17 Dec 2026 22:27:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Nvidia\u2019s stock books its biggest gain since the day of Jensen Huang\u2019s return as CEO",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+      "published": "Thu, 17 Dec 2026 21:44:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Moderna\u2019s stock rallies as vaccine developed with Merck shows \u2018encouraging\u2019 results in bladder cancer",
+      "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+      "published": "Thu, 17 Dec 2026 21:28:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+      "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+      "published": "Thu, 17 Dec 2026 21:15:30 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "published": "Thu, 17 Dec 2026 23:21:06 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "published": "Fri, 18 Dec 2026 00:00:10 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+      "link": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+      "published": "Thu, 17 Dec 2026 23:15:12 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "NYC Council passes delivery bill that targets Amazon\u2019s package network",
+      "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+      "published": "Thu, 17 Dec 2026 21:33:21 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Elon Musk, SpaceXSI sued over Maryland man\u2019s gambling addiction, suicide",
+      "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+      "published": "Thu, 17 Dec 2026 23:33:36 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+      "link": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+      "published": "Thu, 17 Dec 2026 20:56:22 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
+      "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+      "published": "Thu, 17 Dec 2026 08:56:23 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+      "link": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+      "published": "Thu, 17 Dec 2026 03:40:41 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
+      "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+      "published": "Thu, 17 Dec 2026 19:15:04 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+      "link": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
+      "published": "Thu, 17 Dec 2026 20:54:19 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Cyberattacks disrupt unemployment claims and payments. Here\u2019s where workers face delays",
+      "link": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
+      "published": "Thu, 17 Dec 2026 21:14:42 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Small businesses are betting against their own losses. Here\u2019s how it could pay off",
+      "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+      "published": "Thu, 17 Dec 2026 05:07:40 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+      "link": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
+      "published": "Thu, 17 Dec 2026 22:55:07 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+      "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+      "published": "Thu, 17 Dec 2026 22:15:31 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+      "link": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+      "published": "Thu, 17 Dec 2026 01:14:18 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Jim Cramer says Wall Street\u2019s worst fears didn\u2019t materialize \u2014 and stocks soared",
+      "link": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+      "published": "Thu, 17 Dec 2026 23:15:50 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+      "link": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
+      "published": "Thu, 17 Dec 2026 21:40:31 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+      "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+      "published": "Thu, 17 Dec 2026 21:10:37 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Nvidia options did something interesting during Lutnick's testimony",
+      "link": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
+      "published": "Thu, 17 Dec 2026 19:19:18 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+      "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+      "published": "Thu, 17 Dec 2026 19:27:45 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "How to protect your money and data from AI threats \u2014 and prepare for outages",
+      "link": "https://www.cnbc.com/2026/12/17/how-to-protect-financial-accounts-from-cyberattacks.html",
+      "published": "Thu, 17 Dec 2026 16:26:22 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "published": "Thu, 17 Dec 2026 19:40:59 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+      "link": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+      "published": "Thu, 17 Dec 2026 18:01:52 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
+      "link": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
+      "published": "Thu, 17 Dec 2026 18:10:00 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+      "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+      "published": "Thu, 17 Dec 2026 19:53:03 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+      "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+      "published": "Thu, 17 Dec 2026 19:47:04 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Stellantis stock rebounds as automaker \u2018firmly denies\u2019 plans for a capital raise",
+      "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
+      "published": "Thu, 17 Dec 2026 21:13:23 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+      "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+      "published": "Thu, 17 Dec 2026 15:30:43 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Chipotle\u2019s removal of nonstick grill liners may be a tougher sell for other chains",
+      "link": "https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html",
+      "published": "Thu, 17 Dec 2026 14:46:22 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Why is Reddit stock falling after-hours today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-reddit-stock-falling-afterhours-today-93CH-5093982",
+      "published": "2026-12-18 00:48:06",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Why is Pro Medicus stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-pro-medicus-stock-surging-today-93CH-5093981",
+      "published": "2026-12-18 00:48:04",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Fairmount Biotech SPAC prices $75M IPO on Nasdaq",
+      "link": "https://www.investing.com/news/stock-market-news/fairmount-biotech-spac-prices-75m-ipo-on-nasdaq-432SI-5093967",
+      "published": "2026-12-18 00:47:02",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "U.S. stock futures fall; Micron slides past upbeat earnings",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970",
+      "published": "2026-12-18 00:42:52",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "U.S. Democrats question SpaceX treatment in $42.5 bln broadband fund - reports",
+      "link": "https://www.investing.com/news/stock-market-news/us-democrats-question-spacex-treatment-in-425-bln-broadband-fund--reports-5093968",
+      "published": "2026-12-18 00:38:42",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Brazilian airline Gol secures guarantee to unlock $470 million BNDES loan",
+      "link": "https://www.investing.com/news/stock-market-news/brazilian-airline-gol-secures-guarantee-to-unlock-470-million-bndes-loan-5093872",
+      "published": "2026-12-18 00:24:34",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Hollywood roared back in 2026 as media underwent transformation",
+      "link": "https://www.investing.com/news/stock-market-news/2026-box-office-roared-back-as-media-underwent-transformation-5092175",
+      "published": "2026-12-18 00:24:22",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Why is Electro Optic Systems stock gaining today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-electro-optic-systems-stock-gaining-today-93CH-5093922",
+      "published": "2026-12-17 23:56:31",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Nike misses sales estimates as record China slump clouds Hill\u2019s turnaround",
+      "link": "https://www.investing.com/news/stock-market-news/nike-misses-quarterly-revenue-estimates-as-china-weakness-drags-turnaround-5093563",
+      "published": "2026-12-17 23:49:08",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Jeep maker Stellantis cash burn fuels investor fears of capital raise",
+      "link": "https://www.investing.com/news/stock-market-news/jeep-maker-stellantis-cash-burn-fuels-investor-fears-of-capital-raise-5093229",
+      "published": "2026-12-17 23:48:56",
+      "source": "www.investing.com"
+    }
+  ],
+  "narratives": {
+    "ai_fear": {
+      "count": 0,
+      "examples": []
+    },
+    "ai_efficiency": {
+      "count": 0,
+      "examples": []
+    },
+    "leverage": {
+      "count": 0,
+      "examples": []
+    }
+  }
+}

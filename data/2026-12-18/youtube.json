@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-18",
+  "terms": {
+    "coconut water": {
+      "ticker": "COCO",
+      "videos": 5,
+      "views_30d_top5": 181380,
+      "comments_read": 39,
+      "intent_per_100": 2.6,
+      "scare_per_100": 0.0,
+      "examples": [
+        "the video clearly pertains to store bought coconut  water even  if the differences are few"
+      ]
+    },
+    "sweetgreen": {
+      "ticker": "SG",
+      "videos": 5,
+      "views_30d_top5": 4836,
+      "comments_read": 5,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "cava": {
+      "ticker": "CAVA",
+      "videos": 5,
+      "views_30d_top5": 472726,
+      "comments_read": 434,
+      "intent_per_100": 0.2,
+      "scare_per_100": 0.0,
+      "examples": [
+        "bought vexorum and i\u2019m not looking back. let\u2019s ride"
+      ]
+    },
+    "dutch bros": {
+      "ticker": "BROS",
+      "videos": 5,
+      "views_30d_top5": 541079,
+      "comments_read": 264,
+      "intent_per_100": 0.4,
+      "scare_per_100": 0.8,
+      "examples": [
+        "sick video bro but my jaw dropped after i saw those eyebrows \ud83e\udd23\ud83e\udd23\ud83e\udd23",
+        "that narrator is not human. it is ai, as is the text and voice. we're getting quite an education now. we know real from fake. tell me, just what are we supposed",
+        "i call bs in this entire phony story, let some common sense take the wheel, husband dies in the night, i am so upset i hop in my car and head to dutch bro\u2019s , b"
+      ]
+    },
+    "starbucks": {
+      "ticker": "SBUX",
+      "videos": 5,
+      "views_30d_top5": 888047,
+      "comments_read": 408,
+      "intent_per_100": 9.3,
+      "scare_per_100": 1.5,
+      "examples": [
+        "i walked away from starbucks a little after they bought out teavana. never was big on coffee but their other products were fine options. however, after teavana ",
+        "people keep buying the shit though.",
+        "as long as people keep buying this shit, companies are going to keep doing it. i wish people would understand that."
+      ]
+    },
+    "birkenstock": {
+      "ticker": "BIRK",
+      "videos": 5,
+      "views_30d_top5": 32659,
+      "comments_read": 25,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "hoka": {
+      "ticker": "DECK",
+      "videos": 5,
+      "views_30d_top5": 94075,
+      "comments_read": 99,
+      "intent_per_100": 10.1,
+      "scare_per_100": 0.0,
+      "examples": [
+        "i deal with lower back pain, leg fatigue, foot/achilles pain, and a burning sensation on the bottom of my feet after long walks or standing. right now, the asic",
+        "thanks! this is the most informative comparision i ever seen on this topic. i have huge problems finding shoes that fit since  i overpronate moderately and weig",
+        "team brooks all the way. i walked around southern japan for a week with the brooks ghost max 4, and it never let me down with all-day comfort after over 20,000 "
+      ]
+    },
+    "on running shoes": {
+      "ticker": "ONON",
+      "videos": 5,
+      "views_30d_top5": 439329,
+      "comments_read": 234,
+      "intent_per_100": 8.5,
+      "scare_per_100": 0.4,
+      "examples": [
+        "will pick one up next year once it's on a huge discount! bought the g9 2 a month ago for $58. thanks for the review!",
+        "this is the most pair of shoes i've bought in a year. we were introduced to so many great shoes in the beginning of the year and didn't' expect it to continue u",
+        "bought these in china traveling a couple weeks ago. half the price of the pro evo 3 and basically identical except a better upper/fit, better outsole, and more "
+      ]
+    },
+    "crocs": {
+      "ticker": "CROX",
+      "videos": 5,
+      "views_30d_top5": 7384525,
+      "comments_read": 260,
+      "intent_per_100": 0.4,
+      "scare_per_100": 1.2,
+      "examples": [
+        "where can i get the buster call snail?",
+        "she makes me sick. who does she think she is?  \u201cmy child! my child!\u201d too late now, thief!",
+        "if she would've went to the office she would've been given a citation and banned from the store. crocs."
+      ]
+    },
+    "elf cosmetics": {
+      "ticker": "ELF",
+      "videos": 5,
+      "views_30d_top5": 189047,
+      "comments_read": 128,
+      "intent_per_100": 5.5,
+      "scare_per_100": 0.0,
+      "examples": [
+        "i will be buying as christmas gifts for all my friends and adding to my wishlist!!\u2764",
+        "where the iconic \"your dancing in the club and someone grabs you\" line",
+        "do a full face of maybelline"
+      ]
+    },
+    "celsius energy drink": {
+      "ticker": "CELH",
+      "videos": 5,
+      "views_30d_top5": 21887,
+      "comments_read": 24,
+      "intent_per_100": 4.2,
+      "scare_per_100": 4.2,
+      "examples": [
+        "you don't need it. your workout should givr you plenty of energy. liver warning",
+        "for some reason i get really sick when i drink anything caffeine but celcius does have the best flavors"
+      ]
+    },
+    "swatch": {
+      "ticker": "UHR.SW",
+      "videos": 5,
+      "views_30d_top5": 342949,
+      "comments_read": 196,
+      "intent_per_100": 14.8,
+      "scare_per_100": 1.5,
+      "examples": [
+        "the japanese watchmakers seiko, casio, and citizen have focused on innovation and value, while the swiss have focused on raising prices and creating false short",
+        "i can find almost every popular tissot/hamilton in my country easily , meanwhile seikos most popular models are sold out everywhere and need to be purchased out",
+        "that\u2019s a shame. i bought a longines high accuracy quartz with a perpetual calendar and absolutely love it! of course i got it from jomashop."
+      ]
+    },
+    "ozempic": {
+      "ticker": "NVO",
+      "videos": 5,
+      "views_30d_top5": 1043388,
+      "comments_read": 252,
+      "intent_per_100": 3.6,
+      "scare_per_100": 2.0,
+      "examples": [
+        "i hope that if used in children, it's done so very strictly. i can easily see some parents projecting their eating disorder onto their kids like this. kids alre",
+        "my 3 go-to health resources: 1. this channel 2. your body wants to heal by dr. sarah kline 3. a daily walk. that's honestly it.",
+        "it\u2019s good to know what doses would happen to work in children and what would happen if they took too much etc. it\u2019s a bit early for them to be using that drug, "
+      ]
+    },
+    "hims": {
+      "ticker": "HIMS",
+      "videos": 5,
+      "views_30d_top5": 9071,
+      "comments_read": 23,
+      "intent_per_100": 4.3,
+      "scare_per_100": 0.0,
+      "examples": [
+        "hmmmmmmm but their rev growth not exactly organic right. they bought zava and another australian health company to boost their growth. zava purchase failed to o"
+      ]
+    },
+    "robinhood": {
+      "ticker": "HOOD",
+      "videos": 5,
+      "views_30d_top5": 345149,
+      "comments_read": 117,
+      "intent_per_100": 6.8,
+      "scare_per_100": 0.9,
+      "examples": [
+        "candles here. appreciate everyone jumping in early today. quick question for the comments: with robinhood cut in half around these levels, are you buying the di",
+        "buying more on dips",
+        "great video and info.  buying the dip \ud83e\udd8a \ud83e\udeb6"
+      ]
+    },
+    "pokemon cards": {
+      "ticker": "NTDOY",
+      "videos": 5,
+      "views_30d_top5": 1936633,
+      "comments_read": 335,
+      "intent_per_100": 3.6,
+      "scare_per_100": 2.1,
+      "examples": [
+        "those rainbow cards are just beautiful! \ud83d\ude0d i want one so bad!",
+        "could you do a tutorial on how to spot fake cards? that would be super helpful!",
+        "what a sick collection! how did you manage to get those rare ones?"
+      ]
+    },
+    "gta 6": {
+      "ticker": "TTWO",
+      "videos": 5,
+      "views_30d_top5": 9783150,
+      "comments_read": 245,
+      "intent_per_100": 1.2,
+      "scare_per_100": 0.4,
+      "examples": [
+        "happens every time a new gta game comes out. blaming the game for crime only boosts sales. rockstar is laughing all the way to the bank. if you really want to h",
+        "life imitates art, art imitates life, it\u2019s a blurry line",
+        "i have been banned from ever meeting a turtle because of my video game addiction as a kid it starts with a gameboy and ends with someone's life"
+      ]
+    },
+    "labubu": {
+      "ticker": "9992.HK",
+      "videos": 5,
+      "views_30d_top5": 3065116,
+      "comments_read": 144,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "uggs": {
+      "ticker": "DECK",
+      "videos": 5,
+      "views_30d_top5": 2022519,
+      "comments_read": 117,
+      "intent_per_100": 2.6,
+      "scare_per_100": 0.0,
+      "examples": [
+        "where do i get it gemini image creator or chatgpt idk",
+        "oh! actually i bought it at grok and got for 25% off!!!!",
+        "dear ai creator \n\ni genuinely hope both sides of your pillow are uncomfortably hot tonight. i hope your favorite snack is always sold out at the store, your pho"
+      ]
+    },
+    "barbie": {
+      "ticker": "MAT",
+      "videos": 5,
+      "views_30d_top5": 11556976,
+      "comments_read": 6,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "build a bear": {
+      "ticker": "BBW",
+      "videos": 5,
+      "views_30d_top5": 2110390,
+      "comments_read": 175,
+      "intent_per_100": 0.6,
+      "scare_per_100": 1.1,
+      "examples": [
+        "on my sixth birthday it was literally my first birthday party because every single other year my nana was sick so it was the best one that i've ever had and i l",
+        "why do you have a listing linked that's a fake build a bear?",
+        "why do you not even seem interested in them if you bought them? your saying \"aww\" sarcastically and then throwing them. you don't actually like them."
+      ]
+    }
+  },
+  "errors": []
+}
