@@ -11,31 +11,31 @@
         "buyers": []
       },
       "options": {
-        "call_vol": 1819,
-        "put_vol": 4637,
-        "put_call": 2.55,
-        "vol_vs_oi": 0.11,
+        "call_vol": 2236,
+        "put_vol": 5765,
+        "put_call": 2.58,
+        "vol_vs_oi": 0.14,
         "unusual": [
           {
             "side": "put",
             "exp": "2026-12-24",
             "strike": 195.0,
             "volume": 1947,
-            "oi": 41
+            "oi": 43
           },
           {
             "side": "call",
             "exp": "2026-12-24",
             "strike": 215.0,
             "volume": 1066,
-            "oi": 76
+            "oi": 138
           },
           {
             "side": "put",
             "exp": "2026-12-24",
             "strike": 205.0,
             "volume": 979,
-            "oi": 40
+            "oi": 62
           }
         ]
       }
@@ -50,10 +50,10 @@
         "buyers": []
       },
       "options": {
-        "call_vol": 10222,
-        "put_vol": 2735,
-        "put_call": 0.27,
-        "vol_vs_oi": 0.85,
+        "call_vol": 13432,
+        "put_vol": 5685,
+        "put_call": 0.42,
+        "vol_vs_oi": 0.9,
         "unusual": [
           {
             "side": "call",
@@ -65,15 +65,15 @@
           {
             "side": "call",
             "exp": "2026-12-24",
-            "strike": 130.0,
-            "volume": 2226,
-            "oi": 243
+            "strike": 132.0,
+            "volume": 1458,
+            "oi": 21
           },
           {
             "side": "call",
             "exp": "2026-12-24",
-            "strike": 132.0,
-            "volume": 1458,
+            "strike": 134.0,
+            "volume": 1203,
             "oi": 12
           }
         ]
@@ -89,10 +89,10 @@
         "buyers": []
       },
       "options": {
-        "call_vol": 179,
-        "put_vol": 196,
-        "put_call": 1.09,
-        "vol_vs_oi": 0.07,
+        "call_vol": 101,
+        "put_vol": 167,
+        "put_call": 1.65,
+        "vol_vs_oi": 0.14,
         "unusual": []
       }
     },
@@ -109,30 +109,16 @@
       },
       "options": {
         "call_vol": 40057,
-        "put_vol": 24028,
+        "put_vol": 24036,
         "put_call": 0.6,
-        "vol_vs_oi": 0.5,
+        "vol_vs_oi": 0.34,
         "unusual": [
           {
-            "side": "call",
+            "side": "put",
             "exp": "2026-12-24",
-            "strike": 130.0,
-            "volume": 2559,
-            "oi": 806
-          },
-          {
-            "side": "call",
-            "exp": "2026-12-31",
-            "strike": 145.0,
-            "volume": 2120,
-            "oi": 311
-          },
-          {
-            "side": "call",
-            "exp": "2026-12-24",
-            "strike": 127.0,
-            "volume": 2111,
-            "oi": 77
+            "strike": 114.0,
+            "volume": 756,
+            "oi": 124
           }
         ]
       }
@@ -147,10 +133,10 @@
         "buyers": []
       },
       "options": {
-        "call_vol": 564363,
-        "put_vol": 235855,
-        "put_call": 0.42,
-        "vol_vs_oi": 3.51,
+        "call_vol": 594963,
+        "put_vol": 240377,
+        "put_call": 0.4,
+        "vol_vs_oi": 3.05,
         "unusual": [
           {
             "side": "call",
@@ -164,7 +150,7 @@
             "exp": "2026-12-21",
             "strike": 145.0,
             "volume": 40809,
-            "oi": 2104
+            "oi": 7603
           },
           {
             "side": "call",
@@ -186,31 +172,31 @@
         "buyers": []
       },
       "options": {
-        "call_vol": 44099,
-        "put_vol": 48644,
-        "put_call": 1.1,
-        "vol_vs_oi": 0.98,
+        "call_vol": 44210,
+        "put_vol": 49223,
+        "put_call": 1.11,
+        "vol_vs_oi": 0.69,
         "unusual": [
           {
             "side": "put",
             "exp": "2026-12-24",
             "strike": 54.0,
             "volume": 9287,
-            "oi": 154
+            "oi": 156
           },
           {
             "side": "put",
             "exp": "2026-12-24",
             "strike": 50.0,
             "volume": 8486,
-            "oi": 637
+            "oi": 1711
           },
           {
-            "side": "call",
+            "side": "put",
             "exp": "2026-12-24",
             "strike": 55.0,
-            "volume": 3324,
-            "oi": 1051
+            "volume": 2621,
+            "oi": 315
           }
         ]
       }
@@ -224,7 +210,35 @@
         "sell_value": 10615936,
         "buyers": []
       },
-      "options": null
+      "options": {
+        "call_vol": 34014,
+        "put_vol": 17315,
+        "put_call": 0.51,
+        "vol_vs_oi": 2.28,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-21",
+            "strike": 460.0,
+            "volume": 4510,
+            "oi": 413
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-21",
+            "strike": 450.0,
+            "volume": 3865,
+            "oi": 853
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-21",
+            "strike": 455.0,
+            "volume": 3852,
+            "oi": 196
+          }
+        ]
+      }
     },
     "AMZN": {
       "next_earnings": "2027-02-04",
@@ -235,7 +249,35 @@
         "sell_value": 18529722,
         "buyers": []
       },
-      "options": null
+      "options": {
+        "call_vol": 49426,
+        "put_vol": 31059,
+        "put_call": 0.63,
+        "vol_vs_oi": 2.94,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-21",
+            "strike": 270.0,
+            "volume": 8783,
+            "oi": 1008
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-21",
+            "strike": 265.0,
+            "volume": 7604,
+            "oi": 1261
+          },
+          {
+            "side": "put",
+            "exp": "2026-12-21",
+            "strike": 260.0,
+            "volume": 6490,
+            "oi": 234
+          }
+        ]
+      }
     },
     "GOOGL": {
       "next_earnings": "2027-02-03",
@@ -246,7 +288,35 @@
         "sell_value": 0,
         "buyers": []
       },
-      "options": null
+      "options": {
+        "call_vol": 34630,
+        "put_vol": 11722,
+        "put_call": 0.34,
+        "vol_vs_oi": 1.91,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-21",
+            "strike": 285.0,
+            "volume": 6127,
+            "oi": 871
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-21",
+            "strike": 290.0,
+            "volume": 3864,
+            "oi": 628
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-21",
+            "strike": 282.5,
+            "volume": 2788,
+            "oi": 781
+          }
+        ]
+      }
     },
     "META": {
       "next_earnings": "2027-01-27",
@@ -258,24 +328,24 @@
         "buyers": []
       },
       "options": {
-        "call_vol": 20633,
-        "put_vol": 9989,
-        "put_call": 0.48,
-        "vol_vs_oi": 1.49,
+        "call_vol": 21762,
+        "put_vol": 15586,
+        "put_call": 0.72,
+        "vol_vs_oi": 1.42,
         "unusual": [
           {
             "side": "call",
             "exp": "2026-12-21",
             "strike": 725.0,
             "volume": 1856,
-            "oi": 93
+            "oi": 356
           },
           {
             "side": "call",
             "exp": "2026-12-21",
             "strike": 750.0,
             "volume": 1385,
-            "oi": 105
+            "oi": 184
           },
           {
             "side": "call",
@@ -296,7 +366,35 @@
         "sell_value": 168325195,
         "buyers": []
       },
-      "options": null
+      "options": {
+        "call_vol": 128609,
+        "put_vol": 81800,
+        "put_call": 0.64,
+        "vol_vs_oi": 5.18,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-21",
+            "strike": 340.0,
+            "volume": 20798,
+            "oi": 2176
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-21",
+            "strike": 337.5,
+            "volume": 17202,
+            "oi": 2017
+          },
+          {
+            "side": "put",
+            "exp": "2026-12-21",
+            "strike": 337.5,
+            "volume": 13015,
+            "oi": 555
+          }
+        ]
+      }
     },
     "TSLA": {
       "next_earnings": "2027-01-27",
@@ -307,7 +405,35 @@
         "sell_value": 13079828,
         "buyers": []
       },
-      "options": null
+      "options": {
+        "call_vol": 147957,
+        "put_vol": 118392,
+        "put_call": 0.8,
+        "vol_vs_oi": 4.66,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-21",
+            "strike": 400.0,
+            "volume": 25193,
+            "oi": 3998
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-21",
+            "strike": 395.0,
+            "volume": 15511,
+            "oi": 624
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-21",
+            "strike": 390.0,
+            "volume": 15454,
+            "oi": 973
+          }
+        ]
+      }
     },
     "COCO": {
       "next_earnings": "2027-02-17",
@@ -319,10 +445,10 @@
         "buyers": []
       },
       "options": {
-        "call_vol": 335,
-        "put_vol": 334,
-        "put_call": 1.0,
-        "vol_vs_oi": 0.13,
+        "call_vol": 273,
+        "put_vol": 180,
+        "put_call": 0.66,
+        "vol_vs_oi": 0.1,
         "unusual": []
       }
     },
@@ -336,17 +462,17 @@
         "buyers": []
       },
       "options": {
-        "call_vol": 1730,
-        "put_vol": 197,
-        "put_call": 0.11,
-        "vol_vs_oi": 0.41,
+        "call_vol": 1741,
+        "put_vol": 220,
+        "put_call": 0.13,
+        "vol_vs_oi": 0.4,
         "unusual": [
           {
             "side": "call",
             "exp": "2026-12-24",
             "strike": 5.0,
             "volume": 573,
-            "oi": 1
+            "oi": 2
           }
         ]
       }
@@ -361,10 +487,10 @@
         "buyers": []
       },
       "options": {
-        "call_vol": 1096,
-        "put_vol": 1019,
-        "put_call": 0.93,
-        "vol_vs_oi": 0.58,
+        "call_vol": 1129,
+        "put_vol": 1069,
+        "put_call": 0.95,
+        "vol_vs_oi": 0.41,
         "unusual": []
       }
     },
@@ -378,17 +504,17 @@
         "buyers": []
       },
       "options": {
-        "call_vol": 515,
-        "put_vol": 1419,
-        "put_call": 2.76,
-        "vol_vs_oi": 0.83,
+        "call_vol": 831,
+        "put_vol": 1424,
+        "put_call": 1.71,
+        "vol_vs_oi": 0.78,
         "unusual": [
           {
             "side": "put",
             "exp": "2026-12-31",
             "strike": 35.0,
             "volume": 500,
-            "oi": 12
+            "oi": 15
           }
         ]
       }
@@ -403,10 +529,10 @@
         "buyers": []
       },
       "options": {
-        "call_vol": 1684,
+        "call_vol": 1687,
         "put_vol": 1435,
         "put_call": 0.85,
-        "vol_vs_oi": 0.54,
+        "vol_vs_oi": 0.38,
         "unusual": []
       }
     },
@@ -414,10 +540,10 @@
       "next_earnings": "2027-02-11",
       "insiders_90d": null,
       "options": {
-        "call_vol": 819,
-        "put_vol": 848,
-        "put_call": 1.04,
-        "vol_vs_oi": 0.11,
+        "call_vol": 1475,
+        "put_vol": 788,
+        "put_call": 0.53,
+        "vol_vs_oi": 0.06,
         "unusual": []
       }
     },
@@ -431,10 +557,10 @@
         "buyers": []
       },
       "options": {
-        "call_vol": 963,
-        "put_vol": 692,
-        "put_call": 0.72,
-        "vol_vs_oi": 0.83,
+        "call_vol": 991,
+        "put_vol": 701,
+        "put_call": 0.71,
+        "vol_vs_oi": 0.75,
         "unusual": []
       }
     },
@@ -448,24 +574,31 @@
         "buyers": []
       },
       "options": {
-        "call_vol": 1328,
-        "put_vol": 2803,
-        "put_call": 2.11,
-        "vol_vs_oi": 1.1,
+        "call_vol": 1458,
+        "put_vol": 5385,
+        "put_call": 3.69,
+        "vol_vs_oi": 1.2,
         "unusual": [
           {
             "side": "put",
             "exp": "2026-12-24",
             "strike": 28.0,
             "volume": 1668,
-            "oi": 71
+            "oi": 312
           },
           {
             "side": "put",
             "exp": "2026-12-31",
-            "strike": 27.0,
-            "volume": 569,
-            "oi": 14
+            "strike": 27.5,
+            "volume": 988,
+            "oi": 2
+          },
+          {
+            "side": "put",
+            "exp": "2026-12-31",
+            "strike": 28.5,
+            "volume": 936,
+            "oi": 69
           }
         ]
       }
@@ -480,19 +613,11 @@
         "buyers": []
       },
       "options": {
-        "call_vol": 1260,
-        "put_vol": 458,
-        "put_call": 0.36,
-        "vol_vs_oi": 0.11,
-        "unusual": [
-          {
-            "side": "call",
-            "exp": "2027-01-15",
-            "strike": 195.0,
-            "volume": 693,
-            "oi": 78
-          }
-        ]
+        "call_vol": 1118,
+        "put_vol": 219,
+        "put_call": 0.2,
+        "vol_vs_oi": 0.09,
+        "unusual": []
       }
     },
     "ELF": {
@@ -505,10 +630,10 @@
         "buyers": []
       },
       "options": {
-        "call_vol": 553,
-        "put_vol": 230,
-        "put_call": 0.42,
-        "vol_vs_oi": 0.5,
+        "call_vol": 560,
+        "put_vol": 232,
+        "put_call": 0.41,
+        "vol_vs_oi": 0.36,
         "unusual": []
       }
     },
@@ -522,9 +647,9 @@
         "buyers": []
       },
       "options": {
-        "call_vol": 2053,
-        "put_vol": 497,
-        "put_call": 0.24,
+        "call_vol": 2287,
+        "put_vol": 574,
+        "put_call": 0.25,
         "vol_vs_oi": 0.32,
         "unusual": []
       }
@@ -532,7 +657,35 @@
     "NVO": {
       "next_earnings": "2027-02-03",
       "insiders_90d": null,
-      "options": null
+      "options": {
+        "call_vol": 11437,
+        "put_vol": 16188,
+        "put_call": 1.42,
+        "vol_vs_oi": 0.73,
+        "unusual": [
+          {
+            "side": "put",
+            "exp": "2026-12-24",
+            "strike": 38.0,
+            "volume": 2908,
+            "oi": 329
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-24",
+            "strike": 39.0,
+            "volume": 1886,
+            "oi": 265
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-24",
+            "strike": 38.5,
+            "volume": 1656,
+            "oi": 0
+          }
+        ]
+      }
     },
     "HIMS": {
       "next_earnings": "2027-03-01",
@@ -543,7 +696,35 @@
         "sell_value": 1719961,
         "buyers": []
       },
-      "options": null
+      "options": {
+        "call_vol": 23906,
+        "put_vol": 5134,
+        "put_call": 0.21,
+        "vol_vs_oi": 0.69,
+        "unusual": [
+          {
+            "side": "call",
+            "exp": "2026-12-24",
+            "strike": 13.5,
+            "volume": 7409,
+            "oi": 1549
+          },
+          {
+            "side": "call",
+            "exp": "2026-12-24",
+            "strike": 14.5,
+            "volume": 3704,
+            "oi": 1116
+          },
+          {
+            "side": "put",
+            "exp": "2026-12-24",
+            "strike": 12.5,
+            "volume": 534,
+            "oi": 119
+          }
+        ]
+      }
     },
     "HOOD": {
       "next_earnings": "2027-02-10",
@@ -558,30 +739,30 @@
       },
       "options": {
         "call_vol": 51715,
-        "put_vol": 13164,
+        "put_vol": 13165,
         "put_call": 0.25,
-        "vol_vs_oi": 0.8,
+        "vol_vs_oi": 0.63,
         "unusual": [
           {
             "side": "call",
             "exp": "2026-12-24",
             "strike": 74.0,
             "volume": 5903,
-            "oi": 662
+            "oi": 871
           },
           {
             "side": "call",
             "exp": "2026-12-24",
             "strike": 78.0,
             "volume": 5701,
-            "oi": 682
+            "oi": 828
           },
           {
-            "side": "call",
+            "side": "put",
             "exp": "2026-12-24",
-            "strike": 75.0,
-            "volume": 3425,
-            "oi": 907
+            "strike": 67.0,
+            "volume": 1248,
+            "oi": 331
           }
         ]
       }
@@ -620,10 +801,10 @@
         ]
       },
       "options": {
-        "call_vol": 1304,
-        "put_vol": 454,
-        "put_call": 0.35,
-        "vol_vs_oi": 0.21,
+        "call_vol": 556,
+        "put_vol": 113,
+        "put_call": 0.2,
+        "vol_vs_oi": 0.18,
         "unusual": []
       }
     },
@@ -637,10 +818,10 @@
         "buyers": []
       },
       "options": {
-        "call_vol": 411,
-        "put_vol": 399,
-        "put_call": 0.97,
-        "vol_vs_oi": 0.2,
+        "call_vol": 584,
+        "put_vol": 598,
+        "put_call": 1.02,
+        "vol_vs_oi": 0.19,
         "unusual": []
       }
     },
@@ -653,16 +834,22 @@
         "sell_value": 2482448,
         "buyers": []
       },
-      "options": null
+      "options": {
+        "call_vol": 11445,
+        "put_vol": 7556,
+        "put_call": 0.66,
+        "vol_vs_oi": 0.39,
+        "unusual": []
+      }
     },
     "SONY": {
       "next_earnings": "2027-02-04",
       "insiders_90d": null,
       "options": {
-        "call_vol": 371,
-        "put_vol": 166,
-        "put_call": 0.45,
-        "vol_vs_oi": 0.51,
+        "call_vol": 546,
+        "put_vol": 168,
+        "put_call": 0.31,
+        "vol_vs_oi": 0.39,
         "unusual": []
       }
     }
@@ -672,15 +859,19 @@
     "charts": {
       "DoorDash": {
         "ticker": "DASH",
-        "top-free": 34
+        "top-free": 25
       },
       "Uber": {
         "ticker": "UBER",
-        "top-free": 38
+        "top-free": 29
       },
       "Temu": {
         "ticker": "PDD",
-        "top-free": 32
+        "top-free": 36
+      },
+      "Duolingo": {
+        "ticker": "DUOL",
+        "top-free": 83
       },
       "Spotify": {
         "ticker": "SPOT",
@@ -688,39 +879,35 @@
       },
       "Netflix": {
         "ticker": "NFLX",
-        "top-free": 40
+        "top-free": 9
       },
       "Lyft": {
         "ticker": "LYFT",
-        "top-free": 85
+        "top-free": 64
       },
       "Reddit": {
         "ticker": "RDDT",
-        "top-free": 35
+        "top-free": 32
       },
       "Pinterest": {
         "ticker": "PINS",
-        "top-free": 53
+        "top-free": 65
       },
       "Snapchat": {
         "ticker": "SNAP",
-        "top-free": 44
+        "top-free": 58
       },
       "PayPal": {
         "ticker": "PYPL",
-        "top-free": 45
+        "top-free": 52
       },
       "Cash App": {
         "ticker": "XYZ",
-        "top-free": 43
-      },
-      "Starbucks": {
-        "ticker": "SBUX",
-        "top-free": 93
+        "top-free": 53
       },
       "McDonald": {
         "ticker": "MCD",
-        "top-free": 66
+        "top-free": 70
       },
       "Walmart": {
         "ticker": "WMT",
@@ -728,19 +915,19 @@
       },
       "Target": {
         "ticker": "TGT",
-        "top-free": 41
+        "top-free": 44
       },
       "Amazon Shopping": {
         "ticker": "AMZN",
-        "top-free": 31
+        "top-free": 35
       },
       "Threads": {
         "ticker": "META",
-        "top-free": 24
+        "top-free": 18
       },
       "Disney+": {
         "ticker": "DIS",
-        "top-free": 83
+        "top-free": 60
       }
     },
     "errors": []
