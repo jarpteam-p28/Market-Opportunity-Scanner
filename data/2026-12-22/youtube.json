@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-22",
+  "terms": {
+    "coconut water": {
+      "ticker": "COCO",
+      "videos": 5,
+      "views_30d_top5": 202939,
+      "comments_read": 40,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "sweetgreen": {
+      "ticker": "SG",
+      "videos": 5,
+      "views_30d_top5": 55230,
+      "comments_read": 28,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "cava": {
+      "ticker": "CAVA",
+      "videos": 5,
+      "views_30d_top5": 1089642,
+      "comments_read": 280,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "dutch bros": {
+      "ticker": "BROS",
+      "videos": 5,
+      "views_30d_top5": 609092,
+      "comments_read": 236,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "starbucks": {
+      "ticker": "SBUX",
+      "videos": 5,
+      "views_30d_top5": 295973,
+      "comments_read": 227,
+      "intent_per_100": 5.7,
+      "scare_per_100": 3.1,
+      "examples": [
+        "swear they sprinkle crack in starbucks coffee... people are obsessed",
+        "honestly balancing the two extremes is right where the sweet spot seems to be for me. for working class americans we shouldn\u2019t be sacrificing essential life exp",
+        "agreed i'm sick of these fake financial gurus giving people this horrible advice you can't save nothing from nothing. the best advice is teaching how to get mor"
+      ]
+    },
+    "birkenstock": {
+      "ticker": "BIRK",
+      "videos": 5,
+      "views_30d_top5": 31412,
+      "comments_read": 30,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "hoka": {
+      "ticker": "DECK",
+      "videos": 5,
+      "views_30d_top5": 233594,
+      "comments_read": 108,
+      "intent_per_100": 8.3,
+      "scare_per_100": 0.9,
+      "examples": [
+        "\"puedes gastarte 150 euros en unas zapatillas maravillosas \u00b4para el pi\u00e9 de otra persona\u00b4 \" adhiero a esta sentencia. a prop\u00f3sito de las brooks adrenaline gts co",
+        "i remember a trip to us, i bought the bondi 3, great version, max cushion bit light weight, i wish they would bring that concept back it would be a killer.",
+        "cielo speed x a \"super trainer for speedy workouts\"...umm isn't that what the mach x line is for?"
+      ]
+    },
+    "on running shoes": {
+      "ticker": "ONON",
+      "videos": 5,
+      "views_30d_top5": 411932,
+      "comments_read": 199,
+      "intent_per_100": 9.5,
+      "scare_per_100": 0.5,
+      "examples": [
+        "agree 100% on the rh9u - fantastic shoe. more versatile than the dynafish imo. when choosing between shoes to travel with, i chose the rh9u.  this month i've us",
+        "if i may ask, what's your foot size? i'm a us 10 (2e) so i typically find myself in a us 11. i'm interested in the leili gt, but i am quite scared to buy it. th",
+        "best all rounder: on cloudmonster 3 hyper ( saucony endorphin azura)\nbest road racing: puma deviate nitro elite v4 (brooks hyperion elite v6)\nsupertrainer: on c"
+      ]
+    },
+    "crocs": {
+      "ticker": "CROX",
+      "videos": 5,
+      "views_30d_top5": 227299,
+      "comments_read": 44,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "elf cosmetics": {
+      "ticker": "ELF",
+      "videos": 5,
+      "views_30d_top5": 225646,
+      "comments_read": 184,
+      "intent_per_100": 6.5,
+      "scare_per_100": 0.0,
+      "examples": [
+        "the best eyeliner for for me from elf i like so far, is the wide glide pen. it's very good. i'm 45 years young and it's good! \ud83d\udcaf",
+        "i wanted to try the gold line, but was afraid it would be too shiny.  i was wrong. those blush pallets are so pretty. i wonder if they are dupes for the dior pa",
+        "i was just looking for a hydrating primer. i will check out the gold line. thank you.\u2764"
+      ]
+    },
+    "celsius energy drink": {
+      "ticker": "CELH",
+      "videos": 5,
+      "views_30d_top5": 23235,
+      "comments_read": 26,
+      "intent_per_100": 3.8,
+      "scare_per_100": 3.8,
+      "examples": [
+        "you don't need it. your workout should givr you plenty of energy. liver warning",
+        "for some reason i get really sick when i drink anything caffeine but celcius does have the best flavors"
+      ]
+    },
+    "swatch": {
+      "ticker": "UHR.SW",
+      "videos": 5,
+      "views_30d_top5": 194953,
+      "comments_read": 120,
+      "intent_per_100": 11.7,
+      "scare_per_100": 0.8,
+      "examples": [
+        "the japanese watchmakers seiko, casio, and citizen have focused on innovation and value, while the swiss have focused on raising prices and creating false short",
+        "i can find almost every popular tissot/hamilton in my country easily , meanwhile seikos most popular models are sold out everywhere and need to be purchased out",
+        "that\u2019s a shame. i bought a longines high accuracy quartz with a perpetual calendar and absolutely love it! of course i got it from jomashop."
+      ]
+    },
+    "ozempic": {
+      "ticker": "NVO",
+      "videos": 5,
+      "views_30d_top5": 794724,
+      "comments_read": 237,
+      "intent_per_100": 3.4,
+      "scare_per_100": 2.5,
+      "examples": [
+        "can you make a video coverig mental health supplements and what work and what does not in your next video or one down the line? particularly cover silexan that ",
+        "health care costs more for people that do not take care of themselves.  \nhealth care costs are out of control because people are lazy and just want a pill to fi",
+        "i've been very annoyed with the fear-mongering on this issue by broadcast media. and also with the fda and health canada for not properly determining what was g"
+      ]
+    },
+    "hims": {
+      "ticker": "HIMS",
+      "videos": 5,
+      "views_30d_top5": 8786,
+      "comments_read": 20,
+      "intent_per_100": 5.0,
+      "scare_per_100": 0.0,
+      "examples": [
+        "hmmmmmmm but their rev growth not exactly organic right. they bought zava and another australian health company to boost their growth. zava purchase failed to o"
+      ]
+    },
+    "robinhood": {
+      "ticker": "HOOD",
+      "videos": 5,
+      "views_30d_top5": 1083532,
+      "comments_read": 214,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "pokemon cards": {
+      "ticker": "NTDOY",
+      "videos": 5,
+      "views_30d_top5": 228325,
+      "comments_read": 127,
+      "intent_per_100": 2.4,
+      "scare_per_100": 3.9,
+      "examples": [
+        "this cards is fake",
+        "fake!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
+        "just wanted to say thank you for getting into physical collecting, i'm having a blast! and i absolutely put your vids on in the background while i'm ripping and"
+      ]
+    },
+    "gta 6": {
+      "ticker": "TTWO",
+      "videos": 5,
+      "views_30d_top5": 1271890,
+      "comments_read": 189,
+      "intent_per_100": 5.3,
+      "scare_per_100": 0.5,
+      "examples": [
+        "ok this was sick",
+        "anybody here that lamar line",
+        "got the best line because i like wearing suits"
+      ]
+    },
+    "labubu": {
+      "ticker": "9992.HK",
+      "videos": 5,
+      "views_30d_top5": 37602997,
+      "comments_read": 204,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "uggs": {
+      "ticker": "DECK",
+      "videos": 5,
+      "views_30d_top5": 397554,
+      "comments_read": 200,
+      "intent_per_100": 2.0,
+      "scare_per_100": 2.5,
+      "examples": [
+        "i'm that girlie, we were poor \ud83d\ude02\ud83d\ude02 fake uggs as well",
+        "you need this level commitment tho to uggs",
+        "i still have a pair of uggs that were bought back in 2010 \ud83d\ude02. still going strong."
+      ]
+    },
+    "barbie": {
+      "ticker": "MAT",
+      "videos": 5,
+      "views_30d_top5": 1516822,
+      "comments_read": 128,
+      "intent_per_100": 2.3,
+      "scare_per_100": 0.0,
+      "examples": [
+        "the pink rock bed is everything! i need this in my life.",
+        "just ordered one! excited to try it out with my own barbie dolls! \ud83c\udf89",
+        "barbie's pink rock bed is everything! i need this for my collection! \ud83d\udc96"
+      ]
+    },
+    "build a bear": {
+      "ticker": "BBW",
+      "videos": 5,
+      "views_30d_top5": 2350482,
+      "comments_read": 264,
+      "intent_per_100": 0.8,
+      "scare_per_100": 0.4,
+      "examples": [
+        "why do you not even seem interested in them if you bought them? your saying \"aww\" sarcastically and then throwing them. you don't actually like them.",
+        "on my sixth birthday it was literally my first birthday party because every single other year my nana was sick so it was the best one that i've ever had and i l",
+        "happy birthday! i hope you have a wonderful magical day! may your next year be filled with magic, wonder, joy,laughter, and good fortune and may the cats line u"
+      ]
+    }
+  },
+  "errors": []
+}
