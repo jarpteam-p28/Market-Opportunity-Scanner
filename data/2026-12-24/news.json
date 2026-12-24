@@ -1,0 +1,395 @@
+{
+  "date": "2026-12-24",
+  "n": 50,
+  "errors": [],
+  "by_theme": {
+    "AI chips": [
+      {
+        "title": "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
+        "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+        "published": "Wed, 23 Dec 2026 21:37:12 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+        "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+        "published": "Wed, 23 Dec 2026 17:10:38 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
+        "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+        "published": "Wed, 23 Dec 2026 08:46:15 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "SK Hynix to invest $10 billion in AI, semiconductor fund",
+        "link": "https://www.investing.com/news/stock-market-news/sk-hynix-to-invest-10-billion-in-ai-semiconductor-fund-5103379",
+        "published": "2026-12-23 23:58:20",
+        "source": "www.investing.com"
+      }
+    ],
+    "AI data centers": [],
+    "Power for AI": [],
+    "Nuclear": [],
+    "Water": [],
+    "Cooling": [],
+    "Copper & grid materials": [],
+    "AI software": [
+      {
+        "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+        "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+        "published": "Wed, 23 Dec 2026 21:30:00 GMT",
+        "source": "feeds.content.dowjones.io"
+      }
+    ],
+    "Memory chips": [
+      {
+        "title": "Wolfspeed shares tick up after Micron formalizes 9.6% stake via SEC filing",
+        "link": "https://www.investing.com/news/stock-market-news/wolfspeed-shares-tick-up-after-micron-formalizes-96-stake-via-sec-filing-5103224",
+        "published": "2026-12-23 22:40:43",
+        "source": "www.investing.com"
+      }
+    ],
+    "AI efficiency wave": [],
+    "Distribution moats": [],
+    "Crypto": [
+      {
+        "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+        "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+        "published": "Wed, 23 Dec 2026 21:02:02 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
+        "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+        "published": "Wed, 23 Dec 2026 16:40:33 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+        "link": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+        "published": "Wed, 23 Dec 2026 00:08:53 GMT",
+        "source": "www.cnbc.com"
+      }
+    ],
+    "Precious metals": [],
+    "Robotics": []
+  },
+  "latest": [
+    {
+      "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
+      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "published": "Thu, 24 Dec 2026 00:45:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "published": "Thu, 24 Dec 2026 00:45:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "As Trump signs farm bill into law, there\u2019s a boost in it for grocery stocks",
+      "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+      "published": "Wed, 23 Dec 2026 22:13:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+      "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+      "published": "Wed, 23 Dec 2026 22:03:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "published": "Wed, 23 Dec 2026 22:00:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Anthropic\u2019s stock jumps 10% as analysts chart a path to more gains in 2027",
+      "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+      "published": "Wed, 23 Dec 2026 21:44:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "published": "Wed, 23 Dec 2026 21:30:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Does the stock market close early tomorrow for Christmas Eve? What\u2019s open on Christmas Day?",
+      "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+      "published": "Wed, 23 Dec 2026 21:22:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "I don\u2019t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+      "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+      "published": "Wed, 23 Dec 2026 21:04:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
+      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "published": "Wed, 23 Dec 2026 21:00:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+      "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+      "published": "Wed, 23 Dec 2026 22:19:53 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+      "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+      "published": "Wed, 23 Dec 2026 12:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+      "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+      "published": "Thu, 24 Dec 2026 00:27:47 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
+      "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "published": "Wed, 23 Dec 2026 21:37:12 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+      "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+      "published": "Thu, 24 Dec 2026 00:40:47 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "published": "Wed, 23 Dec 2026 22:12:49 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Inside India newsletter: One of the world\u2019s biggest digital markets moves to curb social media, AI use by children",
+      "link": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+      "published": "Wed, 23 Dec 2026 23:58:09 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump leaves open whether he\u2019ll sign AI chip export control bill",
+      "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "published": "Wed, 23 Dec 2026 16:04:16 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "OpenAI\u2019s \u2018wedding\u2019 report shows the risks of humanizing AI, experts say",
+      "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+      "published": "Wed, 23 Dec 2026 04:45:19 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+      "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+      "published": "Wed, 23 Dec 2026 21:02:02 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
+      "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "published": "Wed, 23 Dec 2026 05:07:39 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
+      "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "published": "Wed, 23 Dec 2026 21:55:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
+      "link": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
+      "published": "Wed, 23 Dec 2026 13:15:02 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
+      "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+      "published": "Wed, 23 Dec 2026 16:40:33 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+      "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+      "published": "Wed, 23 Dec 2026 13:51:38 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
+      "link": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+      "published": "Wed, 23 Dec 2026 20:23:56 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "published": "Wed, 23 Dec 2026 17:10:38 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+      "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+      "published": "Tue, 22 Dec 2026 23:56:51 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+      "link": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
+      "published": "Wed, 23 Dec 2026 16:22:33 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+      "link": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+      "published": "Wed, 23 Dec 2026 00:08:53 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "OpenAI\u2019s poetry-writing agents just proved that bots aren\u2019t superior to us in this small way",
+      "link": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html",
+      "published": "Wed, 23 Dec 2026 14:34:02 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+      "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+      "published": "Tue, 22 Dec 2026 18:18:48 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
+      "link": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
+      "published": "Wed, 23 Dec 2026 16:30:04 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump says 'no immediate plan' for new military action against Iran",
+      "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+      "published": "Wed, 23 Dec 2026 03:11:07 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
+      "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+      "published": "Wed, 23 Dec 2026 08:46:15 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Kevin Durant lawyer says Nike \u2018will have to answer\u2019 for terminating NBA star\u2019s lifetime contract",
+      "link": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
+      "published": "Tue, 22 Dec 2026 17:03:30 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Ukrainian debt \u2018unsustainable,\u2019 IMF warns, ahead of holiday ceasefire with Russia",
+      "link": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+      "published": "Wed, 23 Dec 2026 09:44:20 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
+      "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+      "published": "Wed, 23 Dec 2026 21:10:57 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "It\u2019s a buyer\u2019s market for condos in much of the U.S.\u2014even in cities with housing shortages",
+      "link": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
+      "published": "Tue, 22 Dec 2026 19:55:42 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+      "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+      "published": "Tue, 22 Dec 2026 23:45:21 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "U.S. stock futures steady after Wall St gains on trade truce extension",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
+      "published": "2026-12-24 01:13:56",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "UN appoints senior insider as caretaker chief after deadlock",
+      "link": "https://www.investing.com/news/stock-market-news/un-appoints-senior-insider-for-temporary-caretaker-after-deadlock-5102838",
+      "published": "2026-12-24 01:06:25",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
+      "link": "https://www.investing.com/news/stock-market-news/nissan-shares-surge-most-in-2-years-on-reports-of-toyota-tieup-talks-5103491",
+      "published": "2026-12-24 00:54:38",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+      "link": "https://www.investing.com/news/stock-market-news/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-5103252",
+      "published": "2026-12-24 00:54:21",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Ray-Ban maker EssilorLuxottica to acquire Canada\u2019s New Look Vision Group",
+      "link": "https://www.investing.com/news/stock-market-news/rayban-maker-essilorluxottica-to-acquire-canadas-new-look-vision-group-5103475",
+      "published": "2026-12-24 00:36:58",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "SK Hynix to invest $10 billion in AI, semiconductor fund",
+      "link": "https://www.investing.com/news/stock-market-news/sk-hynix-to-invest-10-billion-in-ai-semiconductor-fund-5103379",
+      "published": "2026-12-23 23:58:20",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Germany\u2019s North Rhine-Westphalia discussed defence investments with Lockheed, Rafael",
+      "link": "https://www.investing.com/news/stock-market-news/germanys-north-rhinewestphalia-discussed-defence-investments-with-lockheed-rafael-5103291",
+      "published": "2026-12-23 23:42:41",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Wolfspeed shares tick up after Micron formalizes 9.6% stake via SEC filing",
+      "link": "https://www.investing.com/news/stock-market-news/wolfspeed-shares-tick-up-after-micron-formalizes-96-stake-via-sec-filing-5103224",
+      "published": "2026-12-23 22:40:43",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "OpenAI seeks Toronto office space to expand Canadian presence - Bloomberg",
+      "link": "https://www.investing.com/news/stock-market-news/openai-seeks-toronto-office-space-to-expand-canadian-presence--bloomberg-93CH-5103140",
+      "published": "2026-12-23 22:07:02",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Relmada stock rises after IND filing for bladder cancer program",
+      "link": "https://www.investing.com/news/stock-market-news/relmada-stock-rises-after-ind-filing-for-bladder-cancer-program-5103115",
+      "published": "2026-12-23 22:03:40",
+      "source": "www.investing.com"
+    }
+  ],
+  "narratives": {
+    "ai_fear": {
+      "count": 0,
+      "examples": []
+    },
+    "ai_efficiency": {
+      "count": 0,
+      "examples": []
+    },
+    "leverage": {
+      "count": 0,
+      "examples": []
+    }
+  }
+}
