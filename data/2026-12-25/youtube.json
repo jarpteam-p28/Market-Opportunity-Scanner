@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-25",
+  "terms": {
+    "coconut water": {
+      "ticker": "COCO",
+      "videos": 5,
+      "views_30d_top5": 263072,
+      "comments_read": 45,
+      "intent_per_100": 2.2,
+      "scare_per_100": 0.0,
+      "examples": [
+        "the video clearly pertains to store bought coconut  water even  if the differences are few"
+      ]
+    },
+    "sweetgreen": {
+      "ticker": "SG",
+      "videos": 5,
+      "views_30d_top5": 19543,
+      "comments_read": 5,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "cava": {
+      "ticker": "CAVA",
+      "videos": 5,
+      "views_30d_top5": 947824,
+      "comments_read": 261,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "dutch bros": {
+      "ticker": "BROS",
+      "videos": 5,
+      "views_30d_top5": 221266,
+      "comments_read": 101,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "starbucks": {
+      "ticker": "SBUX",
+      "videos": 5,
+      "views_30d_top5": 689149,
+      "comments_read": 240,
+      "intent_per_100": 8.8,
+      "scare_per_100": 0.4,
+      "examples": [
+        "i walked away from starbucks a little after they bought out teavana. never was big on coffee but their other products were fine options. however, after teavana ",
+        "as long as people keep buying this shit, companies are going to keep doing it. i wish people would understand that.",
+        "starbucks was more like the commodification of the third place, b/c before that people would focus on the park, the library, a friends house (actually free spac"
+      ]
+    },
+    "birkenstock": {
+      "ticker": "BIRK",
+      "videos": 5,
+      "views_30d_top5": 32265,
+      "comments_read": 32,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "hoka": {
+      "ticker": "DECK",
+      "videos": 5,
+      "views_30d_top5": 445222,
+      "comments_read": 136,
+      "intent_per_100": 18.4,
+      "scare_per_100": 0.0,
+      "examples": [
+        "team brooks all the way. i walked around southern japan for a week with the brooks ghost max 4, and it never let me down with all-day comfort after over 20,000 ",
+        "thanks! this is the most informative comparision i ever seen on this topic. i have huge problems finding shoes that fit since  i overpronate moderately and weig",
+        "i deal with lower back pain, leg fatigue, foot/achilles pain, and a burning sensation on the bottom of my feet after long walks or standing. right now, the asic"
+      ]
+    },
+    "on running shoes": {
+      "ticker": "ONON",
+      "videos": 5,
+      "views_30d_top5": 828774,
+      "comments_read": 280,
+      "intent_per_100": 11.4,
+      "scare_per_100": 0.0,
+      "examples": [
+        "okay on \ud83d\udd25the cloudultra pro is like my favorite running shoe ever. glad to see the modern foam updates to more shoes in there lineup!",
+        "no pair of running shoes is worth $200. keep buying them and they\u2019ll keep raising the price.",
+        "good classroom point hiding in here: the same $200 shoe books very different revenue depending on the channel. sold direct, the brand records close to the full "
+      ]
+    },
+    "crocs": {
+      "ticker": "CROX",
+      "videos": 5,
+      "views_30d_top5": 330783,
+      "comments_read": 37,
+      "intent_per_100": 0.0,
+      "scare_per_100": 2.7,
+      "examples": [
+        "se sorprenden por crocs fake"
+      ]
+    },
+    "elf cosmetics": {
+      "ticker": "ELF",
+      "videos": 5,
+      "views_30d_top5": 215842,
+      "comments_read": 184,
+      "intent_per_100": 8.7,
+      "scare_per_100": 0.0,
+      "examples": [
+        "beautiful makeup! you look ready for the festivities to begin. \ni have used the elf putty eye color corrector and found it too creamy.. almost oily. i went back",
+        "hi em! merry christmas to you & your family! \ud83c\udf84\ud83c\udf84\ud83c\udf84\ni\u2019ve been around since your apartment days!!!\ud83d\ude02\non the power grip primer, have you ever tried it on your bows? t",
+        "i am still using my tart cc cream skin tint it's the one that is white and you have to use your fingers and it just matches me perfectly and i go over it afterw"
+      ]
+    },
+    "celsius energy drink": {
+      "ticker": "CELH",
+      "videos": 5,
+      "views_30d_top5": 1453,
+      "comments_read": 1,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "swatch": {
+      "ticker": "UHR.SW",
+      "videos": 5,
+      "views_30d_top5": 308659,
+      "comments_read": 216,
+      "intent_per_100": 6.5,
+      "scare_per_100": 0.5,
+      "examples": [
+        "the japanese watchmakers seiko, casio, and citizen have focused on innovation and value, while the swiss have focused on raising prices and creating false short",
+        "that\u2019s a shame. i bought a longines high accuracy quartz with a perpetual calendar and absolutely love it! of course i got it from jomashop.",
+        "i can find almost every popular tissot/hamilton in my country easily , meanwhile seikos most popular models are sold out everywhere and need to be purchased out"
+      ]
+    },
+    "ozempic": {
+      "ticker": "NVO",
+      "videos": 5,
+      "views_30d_top5": 283580,
+      "comments_read": 279,
+      "intent_per_100": 4.3,
+      "scare_per_100": 3.2,
+      "examples": [
+        "can you make a video coverig mental health supplements and what work and what does not in your next video or one down the line? particularly cover silexan that ",
+        "health care costs more for people that do not take care of themselves.  \nhealth care costs are out of control because people are lazy and just want a pill to fi",
+        "i've been very annoyed with the fear-mongering on this issue by broadcast media. and also with the fda and health canada for not properly determining what was g"
+      ]
+    },
+    "hims": {
+      "ticker": "HIMS",
+      "videos": 5,
+      "views_30d_top5": 206502,
+      "comments_read": 114,
+      "intent_per_100": 16.7,
+      "scare_per_100": 2.6,
+      "examples": [
+        "hmmmmmmm but their rev growth not exactly organic right. they bought zava and another australian health company to boost their growth. zava purchase failed to o",
+        "my friends have bought ketamine with better regulatory standards than test from hims lmao",
+        "what scares me the most with these online drug shops is that at least in my experience they never once mention potential interactions between the meds you get f"
+      ]
+    },
+    "robinhood": {
+      "ticker": "HOOD",
+      "videos": 5,
+      "views_30d_top5": 73754,
+      "comments_read": 95,
+      "intent_per_100": 4.2,
+      "scare_per_100": 1.1,
+      "examples": [
+        "i don't remember when we got on the wait list. i know it was so long i forgot about. i waited a couple of weeks then accepted and got it. yeah, we're using the ",
+        "i just moved mine from vanguard as well and my advisor went kicking and screaming, borderline refusing and saying robinhood was a scam and going to go bankrupt ",
+        "nice video! personally i love the fact that the numbers aren\u2019t on the back of the card so if i\u2019m filming around it i know i can\u2019t leak my number. if it\u2019s really"
+      ]
+    },
+    "pokemon cards": {
+      "ticker": "NTDOY",
+      "videos": 5,
+      "views_30d_top5": 371554,
+      "comments_read": 279,
+      "intent_per_100": 2.2,
+      "scare_per_100": 1.1,
+      "examples": [
+        "are they fake or real",
+        "fake",
+        "and sttop buying fakes"
+      ]
+    },
+    "gta 6": {
+      "ticker": "TTWO",
+      "videos": 5,
+      "views_30d_top5": 279030,
+      "comments_read": 367,
+      "intent_per_100": 4.1,
+      "scare_per_100": 0.5,
+      "examples": [
+        "just beat this game a few days ago. such a gem! can't wait for the online aspect to be added in next year!",
+        "eline sa\u011fl\u0131k abi",
+        "haz\u0131rda bekliyorduk youtube camias\u0131n\u0131n alt\u0131n adam\u0131\ud83d\ude02 elline eme\u011fine sa\u011fl\u0131k abim \ud83e\uddff"
+      ]
+    },
+    "labubu": {
+      "ticker": "9992.HK",
+      "videos": 5,
+      "views_30d_top5": 2192934,
+      "comments_read": 114,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "uggs": {
+      "ticker": "DECK",
+      "videos": 5,
+      "views_30d_top5": 5134261,
+      "comments_read": 232,
+      "intent_per_100": 3.0,
+      "scare_per_100": 0.0,
+      "examples": [
+        "i\u2019m obsessed w the 2024 shoes",
+        "i\u2019m obsessed with 2013 tho",
+        "\u201cwe lost the art of being creative\u201d\n\nproceeds to cut off bows on shoes to make them plain looking\n\nedit: ok there prob is something wrong with me but i dont see"
+      ]
+    },
+    "barbie": {
+      "ticker": "MAT",
+      "videos": 5,
+      "views_30d_top5": 9249776,
+      "comments_read": 0,
+      "intent_per_100": null,
+      "scare_per_100": null,
+      "examples": []
+    },
+    "build a bear": {
+      "ticker": "BBW",
+      "videos": 5,
+      "views_30d_top5": 3347896,
+      "comments_read": 336,
+      "intent_per_100": 0.6,
+      "scare_per_100": 0.6,
+      "examples": [
+        "why do you not even seem interested in them if you bought them? your saying \"aww\" sarcastically and then throwing them. you don't actually like them.",
+        "on my sixth birthday it was literally my first birthday party because every single other year my nana was sick so it was the best one that i've ever had and i l",
+        "happy birthday! i hope you have a wonderful magical day! may your next year be filled with magic, wonder, joy,laughter, and good fortune and may the cats line u"
+      ]
+    }
+  },
+  "errors": []
+}
