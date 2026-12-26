@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-26",
+  "terms": {
+    "coconut water": {
+      "ticker": "COCO",
+      "videos": 5,
+      "views_30d_top5": 1464217,
+      "comments_read": 106,
+      "intent_per_100": 1.9,
+      "scare_per_100": 0.0,
+      "examples": [
+        "do vaseline",
+        "the video clearly pertains to store bought coconut  water even  if the differences are few"
+      ]
+    },
+    "sweetgreen": {
+      "ticker": "SG",
+      "videos": 5,
+      "views_30d_top5": 21408,
+      "comments_read": 5,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "cava": {
+      "ticker": "CAVA",
+      "videos": 5,
+      "views_30d_top5": 752240,
+      "comments_read": 105,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "dutch bros": {
+      "ticker": "BROS",
+      "videos": 5,
+      "views_30d_top5": 231797,
+      "comments_read": 113,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "starbucks": {
+      "ticker": "SBUX",
+      "videos": 5,
+      "views_30d_top5": 1119558,
+      "comments_read": 338,
+      "intent_per_100": 7.1,
+      "scare_per_100": 0.9,
+      "examples": [
+        "i know someone who bought this stuff, and they're genuinely gone. i tried to convince them, but they literally buy everything if it has a starbucks label on it.",
+        "i realized its not about the stuff they are buying. its a bizzare sense of community they dont have elsewhere in their lives and the dopamine/excitement of the ",
+        "if tiktok says its trending people line up and pushing each other. when tiktok says nahh this is not trending anymore suddenly people throw the same items away "
+      ]
+    },
+    "birkenstock": {
+      "ticker": "BIRK",
+      "videos": 5,
+      "views_30d_top5": 9788,
+      "comments_read": 7,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "hoka": {
+      "ticker": "DECK",
+      "videos": 5,
+      "views_30d_top5": 453598,
+      "comments_read": 142,
+      "intent_per_100": 17.6,
+      "scare_per_100": 0.0,
+      "examples": [
+        "team brooks all the way. i walked around southern japan for a week with the brooks ghost max 4, and it never let me down with all-day comfort after over 20,000 ",
+        "thanks! this is the most informative comparision i ever seen on this topic. i have huge problems finding shoes that fit since  i overpronate moderately and weig",
+        "i deal with lower back pain, leg fatigue, foot/achilles pain, and a burning sensation on the bottom of my feet after long walks or standing. right now, the asic"
+      ]
+    },
+    "on running shoes": {
+      "ticker": "ONON",
+      "videos": 5,
+      "views_30d_top5": 643356,
+      "comments_read": 167,
+      "intent_per_100": 7.8,
+      "scare_per_100": 0.0,
+      "examples": [
+        "okay on \ud83d\udd25the cloudultra pro is like my favorite running shoe ever. glad to see the modern foam updates to more shoes in there lineup!",
+        "i'm chinese and i bought my pair of li-ning red hare 9 ultra thanks to your recommendation. \nand this is a better pair than superblast in my opinion. what a cra",
+        "always a pleasure seeing a new video from you in my feed! and 20% off for bf! glad i waited until today to buy the things i've been eyeballing for a while. \ud83d\ude05"
+      ]
+    },
+    "crocs": {
+      "ticker": "CROX",
+      "videos": 5,
+      "views_30d_top5": 45968,
+      "comments_read": 9,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "elf cosmetics": {
+      "ticker": "ELF",
+      "videos": 5,
+      "views_30d_top5": 230643,
+      "comments_read": 195,
+      "intent_per_100": 8.2,
+      "scare_per_100": 0.0,
+      "examples": [
+        "beautiful makeup! you look ready for the festivities to begin. \ni have used the elf putty eye color corrector and found it too creamy.. almost oily. i went back",
+        "hi em! merry christmas to you & your family! \ud83c\udf84\ud83c\udf84\ud83c\udf84\ni\u2019ve been around since your apartment days!!!\ud83d\ude02\non the power grip primer, have you ever tried it on your bows? t",
+        "i am still using my tart cc cream skin tint it's the one that is white and you have to use your fingers and it just matches me perfectly and i go over it afterw"
+      ]
+    },
+    "celsius energy drink": {
+      "ticker": "CELH",
+      "videos": 5,
+      "views_30d_top5": 10193,
+      "comments_read": 1,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "swatch": {
+      "ticker": "UHR.SW",
+      "videos": 5,
+      "views_30d_top5": 173402,
+      "comments_read": 259,
+      "intent_per_100": 6.6,
+      "scare_per_100": 0.8,
+      "examples": [
+        "my aunt just knew beanie babies were going to be the new currency. i have so many, none of which i chose or bought myself. \ud83d\ude02\n\nsanta was nice to portland or toda",
+        "staying at home, sick. enjoying my presents (my dads collection of him cds!) and playing the sims 3 on ps3.",
+        "the japanese watchmakers seiko, casio, and citizen have focused on innovation and value, while the swiss have focused on raising prices and creating false short"
+      ]
+    },
+    "ozempic": {
+      "ticker": "NVO",
+      "videos": 5,
+      "views_30d_top5": 297653,
+      "comments_read": 280,
+      "intent_per_100": 4.6,
+      "scare_per_100": 2.5,
+      "examples": [
+        "can you make a video coverig mental health supplements and what work and what does not in your next video or one down the line? particularly cover silexan that ",
+        "health care costs more for people that do not take care of themselves.  \nhealth care costs are out of control because people are lazy and just want a pill to fi",
+        "i've been very annoyed with the fear-mongering on this issue by broadcast media. and also with the fda and health canada for not properly determining what was g"
+      ]
+    },
+    "hims": {
+      "ticker": "HIMS",
+      "videos": 5,
+      "views_30d_top5": 7132,
+      "comments_read": 14,
+      "intent_per_100": 7.1,
+      "scare_per_100": 0.0,
+      "examples": [
+        "hmmmmmmm but their rev growth not exactly organic right. they bought zava and another australian health company to boost their growth. zava purchase failed to o"
+      ]
+    },
+    "robinhood": {
+      "ticker": "HOOD",
+      "videos": 5,
+      "views_30d_top5": 46588,
+      "comments_read": 70,
+      "intent_per_100": 5.7,
+      "scare_per_100": 0.0,
+      "examples": [
+        "i don't remember when we got on the wait list. i know it was so long i forgot about. i waited a couple of weeks then accepted and got it. yeah, we're using the ",
+        "nice video! personally i love the fact that the numbers aren\u2019t on the back of the card so if i\u2019m filming around it i know i can\u2019t leak my number. if it\u2019s really",
+        "trash card, and trash company. absurd that you are paranoid about spend because a purchase might get flagged. citi has no annual fee, and you can pay taxes with"
+      ]
+    },
+    "pokemon cards": {
+      "ticker": "NTDOY",
+      "videos": 5,
+      "views_30d_top5": 262758,
+      "comments_read": 159,
+      "intent_per_100": 0.0,
+      "scare_per_100": 1.9,
+      "examples": [
+        "don\u2019t be lying those are fake stop lying",
+        "fake",
+        "don\u2019t be lying those are fake stop lying"
+      ]
+    },
+    "gta 6": {
+      "ticker": "TTWO",
+      "videos": 5,
+      "views_30d_top5": 421506,
+      "comments_read": 246,
+      "intent_per_100": 4.1,
+      "scare_per_100": 0.0,
+      "examples": [
+        "just started chapter 4 w/ 2m in fam savings 2m in buck me. sitting on 20ms in pending 4 vans maxed sitting in garages. all car storage maxed. i have purchased e",
+        "these are such shitty tedious ways to cheat money, i just turned off my interent, staying latest patch cause it still has the pass to partner glitch, to hell wi",
+        "just beat this game a few days ago. such a gem! can't wait for the online aspect to be added in next year!"
+      ]
+    },
+    "labubu": {
+      "ticker": "9992.HK",
+      "videos": 5,
+      "views_30d_top5": 41548542,
+      "comments_read": 104,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "uggs": {
+      "ticker": "DECK",
+      "videos": 5,
+      "views_30d_top5": 10284425,
+      "comments_read": 417,
+      "intent_per_100": 2.2,
+      "scare_per_100": 0.0,
+      "examples": [
+        "i\u2019m obsessed w the 2024 shoes",
+        "i\u2019m obsessed with 2013 tho",
+        "it\u2019s ok i feel you i love mine too"
+      ]
+    },
+    "barbie": {
+      "ticker": "MAT",
+      "videos": 5,
+      "views_30d_top5": 3383547,
+      "comments_read": 104,
+      "intent_per_100": 1.9,
+      "scare_per_100": 0.0,
+      "examples": [
+        "obsessed over your hair interpretations \ud83d\udc95",
+        "i'm obsessed with thisssss"
+      ]
+    },
+    "build a bear": {
+      "ticker": "BBW",
+      "videos": 5,
+      "views_30d_top5": 3498285,
+      "comments_read": 345,
+      "intent_per_100": 0.6,
+      "scare_per_100": 0.6,
+      "examples": [
+        "why do you not even seem interested in them if you bought them? your saying \"aww\" sarcastically and then throwing them. you don't actually like them.",
+        "on my sixth birthday it was literally my first birthday party because every single other year my nana was sick so it was the best one that i've ever had and i l",
+        "happy birthday! i hope you have a wonderful magical day! may your next year be filled with magic, wonder, joy,laughter, and good fortune and may the cats line u"
+      ]
+    }
+  },
+  "errors": []
+}
