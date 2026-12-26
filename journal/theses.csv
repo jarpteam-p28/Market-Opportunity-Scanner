@@ -54,3 +54,10 @@ date,ticker,theme,stance,conviction,thesis_breaker,idea,price,spy
 2026-12-19,TTWO,GTA 6 catalyst,watch,low,"A delay, or weak spend per user at the bottom of the range.","The launch has passed, but there is no unit or spend data, the stock is -9.5% on the week, and options lean toward puts.",210.01,727.39
 2026-12-19,GM,Unverified social chatter,watch,low,The source proves to be a single thread or old news.,"Reddit mentions are 26 against a baseline of 0.8, but there are no headlines to confirm the story.",85.1,727.39
 2026-12-19,CRWV,AI infrastructure stress,avoid,medium,It reclaims its 200-day average.,"It is -35% over 3 months, flagged for concentration risk, and its bounce faces heavy put buying.",55.51,727.39
+2026-12-26,VST,Power for AI,long-bias,low,"The power theme closes below its 50-day, or AI capex expectations crack.","Price is leading and talk is quiet, with the theme above its 50-day while chips remain weak.",148.74,740.23
+2026-12-26,TLN,Power for AI,long-bias,low,The theme loses its 50-day or the AI unwind spreads to power names.,Up 26% on the month in a stealth theme that is not yet crowded.,439.32,740.23
+2026-12-26,DECK,Uggs demand,long-bias,low,Holiday sell-through disappoints or heavy discounting shows up.,Seasonal searches are +30.7% year-on-year while the price is -9.4% with 7.3% short interest.,76.37,740.23
+2026-12-26,PLTR,AI software,watch,low,The theme fails to reclaim its 50-day and CRM and NOW keep falling.,"Searches are +42.6%, but the theme is below its 50-day and down about 20% on the quarter.",208.16,740.23
+2026-12-26,MAT,Barbie interest,watch,low,Search interest fades without any price response.,"Searches are at a 12-month high, but the price is flat with 17.2% short interest.",14.03,740.23
+2026-12-26,TTWO,GTA 6,avoid,low,Engagement and spend data point to the high case and the price breaks out.,"The price does not confirm the talk, and the put/call ratio is 1.74.",211.25,740.23
+2026-12-26,NVDA,AI chips,avoid,medium,A reclaim of the 200-day with improving AI-chain breadth.,"Down 36.9% on the quarter, below its 50- and 200-day averages, and lagging the sector.",141.83,740.23

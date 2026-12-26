@@ -3,231 +3,231 @@
   "errors": [],
   "trending": [
     {
+      "name": "TAU FA",
+      "symbol": "TAUFA",
+      "mcap_rank": 356,
+      "chg_24h": 0
+    },
+    {
       "name": "Official Trump",
       "symbol": "TRUMP",
-      "mcap_rank": 122,
-      "chg_24h": 2.0044109719184604
+      "mcap_rank": 123,
+      "chg_24h": -2.7161079300783606
     },
     {
-      "name": "Bitcoin",
-      "symbol": "BTC",
-      "mcap_rank": 1,
-      "chg_24h": 1.3394833011023997
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "mcap_rank": 38,
+      "chg_24h": 5.313131077843362
     },
     {
-      "name": "Hyperliquid",
-      "symbol": "HYPE",
-      "mcap_rank": 10,
-      "chg_24h": -0.04113990656035419
-    },
-    {
-      "name": "Pump.fun",
-      "symbol": "PUMP",
-      "mcap_rank": 62,
-      "chg_24h": -0.11186044153658325
-    },
-    {
-      "name": "Zcash",
-      "symbol": "ZEC",
-      "mcap_rank": 11,
-      "chg_24h": 1.6607693499212535
-    },
-    {
-      "name": "Lighter",
-      "symbol": "LIT",
-      "mcap_rank": 80,
-      "chg_24h": 3.496529349816914
-    },
-    {
-      "name": "Solana",
-      "symbol": "SOL",
-      "mcap_rank": 7,
-      "chg_24h": 0.4204335791889456
-    },
-    {
-      "name": "Ethereum",
-      "symbol": "ETH",
-      "mcap_rank": 2,
-      "chg_24h": 1.810725067489775
-    },
-    {
-      "name": "Venice Token",
-      "symbol": "VVV",
-      "mcap_rank": 48,
-      "chg_24h": -1.9925791506453208
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "mcap_rank": 73,
+      "chg_24h": -1.9207201548121773
     },
     {
       "name": "NEAR Protocol",
       "symbol": "NEAR",
       "mcap_rank": 26,
-      "chg_24h": 1.423890960715987
+      "chg_24h": -0.17800491330214296
     },
     {
-      "name": "Monad",
-      "symbol": "MON",
-      "mcap_rank": 132,
-      "chg_24h": 0.7999928221423669
+      "name": "Pons",
+      "symbol": "PONS",
+      "mcap_rank": 259,
+      "chg_24h": -9.686413961447963
     },
     {
-      "name": "Pi Network",
-      "symbol": "PI",
-      "mcap_rank": 81,
-      "chg_24h": 0.5634225063309805
+      "name": "GenLayer",
+      "symbol": "GEN",
+      "mcap_rank": 801,
+      "chg_24h": -7.1016521881452
     },
     {
-      "name": "Injective",
-      "symbol": "INJ",
-      "mcap_rank": 94,
-      "chg_24h": 2.2247635043990255
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "mcap_rank": 1,
+      "chg_24h": 0.25986060369242237
     },
     {
-      "name": "Ondo",
-      "symbol": "ONDO",
-      "mcap_rank": 72,
-      "chg_24h": -2.1950094225212045
+      "name": "XRP",
+      "symbol": "XRP",
+      "mcap_rank": 6,
+      "chg_24h": -1.0734334861256685
+    },
+    {
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "mcap_rank": 47,
+      "chg_24h": 4.699880344434663
+    },
+    {
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "mcap_rank": 11,
+      "chg_24h": 0.5801836191737122
+    },
+    {
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "mcap_rank": 10,
+      "chg_24h": 1.1226177572230343
     },
     {
       "name": "Starknet",
       "symbol": "STRK",
-      "mcap_rank": 98,
-      "chg_24h": -2.6716844480368733
+      "mcap_rank": 99,
+      "chg_24h": -2.0147403932247605
+    },
+    {
+      "name": "Ethena",
+      "symbol": "ENA",
+      "mcap_rank": 43,
+      "chg_24h": 1.161416991757012
+    },
+    {
+      "name": "AntSeed",
+      "symbol": "ANTS",
+      "mcap_rank": 629,
+      "chg_24h": 14.304006489517452
     }
   ],
   "memes": [
     {
       "name": "Dogecoin",
       "symbol": "DOGE",
-      "mcap_b": 7.9,
-      "vol_b": 0.37,
-      "chg_24h": 0.24296,
-      "chg_7d": 4.7698,
-      "chg_30d": -10.3376
+      "mcap_b": 7.75,
+      "vol_b": 0.25,
+      "chg_24h": -1.23781,
+      "chg_7d": -2.1024,
+      "chg_30d": -13.3376
     },
     {
       "name": "Pepe",
       "symbol": "PEPE",
-      "mcap_b": 1.67,
-      "vol_b": 0.22,
-      "chg_24h": 2.21269,
-      "chg_7d": -0.2985,
-      "chg_30d": 13.4537
+      "mcap_b": 1.64,
+      "vol_b": 0.12,
+      "chg_24h": -0.53389,
+      "chg_7d": -6.7136,
+      "chg_30d": 11.3855
+    },
+    {
+      "name": "Le Chonk",
+      "symbol": "CHONK",
+      "mcap_b": 0.02,
+      "vol_b": 0.03,
+      "chg_24h": null,
+      "chg_7d": 159066.3091,
+      "chg_30d": 108032.5945
     },
     {
       "name": "Official Trump",
       "symbol": "TRUMP",
-      "mcap_b": 0.29,
-      "vol_b": 0.05,
-      "chg_24h": 1.80127,
-      "chg_7d": 1.0667,
-      "chg_30d": -12.5131
-    },
-    {
-      "name": "AhaToken",
-      "symbol": "AHT",
-      "mcap_b": 0.0,
-      "vol_b": 0.04,
-      "chg_24h": 14.03153,
-      "chg_7d": 3.5027,
-      "chg_30d": -24.9914
+      "mcap_b": 0.28,
+      "vol_b": 0.03,
+      "chg_24h": -2.35131,
+      "chg_7d": -5.5806,
+      "chg_30d": -14.4469
     },
     {
       "name": "Shiba Inu",
       "symbol": "SHIB",
-      "mcap_b": 1.89,
-      "vol_b": 0.04,
-      "chg_24h": -0.30348,
-      "chg_7d": -0.5545,
-      "chg_30d": -10.4768
+      "mcap_b": 1.88,
+      "vol_b": 0.03,
+      "chg_24h": -0.35483,
+      "chg_7d": -4.2047,
+      "chg_30d": -12.8912
     },
     {
       "name": "dogwifhat",
       "symbol": "WIF",
-      "mcap_b": 0.12,
-      "vol_b": 0.03,
-      "chg_24h": 1.19529,
-      "chg_7d": 1.9728,
-      "chg_30d": -7.7288
-    },
-    {
-      "name": "Bonk",
-      "symbol": "BONK",
-      "mcap_b": 0.18,
+      "mcap_b": 0.11,
       "vol_b": 0.02,
-      "chg_24h": 2.68004,
-      "chg_7d": 2.3596,
-      "chg_30d": -5.4527
-    },
-    {
-      "name": "Pudgy Penguins",
-      "symbol": "PENGU",
-      "mcap_b": 0.2,
-      "vol_b": 0.01,
-      "chg_24h": -0.90566,
-      "chg_7d": 1.3077,
-      "chg_30d": -22.6383
-    },
-    {
-      "name": "Peanut the Squirrel",
-      "symbol": "PNUT",
-      "mcap_b": 0.01,
-      "vol_b": 0.01,
-      "chg_24h": 47.56903,
-      "chg_7d": 36.496,
-      "chg_30d": -52.7364
-    },
-    {
-      "name": "Ape and Pepe",
-      "symbol": "APEPE",
-      "mcap_b": 0.36,
-      "vol_b": 0.01,
-      "chg_24h": -4.70689,
-      "chg_7d": -1.3794,
-      "chg_30d": 21.6636
-    },
-    {
-      "name": "Useless Coin",
-      "symbol": "USELESS",
-      "mcap_b": 0.13,
-      "vol_b": 0.01,
-      "chg_24h": 11.73366,
-      "chg_7d": 43.0271,
-      "chg_30d": 82.0177
-    },
-    {
-      "name": "Fartcoin",
-      "symbol": "FARTCOIN",
-      "mcap_b": 0.07,
-      "vol_b": 0.01,
-      "chg_24h": 2.62744,
-      "chg_7d": 2.2093,
-      "chg_30d": -14.2995
-    },
-    {
-      "name": "Moonbirds",
-      "symbol": "BIRB",
-      "mcap_b": 0.03,
-      "vol_b": 0.01,
-      "chg_24h": 0.02528,
-      "chg_7d": 42.2426,
-      "chg_30d": 99.5808
+      "chg_24h": -2.54143,
+      "chg_7d": -6.2089,
+      "chg_30d": -17.5121
     },
     {
       "name": "Vine",
       "symbol": "VINE",
       "mcap_b": 0.01,
       "vol_b": 0.01,
-      "chg_24h": -1.37394,
-      "chg_7d": 2.9637,
-      "chg_30d": -24.1657
+      "chg_24h": -0.68295,
+      "chg_7d": -0.0313,
+      "chg_30d": -22.0935
+    },
+    {
+      "name": "Bonk",
+      "symbol": "BONK",
+      "mcap_b": 0.17,
+      "vol_b": 0.01,
+      "chg_24h": -1.20772,
+      "chg_7d": -4.8339,
+      "chg_30d": -11.7313
+    },
+    {
+      "name": "AhaToken",
+      "symbol": "AHT",
+      "mcap_b": 0.0,
+      "vol_b": 0.01,
+      "chg_24h": -1.09945,
+      "chg_7d": -3.8968,
+      "chg_30d": -30.8275
+    },
+    {
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "mcap_b": 0.19,
+      "vol_b": 0.01,
+      "chg_24h": -1.15152,
+      "chg_7d": -4.331,
+      "chg_30d": -25.961
+    },
+    {
+      "name": "Useless Coin",
+      "symbol": "USELESS",
+      "mcap_b": 0.12,
+      "vol_b": 0.01,
+      "chg_24h": 4.10912,
+      "chg_7d": 17.4322,
+      "chg_30d": 70.6375
+    },
+    {
+      "name": "Ape and Pepe",
+      "symbol": "APEPE",
+      "mcap_b": 0.35,
+      "vol_b": 0.01,
+      "chg_24h": -0.19522,
+      "chg_7d": 0.5273,
+      "chg_30d": 20.1692
+    },
+    {
+      "name": "Peanut the Squirrel",
+      "symbol": "PNUT",
+      "mcap_b": 0.01,
+      "vol_b": 0.01,
+      "chg_24h": 0.05197,
+      "chg_7d": 44.9355,
+      "chg_30d": -53.114
+    },
+    {
+      "name": "Notcoin",
+      "symbol": "NOT",
+      "mcap_b": 0.03,
+      "vol_b": 0.01,
+      "chg_24h": 3.75717,
+      "chg_7d": 3.039,
+      "chg_30d": 2.452
     },
     {
       "name": "FLOKI",
       "symbol": "FLOKI",
       "mcap_b": 0.15,
       "vol_b": 0.01,
-      "chg_24h": 1.48352,
-      "chg_7d": 0.0827,
-      "chg_30d": -4.8367
+      "chg_24h": -1.96259,
+      "chg_7d": -7.2885,
+      "chg_30d": -8.7603
     }
   ],
   "fear_greed": {
@@ -240,48 +240,54 @@
     {
       "ticker": "BTC.X",
       "name": "Bitcoin",
-      "mentions": 100,
-      "mentions_24h_ago": 92
+      "mentions": 95,
+      "mentions_24h_ago": 78
     },
     {
       "ticker": "ETH.X",
       "name": "Ethereum",
-      "mentions": 20,
-      "mentions_24h_ago": 19
+      "mentions": 14,
+      "mentions_24h_ago": 12
+    },
+    {
+      "ticker": "YOU.X",
+      "name": "YOU COIN",
+      "mentions": 3,
+      "mentions_24h_ago": 1
     },
     {
       "ticker": "MSTR.X",
       "name": "MicroStrategy tokenized stock FTX",
-      "mentions": 6,
-      "mentions_24h_ago": 4
+      "mentions": 3,
+      "mentions_24h_ago": 3
     },
     {
-      "ticker": "FTX.X",
-      "name": "FintruX Network",
-      "mentions": 3,
+      "ticker": "XRP.X",
+      "name": "XRP",
+      "mentions": 2,
+      "mentions_24h_ago": 1
+    },
+    {
+      "ticker": "USDC.X",
+      "name": "USD Coin",
+      "mentions": 2,
       "mentions_24h_ago": 1
     },
     {
       "ticker": "SOL.X",
       "name": "Solana",
       "mentions": 2,
-      "mentions_24h_ago": 3
+      "mentions_24h_ago": 1
     },
     {
-      "ticker": "OG.X",
-      "name": "OG Fan Token",
+      "ticker": "TIPS.X",
+      "name": "FedoraCoin",
       "mentions": 2,
-      "mentions_24h_ago": 1
+      "mentions_24h_ago": 0
     },
     {
       "ticker": "USDT.X",
       "name": "Tether",
-      "mentions": 1,
-      "mentions_24h_ago": 1
-    },
-    {
-      "ticker": "XRP.X",
-      "name": "XRP",
       "mentions": 1,
       "mentions_24h_ago": 1
     },
@@ -295,37 +301,19 @@
       "ticker": "DOT.X",
       "name": "Polkadot",
       "mentions": 1,
-      "mentions_24h_ago": 3
-    },
-    {
-      "ticker": "BCH.X",
-      "name": "Bitcoin Cash",
-      "mentions": 1,
-      "mentions_24h_ago": 1
-    },
-    {
-      "ticker": "BNB.X",
-      "name": "Binance Coin",
-      "mentions": 1,
       "mentions_24h_ago": 1
     },
     {
       "ticker": "ADA.X",
       "name": "Cardano",
       "mentions": 1,
-      "mentions_24h_ago": 3
+      "mentions_24h_ago": 2
     },
     {
       "ticker": "LINK.X",
       "name": "Chainlink",
       "mentions": 1,
       "mentions_24h_ago": 0
-    },
-    {
-      "ticker": "USDC.X",
-      "name": "USD Coin",
-      "mentions": 1,
-      "mentions_24h_ago": 2
     },
     {
       "ticker": "XLM.X",
@@ -337,7 +325,7 @@
       "ticker": "XMR.X",
       "name": "Monero",
       "mentions": 1,
-      "mentions_24h_ago": 10
+      "mentions_24h_ago": 1
     },
     {
       "ticker": "XTZ.X",
@@ -346,20 +334,8 @@
       "mentions_24h_ago": 1
     },
     {
-      "ticker": "CRO.X",
-      "name": "Crypto.com Coin",
-      "mentions": 1,
-      "mentions_24h_ago": 1
-    },
-    {
       "ticker": "VET.X",
       "name": "VeChain",
-      "mentions": 1,
-      "mentions_24h_ago": 1
-    },
-    {
-      "ticker": "ATOM.X",
-      "name": "Cosmos",
       "mentions": 1,
       "mentions_24h_ago": 1
     },
@@ -373,17 +349,41 @@
       "ticker": "ETC.X",
       "name": "Ethereum Classic",
       "mentions": 1,
-      "mentions_24h_ago": 0
+      "mentions_24h_ago": 1
     },
     {
       "ticker": "ZEC.X",
       "name": "Zcash",
       "mentions": 1,
-      "mentions_24h_ago": 2
+      "mentions_24h_ago": 1
     },
     {
       "ticker": "ALGO.X",
       "name": "Algorand",
+      "mentions": 1,
+      "mentions_24h_ago": 1
+    },
+    {
+      "ticker": "OMG.X",
+      "name": "OMG Network",
+      "mentions": 1,
+      "mentions_24h_ago": 1
+    },
+    {
+      "ticker": "AVAX.X",
+      "name": "Avalanche",
+      "mentions": 1,
+      "mentions_24h_ago": 1
+    },
+    {
+      "ticker": "HBAR.X",
+      "name": "Hedera Hashgraph",
+      "mentions": 1,
+      "mentions_24h_ago": 1
+    },
+    {
+      "ticker": "ANT.X",
+      "name": "Aragon",
       "mentions": 1,
       "mentions_24h_ago": 1
     }

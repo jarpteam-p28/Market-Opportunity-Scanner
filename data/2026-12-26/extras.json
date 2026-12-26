@@ -889,63 +889,75 @@
     "charts": {
       "DoorDash": {
         "ticker": "DASH",
-        "top-free": 50
+        "top-free": 45
       },
       "Uber": {
         "ticker": "UBER",
-        "top-free": 96
+        "top-free": 82
       },
       "Temu": {
         "ticker": "PDD",
-        "top-free": 71
+        "top-free": 57
+      },
+      "Duolingo": {
+        "ticker": "DUOL",
+        "top-free": 100
       },
       "Spotify": {
         "ticker": "SPOT",
-        "top-free": 28
+        "top-free": 19
       },
       "Netflix": {
         "ticker": "NFLX",
-        "top-free": 4
+        "top-free": 3
       },
       "Reddit": {
         "ticker": "RDDT",
-        "top-free": 93
+        "top-free": 70
       },
       "Pinterest": {
         "ticker": "PINS",
-        "top-free": 67
+        "top-free": 40
       },
       "Snapchat": {
         "ticker": "SNAP",
-        "top-free": 51
+        "top-free": 36
+      },
+      "PayPal": {
+        "ticker": "PYPL",
+        "top-free": 92
       },
       "Cash App": {
         "ticker": "XYZ",
-        "top-free": 61
+        "top-free": 53
       },
       "Starbucks": {
         "ticker": "SBUX",
-        "top-free": 89
+        "top-free": 93
+      },
+      "McDonald": {
+        "ticker": "MCD",
+        "top-free": 81
       },
       "Walmart": {
         "ticker": "WMT",
-        "top-free": 64
+        "top-free": 62
       },
       "Target": {
         "ticker": "TGT",
-        "top-free": 75
+        "top-free": 77
       },
       "Amazon Shopping": {
         "ticker": "AMZN",
-        "top-free": 40
+        "top-free": 35
       },
       "Threads": {
         "ticker": "META",
-        "top-free": 56
+        "top-free": 50
       },
       "Disney+": {
         "ticker": "DIS",
-        "top-free": 69
+        "top-free": 58
       }
     },
     "errors": []
