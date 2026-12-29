@@ -1,0 +1,390 @@
+{
+  "date": "2026-12-29",
+  "n": 50,
+  "errors": [],
+  "by_theme": {
+    "AI chips": [
+      {
+        "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+        "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+        "published": "Mon, 28 Dec 2026 17:16:45 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+        "link": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+        "published": "Mon, 28 Dec 2026 16:59:21 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
+        "link": "https://www.investing.com/news/stock-market-news/singapore-charges-megaspeed-over-alleged-nvidia-chip-smuggling-5105701",
+        "published": "2026-12-29 02:15:39",
+        "source": "www.investing.com"
+      }
+    ],
+    "AI data centers": [],
+    "Power for AI": [],
+    "Nuclear": [
+      {
+        "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+        "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+        "published": "Sun, 27 Dec 2026 13:42:06 GMT",
+        "source": "www.cnbc.com"
+      }
+    ],
+    "Water": [],
+    "Cooling": [],
+    "Copper & grid materials": [
+      {
+        "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+        "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+        "published": "Fri, 25 Dec 2026 02:26:05 GMT",
+        "source": "www.cnbc.com"
+      }
+    ],
+    "AI software": [
+      {
+        "title": "UK watchdog tells consumers not to share bank details with AI agents",
+        "link": "https://www.investing.com/news/stock-market-news/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-5105520",
+        "published": "2026-12-29 01:42:36",
+        "source": "www.investing.com"
+      }
+    ],
+    "Memory chips": [],
+    "AI efficiency wave": [],
+    "Distribution moats": [],
+    "Crypto": [
+      {
+        "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+        "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+        "published": "Tue, 29 Dec 2026 03:44:43 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
+        "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+        "published": "Fri, 25 Dec 2026 00:22:25 GMT",
+        "source": "www.cnbc.com"
+      }
+    ],
+    "Precious metals": [],
+    "Robotics": []
+  },
+  "latest": [
+    {
+      "title": "We fear our 401(k) will run out \u2014 so why do we treat our paychecks as infinite?",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "published": "Tue, 29 Dec 2026 02:39:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "published": "Tue, 29 Dec 2026 01:30:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "My brother took in our father \u2014 now he\u2019s evicting my sisters from our family home. What can I do?",
+      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "published": "Tue, 29 Dec 2026 01:15:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+      "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+      "published": "Tue, 29 Dec 2026 00:50:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
+      "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "published": "Mon, 28 Dec 2026 20:59:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+      "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+      "published": "Mon, 28 Dec 2026 20:55:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "The \u2018Dogs of the Dow\u2019 have lagged the S&P 500 for years. This blue-chip strategy does better.",
+      "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+      "published": "Mon, 28 Dec 2026 19:31:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins \u2014 what\u2019s next?",
+      "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+      "published": "Mon, 28 Dec 2026 19:15:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "It\u2019s not just chips \u2014 how new controls on exports to China could hit the broader AI trade",
+      "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+      "published": "Mon, 28 Dec 2026 18:13:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Gifting $19,000 tax-free sounds simple \u2014 until family expectations and strings attached get in the way",
+      "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+      "published": "Mon, 28 Dec 2026 17:45:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
+      "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "published": "Tue, 29 Dec 2026 02:47:37 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+      "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+      "published": "Tue, 29 Dec 2026 03:59:33 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Tougher U.S. chip curbs put Washington and Beijing\u2019s trade truce to the test",
+      "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+      "published": "Tue, 29 Dec 2026 03:55:19 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+      "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+      "published": "Tue, 29 Dec 2026 03:44:43 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "The housing market is still struggling, but prices keep rising. Here's why",
+      "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+      "published": "Mon, 28 Dec 2026 19:56:55 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "published": "Mon, 28 Dec 2026 14:33:25 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "published": "Mon, 28 Dec 2026 22:02:35 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "How the world\u2019s super rich are investing in 2027 \u2014 and what they\u2019re avoiding",
+      "link": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+      "published": "Mon, 28 Dec 2026 06:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+      "published": "Sun, 27 Dec 2026 06:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+      "link": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+      "published": "Mon, 28 Dec 2026 19:49:20 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "published": "Mon, 28 Dec 2026 13:00:41 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "published": "Mon, 28 Dec 2026 17:16:45 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+      "link": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+      "published": "Mon, 28 Dec 2026 16:59:21 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump says he will let export control bill become law without his signature",
+      "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "published": "Mon, 28 Dec 2026 14:21:13 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "published": "Mon, 28 Dec 2026 17:31:11 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Stocks are hit with a double-whammy \u2014 plus, our Anthropic investment case",
+      "link": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+      "published": "Mon, 28 Dec 2026 20:02:19 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Here's when it may make sense to reduce your 401(k) contributions",
+      "link": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
+      "published": "Mon, 28 Dec 2026 15:15:10 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+      "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+      "published": "Sun, 27 Dec 2026 13:42:06 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
+      "link": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html",
+      "published": "Mon, 28 Dec 2026 11:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Buffett's children remain in control at Berkshire... for now",
+      "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+      "published": "Sat, 26 Dec 2026 13:52:10 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Business is booming in the year-round Christmas town",
+      "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+      "published": "Thu, 24 Dec 2026 22:35:24 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "published": "Thu, 24 Dec 2026 16:34:28 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
+      "link": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
+      "published": "Wed, 23 Dec 2026 13:15:02 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+      "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+      "published": "Fri, 25 Dec 2026 02:26:05 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
+      "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "published": "Mon, 28 Dec 2026 02:01:54 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "published": "Fri, 25 Dec 2026 12:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "From \u2018Home Alone\u2019 to \u2018The Santa Clause,\u2019 what Christmas movies reveal about an insurance gap",
+      "link": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
+      "published": "Thu, 24 Dec 2026 13:15:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
+      "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "published": "Fri, 25 Dec 2026 00:22:25 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Asia\u2019s year in review: Who had it best \u2014 and who had it worst \u2014 in 2026",
+      "link": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+      "published": "Mon, 28 Dec 2026 01:54:58 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
+      "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+      "published": "Sat, 26 Dec 2026 06:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump\u2019s Taiwan remarks raise concerns over US policy shift",
+      "link": "https://www.investing.com/news/stock-market-news/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-5105728",
+      "published": "2026-12-29 03:42:20",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs",
+      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-rebound-as-investors-shrug-off-us-strikes-on-cuba-chip-curbs-5105729",
+      "published": "2026-12-29 03:33:39",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Chinese AI app Tipsy doubles valuation to over $1 billion, Bloomberg reports",
+      "link": "https://www.investing.com/news/stock-market-news/chinese-ai-app-tipsy-doubles-valuation-to-over-1-billion-bloomberg-reports-5105727",
+      "published": "2026-12-29 03:24:30",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Why is China Vanke stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-china-vanke-stock-sliding-today-93CH-5105720",
+      "published": "2026-12-29 02:50:26",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "China Vanke plans restructuring of $1.9 bln domestic bonds; shares drop",
+      "link": "https://www.investing.com/news/stock-market-news/china-vanke-plans-restructuring-of-19-bln-domestic-bonds-shares-drop-5105713",
+      "published": "2026-12-29 02:37:37",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
+      "link": "https://www.investing.com/news/stock-market-news/singapore-charges-megaspeed-over-alleged-nvidia-chip-smuggling-5105701",
+      "published": "2026-12-29 02:15:39",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "US removes CXMT from Pentagon\u2019s list of Chinese military companies, notice shows",
+      "link": "https://www.investing.com/news/stock-market-news/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows-5104896",
+      "published": "2026-12-29 02:12:22",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Standard Chartered hit by second online banking outage in Asia this month",
+      "link": "https://www.investing.com/news/stock-market-news/standard-chartered-hit-by-second-online-banking-outage-in-asia-this-month-5105692",
+      "published": "2026-12-29 01:51:47",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "UK watchdog tells consumers not to share bank details with AI agents",
+      "link": "https://www.investing.com/news/stock-market-news/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-5105520",
+      "published": "2026-12-29 01:42:36",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "NEXTDC rejects Goodman, Digital Realty plan over control concerns",
+      "link": "https://www.investing.com/news/stock-market-news/nextdc-rejects-goodman-digital-realty-plan-over-control-concerns-5105675",
+      "published": "2026-12-29 01:39:19",
+      "source": "www.investing.com"
+    }
+  ],
+  "narratives": {
+    "ai_fear": {
+      "count": 0,
+      "examples": []
+    },
+    "ai_efficiency": {
+      "count": 0,
+      "examples": []
+    },
+    "leverage": {
+      "count": 0,
+      "examples": []
+    }
+  }
+}
