@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-31",
+  "terms": {
+    "coconut water": {
+      "ticker": "COCO",
+      "videos": 5,
+      "views_30d_top5": 796929,
+      "comments_read": 21,
+      "intent_per_100": 4.8,
+      "scare_per_100": 0.0,
+      "examples": [
+        "my husband started your body wants to heal by sarah kline last month and keeps quoting it at dinner"
+      ]
+    },
+    "sweetgreen": {
+      "ticker": "SG",
+      "videos": 5,
+      "views_30d_top5": 29173,
+      "comments_read": 15,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "cava": {
+      "ticker": "CAVA",
+      "videos": 5,
+      "views_30d_top5": 1222265,
+      "comments_read": 328,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "dutch bros": {
+      "ticker": "BROS",
+      "videos": 5,
+      "views_30d_top5": 375494,
+      "comments_read": 206,
+      "intent_per_100": 0.5,
+      "scare_per_100": 0.5,
+      "examples": [
+        "watching your vids, you're out here as chad #1, top of the rankings with a sick body/media/traveling and stepping into the new year in your prime \u2014 while i'm sp",
+        "finally i waited so long for a new video"
+      ]
+    },
+    "starbucks": {
+      "ticker": "SBUX",
+      "videos": 5,
+      "views_30d_top5": 97600,
+      "comments_read": 38,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "birkenstock": {
+      "ticker": "BIRK",
+      "videos": 5,
+      "views_30d_top5": 36752,
+      "comments_read": 34,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "hoka": {
+      "ticker": "DECK",
+      "videos": 5,
+      "views_30d_top5": 553816,
+      "comments_read": 177,
+      "intent_per_100": 15.8,
+      "scare_per_100": 0.6,
+      "examples": [
+        "team brooks all the way. i walked around southern japan for a week with the brooks ghost max 4, and it never let me down with all-day comfort after over 20,000 ",
+        "thanks! this is the most informative comparision i ever seen on this topic. i have huge problems finding shoes that fit since  i overpronate moderately and weig",
+        "i deal with lower back pain, leg fatigue, foot/achilles pain, and a burning sensation on the bottom of my feet after long walks or standing. right now, the asic"
+      ]
+    },
+    "on running shoes": {
+      "ticker": "ONON",
+      "videos": 5,
+      "views_30d_top5": 262324,
+      "comments_read": 122,
+      "intent_per_100": 3.3,
+      "scare_per_100": 0.0,
+      "examples": [
+        "nice list of some great deals.\nmetaspeed sky / edge at 143 is best of them all also the sc rebel v1 at 100 sounds incredible.\n\ni recently got a superb deal on v",
+        "the saucony outlet store currently has an extra 20% off , making shoes around half price v origjnal retail. i just got the azura for \u00a378 and the endorphin pro 5",
+        "i just started running in october, and i found a pair of the nike vomero plus on sale for $100. i\u2019m so glad i did. once these wear out i will absolutely be buyi"
+      ]
+    },
+    "crocs": {
+      "ticker": "CROX",
+      "videos": 5,
+      "views_30d_top5": 2011280,
+      "comments_read": 111,
+      "intent_per_100": 0.0,
+      "scare_per_100": 1.8,
+      "examples": [
+        "she makes me sick. who does she think she is?  \u201cmy child! my child!\u201d too late now, thief!",
+        "if she would've went to the office she would've been given a citation and banned from the store. crocs."
+      ]
+    },
+    "elf cosmetics": {
+      "ticker": "ELF",
+      "videos": 5,
+      "views_30d_top5": 122895,
+      "comments_read": 147,
+      "intent_per_100": 10.2,
+      "scare_per_100": 0.0,
+      "examples": [
+        "the best eyeliner for for me from elf i like so far, is the wide glide pen. it's very good. i'm 45 years young and it's good! \ud83d\udcaf",
+        "i was just looking for a hydrating primer. i will check out the gold line. thank you.\u2764",
+        "i wanted to try the gold line, but was afraid it would be too shiny.  i was wrong. those blush pallets are so pretty. i wonder if they are dupes for the dior pa"
+      ]
+    },
+    "celsius energy drink": {
+      "ticker": "CELH",
+      "videos": 5,
+      "views_30d_top5": 43485,
+      "comments_read": 4,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "swatch": {
+      "ticker": "UHR.SW",
+      "videos": 5,
+      "views_30d_top5": 796301,
+      "comments_read": 145,
+      "intent_per_100": 0.7,
+      "scare_per_100": 0.7,
+      "examples": [
+        "i enjoyed it a lot, nothing really made me \"sick\", but it did make me feel sad at the end. can't wait to rewatch with subtitles",
+        "la suisse est en train de vivre ce que le japon a connu \u00e0 partir de la fin des ann\u00e9es 80... un lent d\u00e9clin \u00e9conomique... ralentit l\u00e0-aussi par le d\u00e9ni, un peupl"
+      ]
+    },
+    "ozempic": {
+      "ticker": "NVO",
+      "videos": 5,
+      "views_30d_top5": 724811,
+      "comments_read": 239,
+      "intent_per_100": 3.8,
+      "scare_per_100": 2.1,
+      "examples": [
+        "can you make a video coverig mental health supplements and what work and what does not in your next video or one down the line? particularly cover silexan that ",
+        "health care costs more for people that do not take care of themselves.  \nhealth care costs are out of control because people are lazy and just want a pill to fi",
+        "i've been very annoyed with the fear-mongering on this issue by broadcast media. and also with the fda and health canada for not properly determining what was g"
+      ]
+    },
+    "hims": {
+      "ticker": "HIMS",
+      "videos": 5,
+      "views_30d_top5": 237289,
+      "comments_read": 143,
+      "intent_per_100": 12.6,
+      "scare_per_100": 2.1,
+      "examples": [
+        "hmmmmmmm but their rev growth not exactly organic right. they bought zava and another australian health company to boost their growth. zava purchase failed to o",
+        "my friends have bought ketamine with better regulatory standards than test from hims lmao",
+        "what scares me the most with these online drug shops is that at least in my experience they never once mention potential interactions between the meds you get f"
+      ]
+    },
+    "robinhood": {
+      "ticker": "HOOD",
+      "videos": 5,
+      "views_30d_top5": 329022,
+      "comments_read": 103,
+      "intent_per_100": 1.9,
+      "scare_per_100": 0.0,
+      "examples": [
+        "i don't remember when we got on the wait list. i know it was so long i forgot about. i waited a couple of weeks then accepted and got it. yeah, we're using the ",
+        "@rossgivens  if i have seen correctly, he bought another 15 million worth of shares back on november 25th, right?"
+      ]
+    },
+    "pokemon cards": {
+      "ticker": "NTDOY",
+      "videos": 5,
+      "views_30d_top5": 257925,
+      "comments_read": 233,
+      "intent_per_100": 1.3,
+      "scare_per_100": 1.3,
+      "examples": [
+        "having a family, buying a house, making memories with my kid, im at a point in my life where i\u2019m done with pokemon, it\u2019s all just consumer goods at this point, ",
+        "it\u2019s been so interesting to see the decline of popularity of the mega evolution block. phantasmal flames felt so huge, and then it felt like each set after was ",
+        "congrats on the baby boy vault!  i have my second little boy being born next month!  the week after my first boy was born you had a live that i bought into and "
+      ]
+    },
+    "gta 6": {
+      "ticker": "TTWO",
+      "videos": 5,
+      "views_30d_top5": 398111,
+      "comments_read": 239,
+      "intent_per_100": 1.3,
+      "scare_per_100": 0.4,
+      "examples": [
+        "why do you have a fake clickbaiting thumbnail?",
+        "la nieve ha desaparecido en gta online, pero la ropa festiva, no.",
+        "gracias a dios que yo juego ese juego offline y solo recibio el primer hotfix..despues de ahi me tienen que desvivir para conectar ese cable otra vez jajajja\ud83d\ude02\ud83d\ude02\u2764"
+      ]
+    },
+    "labubu": {
+      "ticker": "9992.HK",
+      "videos": 5,
+      "views_30d_top5": 49603846,
+      "comments_read": 236,
+      "intent_per_100": 3.8,
+      "scare_per_100": 0.8,
+      "examples": [
+        "about 5 months ago i went to an antique store in a little town called niles canyon. they were not aware of the valley of laboo. i literally bought a pallet. the",
+        "i must be a different breed. i don\u2019t like the idea of buying something i don\u2019t know what i\u2019m going to get. i wanna know which one i\u2019m getting before i buy it, s",
+        "2:30 assuming that the boxes are stuffed truly randomly, buying 72 boxes to get the secret rare only gives you a 64% chance to get it. to reach a confidence tha"
+      ]
+    },
+    "uggs": {
+      "ticker": "DECK",
+      "videos": 5,
+      "views_30d_top5": 7086421,
+      "comments_read": 311,
+      "intent_per_100": 1.6,
+      "scare_per_100": 0.3,
+      "examples": [
+        "i\u2019m obsessed w the 2024 shoes",
+        "i\u2019m obsessed with 2013 tho",
+        "i bought a pair of used uggs 10 years ago and they\u2019re still comfy af and in great condition, never going back"
+      ]
+    },
+    "barbie": {
+      "ticker": "MAT",
+      "videos": 5,
+      "views_30d_top5": 3818008,
+      "comments_read": 14,
+      "intent_per_100": 0.0,
+      "scare_per_100": 0.0,
+      "examples": []
+    },
+    "build a bear": {
+      "ticker": "BBW",
+      "videos": 5,
+      "views_30d_top5": 12559691,
+      "comments_read": 221,
+      "intent_per_100": 0.9,
+      "scare_per_100": 0.0,
+      "examples": [
+        "not all, but all the ones i've personally meet and a lot i've seen online say it as if they'll die if they don't say it every minute or hour",
+        "offended by the word but obsessed with saying it"
+      ]
+    }
+  },
+  "errors": []
+}
