@@ -1,0 +1,364 @@
+{
+  "date": "2027-01-01",
+  "n": 50,
+  "errors": [],
+  "by_theme": {
+    "AI chips": [
+      {
+        "title": "Nvidia\u2019s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+        "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+        "published": "Thu, 31 Dec 2026 20:35:00 GMT",
+        "source": "feeds.content.dowjones.io"
+      }
+    ],
+    "AI data centers": [],
+    "Power for AI": [],
+    "Nuclear": [],
+    "Water": [],
+    "Cooling": [],
+    "Copper & grid materials": [
+      {
+        "title": "Copper prices jump the most since July 2025 after Trump\u2019s 15% tariff",
+        "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+        "published": "Thu, 31 Dec 2026 19:21:31 GMT",
+        "source": "www.cnbc.com"
+      }
+    ],
+    "AI software": [],
+    "Memory chips": [],
+    "AI efficiency wave": [],
+    "Distribution moats": [],
+    "Crypto": [
+      {
+        "title": "Bombshell court ruling takes down one of crypto\u2019s hottest trades",
+        "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+        "published": "Thu, 31 Dec 2026 12:27:24 GMT",
+        "source": "www.cnbc.com"
+      },
+      {
+        "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+        "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+        "published": "Thu, 31 Dec 2026 03:26:20 GMT",
+        "source": "www.cnbc.com"
+      }
+    ],
+    "Precious metals": [],
+    "Robotics": []
+  },
+  "latest": [
+    {
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "published": "Thu, 31 Dec 2026 23:45:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "published": "Thu, 31 Dec 2026 23:31:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+      "published": "Thu, 31 Dec 2026 23:15:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+      "published": "Thu, 31 Dec 2026 23:07:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Social Security\u2019s future, Dolly Parton\u2019s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+      "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+      "published": "Thu, 31 Dec 2026 20:59:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Nvidia\u2019s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+      "published": "Thu, 31 Dec 2026 20:35:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+      "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+      "published": "Thu, 31 Dec 2026 19:21:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+      "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+      "published": "Thu, 31 Dec 2026 18:43:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "How the stock market has been transformed heading into 2027",
+      "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
+      "published": "Thu, 31 Dec 2026 18:16:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Internet access is an \u2018essential tool for life\u2019 \u2014 but the cost is keeping older people offline and putting them at risk",
+      "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+      "published": "Thu, 31 Dec 2026 18:01:00 GMT",
+      "source": "feeds.content.dowjones.io"
+    },
+    {
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "published": "Thu, 31 Dec 2026 23:22:08 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "published": "Thu, 31 Dec 2026 17:03:21 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "published": "Thu, 31 Dec 2026 21:18:13 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Energy investing outlook for 2027: Four themes to watch",
+      "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+      "published": "Thu, 31 Dec 2026 17:02:05 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+      "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+      "published": "Thu, 31 Dec 2026 17:45:33 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "published": "Thu, 31 Dec 2026 20:07:56 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Copper prices jump the most since July 2025 after Trump\u2019s 15% tariff",
+      "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "published": "Thu, 31 Dec 2026 19:21:31 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+      "published": "Wed, 30 Dec 2026 23:13:14 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
+      "link": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
+      "published": "Thu, 31 Dec 2026 15:23:57 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+      "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
+      "published": "Thu, 31 Dec 2026 16:20:58 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+      "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+      "published": "Thu, 31 Dec 2026 17:37:44 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+      "link": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+      "published": "Thu, 31 Dec 2026 18:06:35 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Nike: Just buy it \u2014 for less, says Mike Khouw",
+      "link": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
+      "published": "Thu, 31 Dec 2026 13:28:05 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Google says the Gemini hack was material. It hasn\u2019t said why",
+      "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "published": "Wed, 30 Dec 2026 18:24:15 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Our top and bottom 3 stocks this year \u2014 and what the laggards need to get back on track",
+      "link": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+      "published": "Thu, 31 Dec 2026 19:29:07 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+      "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+      "published": "Thu, 31 Dec 2026 06:00:01 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "published": "Wed, 30 Dec 2026 19:43:41 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Restaurant bankruptcies hit record high in 2026",
+      "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+      "published": "Wed, 30 Dec 2026 17:39:28 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Bombshell court ruling takes down one of crypto\u2019s hottest trades",
+      "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+      "published": "Thu, 31 Dec 2026 12:27:24 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "published": "Wed, 30 Dec 2026 13:48:53 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+      "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+      "published": "Thu, 31 Dec 2026 03:26:20 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Where investors see opportunity in commercial real estate in 2027",
+      "link": "https://www.cnbc.com/2026/12/30/2027-commercial-real-estate-outlook-for-investors.html",
+      "published": "Wed, 30 Dec 2026 16:02:34 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
+      "link": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
+      "published": "Wed, 30 Dec 2026 18:14:38 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Prediction market traders are split on rate outlook for 2027",
+      "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "published": "Wed, 30 Dec 2026 19:47:49 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "China's factory activity contracts for a third straight month",
+      "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+      "published": "Thu, 31 Dec 2026 02:42:53 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "From diamonds to wine, luxury investments are in a downturn \u2014 but 'emotional dividends' are paying out",
+      "link": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+      "published": "Wed, 30 Dec 2026 10:13:40 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "published": "Wed, 30 Dec 2026 07:50:23 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Claude Desktop privacy backlash tests Anthropic\u2019s safety pitch",
+      "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+      "published": "Wed, 30 Dec 2026 10:31:09 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
+      "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "published": "Wed, 30 Dec 2026 04:51:27 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+      "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+      "published": "Wed, 30 Dec 2026 16:39:00 GMT",
+      "source": "www.cnbc.com"
+    },
+    {
+      "title": "Factbox-S&P 500 advances for 2026 despite losses in final four months",
+      "link": "https://www.investing.com/news/stock-market-news/factboxsp-500-advances-for-2026-despite-losses-in-final-four-months-5109546",
+      "published": "2026-12-31 23:48:22",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Asia stocks 2026 roundup- Who led and who lagged as the AI trade dithered",
+      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-2026-roundup-who-led-and-who-lagged-as-the-ai-trade-dithered-93CH-5109544",
+      "published": "2026-12-31 23:39:26",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Some loyal Gucci customers shun brand as company stands by CEO",
+      "link": "https://www.investing.com/news/stock-market-news/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo-5108918",
+      "published": "2026-12-31 22:42:21",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "New York sued over children\u2019s online safety law",
+      "link": "https://www.investing.com/news/stock-market-news/new-york-sued-over-childrens-online-safety-law-5109445",
+      "published": "2026-12-31 22:36:21",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials",
+      "link": "https://www.investing.com/news/stock-market-news/hackers-breached-datadog-system-and-accessed-partner-data-the-information-reports-5108996",
+      "published": "2026-12-31 22:30:34",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Canadian yields jump amid bond sell-off, 2-year yield soars over 70 bps in 2026",
+      "link": "https://www.investing.com/news/stock-market-news/canadian-yields-jump-amid-bond-selloff-2year-yield-soars-over-70-bps-in-2026-5109407",
+      "published": "2026-12-31 22:29:33",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "TSX posts third straight year of double-digit percentage gains, beats Wall Street",
+      "link": "https://www.investing.com/news/stock-market-news/canada-futures-flat-on-new-years-eve-caps-114-annual-gain-5108714",
+      "published": "2026-12-31 21:47:49",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Kalshi held in contempt for violating Washington state gambling law injunction",
+      "link": "https://www.investing.com/news/stock-market-news/kalshi-held-in-contempt-for-violating-washington-state-gambling-law-injunction-5109042",
+      "published": "2026-12-31 21:36:19",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.88%",
+      "link": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-088-5109227",
+      "published": "2026-12-31 21:30:59",
+      "source": "www.investing.com"
+    },
+    {
+      "title": "Mexico stocks lower at close of trade; S&P/BMV IPC down 0.13%",
+      "link": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-013-5109214",
+      "published": "2026-12-31 21:30:31",
+      "source": "www.investing.com"
+    }
+  ],
+  "narratives": {
+    "ai_fear": {
+      "count": 0,
+      "examples": []
+    },
+    "ai_efficiency": {
+      "count": 0,
+      "examples": []
+    },
+    "leverage": {
+      "count": 0,
+      "examples": []
+    }
+  }
+}
