@@ -1,0 +1,11 @@
+{
+  "n_tickers": 333,
+  "got": 329,
+  "missing": [
+    "AQUA",
+    "BROS",
+    "HES",
+    "MMC"
+  ],
+  "last_bar": "2027-01-02 00:00:00"
+}
